@@ -4351,7 +4351,7 @@ class API(object):
                 'type': object_type}
         return self.get_request(ampache_url, data, api_method)
 
-    def get_lyrics(self, filter_id, plugins=False):
+    def get_lyrics(self, filter_id, plugins=False, force=False):
         """ get_lyrics
             MINIMUM_API_VERSION=6.9.0
 
@@ -4360,15 +4360,19 @@ class API(object):
             INPUTS
             * filter_id = (string) $song_id / $album_id / $artist_id
             * plugins   = (int) 0,1, if false disable plugin lookup (Default: 1)
+            * force     = (int) 0,1, API8: search plugins even when lyrics are stored (Default: 0)
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'get_lyrics'
         data = {'action': api_method,
                 'auth': self.AMPACHE_SESSION,
                 'filter': filter_id,
-                'plugins': plugins}
+                'plugins': plugins,
+                'force': force}
         if not plugins:
             data.pop('plugins')
+        if not force:
+            data.pop('force')
         return self.get_request(ampache_url, data, api_method)
 
     def get_art(self, object_id, object_type, destination, size=False, fallback=False):
@@ -6020,7 +6024,9 @@ class API(object):
                     return False
                 if not "plugins" in params:
                     params["plugins"] = False
-                return self.get_lyrics(params["filter_id"], params["plugins"])
+                if not "force" in params:
+                    params["force"] = False
+                return self.get_lyrics(params["filter_id"], params["plugins"], params["force"])
             case 'get_indexes':
                 if not "filter_str" in params:
                     params["filter_str"] = False

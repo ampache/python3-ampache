@@ -1,3 +1,17 @@
+# python3-ampache 8.5.0
+
+### Changed
+
+Synced with the Ampache 8.5.0 server API:
+
+- `get_lyrics()` `force` (API8+) searches plugins even when lyrics are already stored
+
+### Fixed
+
+- `execute()` dispatcher for `get_lyrics` was dropping `force`
+
+---
+
 # python3-ampache 8.3.0
 
 ### Changed
