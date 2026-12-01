@@ -1,160 +1,164 @@
 {
     "total_count": 2,
-    "md5": "e391b5c64a59d7c14d9ad07751a30167",
+    "md5": "2d8a938ec2f055a68d75cb554cf25e62",
     "song": [
         {
-            "id": "135",
-            "title": "Emotional Draft",
-            "name": "Emotional Draft",
+            "id": "49",
+            "title": "Word Problems",
+            "name": "Word Problems",
             "artist": {
-                "id": "36",
-                "name": "Comfort Fit",
+                "id": "18",
+                "name": "8-Bit Circuit Bent",
                 "prefix": "",
-                "basename": "Comfort Fit"
+                "basename": "8-Bit Circuit Bent"
             },
             "artists": [
                 {
-                    "id": "36",
-                    "name": "Comfort Fit",
+                    "id": "18",
+                    "name": "8-Bit Circuit Bent",
                     "prefix": "",
-                    "basename": "Comfort Fit"
+                    "basename": "8-Bit Circuit Bent"
                 }
             ],
             "album": {
-                "id": "21",
-                "name": "Forget and Remember",
+                "id": "9",
+                "name": "Joystick Adventure",
                 "prefix": null,
-                "basename": "Forget and Remember"
+                "basename": "Joystick Adventure"
             },
             "albumartist": {
-                "id": "36",
-                "name": "Comfort Fit",
+                "id": "18",
+                "name": "8-Bit Circuit Bent",
                 "prefix": "",
-                "basename": "Comfort Fit"
+                "basename": "8-Bit Circuit Bent"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": null,
-            "track": 14,
-            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/14 - Emotional Draft.mp3",
+            "bpm": 37,
+            "track": 7,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/7 - Word Problems.mp3",
             "genre": [
                 {
-                    "id": "8",
-                    "name": "Hip-Hop"
+                    "id": "7",
+                    "name": "Electronic"
+                },
+                {
+                    "id": "9",
+                    "name": "Chiptune"
                 }
             ],
             "mood": [],
             "playlisttrack": 1,
-            "time": 379,
-            "year": 2005,
+            "time": 185,
+            "year": 2010,
             "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 235925,
-            "stream_bitrate": 32000,
+            "bitrate": 320045,
+            "stream_bitrate": 128000,
             "rate": 44100,
-            "mode": "vbr",
+            "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=135&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Emotional%20Draft.mp3",
-            "size": 11216864,
-            "mbid": "ab598f5a-4cbb-4ce0-a3ac-9de17026f528",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
-            "catalog": "4",
-            "composer": null,
-            "channels": 2,
-            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-14-comfort_fit-emotional_draft\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
-            "license": null,
-            "publisher": "Tokyo Dawn Records",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "134",
-            "title": "Swabian Sound System",
-            "name": "Swabian Sound System",
-            "artist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": "",
-                "basename": "Comfort Fit"
-            },
-            "artists": [
-                {
-                    "id": "36",
-                    "name": "Comfort Fit",
-                    "prefix": "",
-                    "basename": "Comfort Fit"
-                }
-            ],
-            "album": {
-                "id": "21",
-                "name": "Forget and Remember",
-                "prefix": null,
-                "basename": "Forget and Remember"
-            },
-            "albumartist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": "",
-                "basename": "Comfort Fit"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": null,
-            "track": 19,
-            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/19 - Swabian Sound System.mp3",
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Hip-Hop"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 2,
-            "time": 281,
-            "year": 2005,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 244202,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=134&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Swabian%20Sound%20System.mp3",
-            "size": 8594721,
-            "mbid": "8e993e63-ddf9-4603-a2c0-5d2f18efebce",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=49&uid=5&transcode_to=mp3&bitrate=128000&player=api&name=8-Bit%20Circuit%20Bent%20-%20Word%20Problems.mp3",
+            "size": 7492109,
+            "mbid": "96c9cb65-940c-47d9-8c0c-4fc0f4b48b7d",
+            "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=9&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
             "averagerating": null,
             "playcount": 0,
             "last_played": null,
-            "catalog": "4",
+            "catalog": "1",
             "composer": null,
             "channels": 2,
-            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-19-comfort_fit-swabian_sound_system\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
+            "comment": null,
             "license": null,
-            "publisher": "Tokyo Dawn Records",
+            "publisher": "Lakeshore Records",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": -7.6,
+            "replaygain_album_peak": 1.073885,
+            "replaygain_track_gain": -6.78,
+            "replaygain_track_peak": 1.057988,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "48",
+            "title": "Vanvett",
+            "name": "Vanvett",
+            "artist": {
+                "id": "17",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "artists": [
+                {
+                    "id": "17",
+                    "name": "IOK-1",
+                    "prefix": "",
+                    "basename": "IOK-1"
+                }
+            ],
+            "album": {
+                "id": "8",
+                "name": "Sensorisk Deprivation",
+                "prefix": null,
+                "basename": "Sensorisk Deprivation"
+            },
+            "albumartist": {
+                "id": "17",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": 95,
+            "track": 2,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/02_-_IOK-1_-_Vanvett.flac",
+            "genre": [
+                {
+                    "id": "8",
+                    "name": "Dark Ambient"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 2,
+            "time": 825,
+            "year": 2011,
+            "format": "flac",
+            "stream_format": "flac",
+            "bitrate": 371855,
+            "stream_bitrate": 371855,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/flac",
+            "stream_mime": "audio\/flac",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=48&uid=5&player=api&name=IOK-1%20-%20Vanvett.flac",
+            "size": 38389422,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=8&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": "DNA Production release\r\nCatalogue # DNA 119",
+            "license": null,
+            "publisher": "DNA Production",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
+            "replaygain_track_gain": -2.57,
+            "replaygain_track_peak": 0.977,
             "r128_album_gain": null,
             "r128_track_gain": null
         }

@@ -1,24 +1,26 @@
 {
     "playlist_folder": {
-        "id": "15",
+        "id": "1",
         "name": "folder_json",
         "parent": "0",
         "sort_order": 1,
+        "type": "private",
+        "hidden": false,
         "items": 1,
         "contents": [
             {
                 "sort_order": 2,
                 "object_type": "playlist",
                 "playlist": {
-                    "id": "65",
-                    "name": "Nofi",
-                    "owner": "user",
+                    "id": "1",
+                    "name": "Example Playlist",
+                    "owner": "admin",
                     "user": {
-                        "id": "4",
-                        "username": "user"
+                        "id": "1",
+                        "username": "admin"
                     },
-                    "items": 11,
-                    "type": "public",
+                    "items": 0,
+                    "type": "private",
                     "art": "https://music.com.au/images/blankalbum.png",
                     "has_access": true,
                     "has_collaborate": true,
@@ -27,9 +29,9 @@
                     "rating": null,
                     "averagerating": null,
                     "md5": null,
-                    "last_update": 1751265759,
-                    "time": 4423,
-                    "playlist_folder_id": "15",
+                    "last_update": 1796163750,
+                    "time": 0,
+                    "playlist_folder_id": "1",
                     "playlist_folder_sort_order": 2
                 }
             }

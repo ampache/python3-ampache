@@ -245,10 +245,10 @@
             "widget": [
                 "select",
                 {
-                    "2": "admin",
-                    "3": "demo",
-                    "4": "user",
-                    "10": "generic"
+                    "1": "admin",
+                    "2": "demo",
+                    "3": "generic",
+                    "5": "user"
                 }
             ],
             "title": "Ratings"
@@ -510,10 +510,7 @@
             "widget": [
                 "select",
                 {
-                    "65": "Nofi",
-                    "3": "random - admin - private (admin)",
-                    "2": "random - admin - public (admin)",
-                    "4": "random - user - private"
+                    "1": "Example Playlist"
                 }
             ],
             "title": "Playlists"
@@ -615,8 +612,7 @@
             "widget": [
                 "select",
                 {
-                    "1": "music",
-                    "4": "upload"
+                    "1": "music"
                 }
             ],
             "title": "File Data"

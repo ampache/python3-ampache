@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <success code="1">
-    <message><![CDATA[Synced episodes for podcast: 1]]></message>
-  </success>
+  <error errorCode="4704">
+    <errorAction><![CDATA[update_podcast]]></errorAction>
+    <errorType><![CDATA[filter]]></errorType>
+    <errorMessage><![CDATA[Not Found: 1]]></errorMessage>
+  </error>
 </root>

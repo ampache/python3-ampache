@@ -1,27 +1,110 @@
 {
-    "total_count": 19,
-    "md5": "8aabc723b14c64e990f0c5bce2459d9e",
+    "total_count": 18,
+    "md5": "1019a43cedac2a88c0a059aa96d6534f",
     "artist": [
         {
-            "id": "16",
+            "id": "18",
+            "name": "8-Bit Circuit Bent",
+            "prefix": null,
+            "basename": "8-Bit Circuit Bent",
+            "albums": [
+                {
+                    "id": "9",
+                    "name": "Joystick Adventure",
+                    "prefix": null,
+                    "basename": "Joystick Adventure",
+                    "artist": {
+                        "id": "18",
+                        "name": "8-Bit Circuit Bent",
+                        "prefix": "",
+                        "basename": "8-Bit Circuit Bent"
+                    },
+                    "artists": [
+                        {
+                            "id": "18",
+                            "name": "8-Bit Circuit Bent",
+                            "prefix": "",
+                            "basename": "8-Bit Circuit Bent"
+                        }
+                    ],
+                    "songartists": [
+                        {
+                            "id": "18",
+                            "name": "8-Bit Circuit Bent",
+                            "prefix": "",
+                            "basename": "8-Bit Circuit Bent"
+                        }
+                    ],
+                    "time": 185,
+                    "year": 2010,
+                    "tracks": [],
+                    "songcount": 1,
+                    "diskcount": 1,
+                    "type": "album",
+                    "genre": [
+                        {
+                            "id": "7",
+                            "name": "Electronic"
+                        },
+                        {
+                            "id": "9",
+                            "name": "Chiptune"
+                        }
+                    ],
+                    "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=9&name=art.jpg",
+                    "has_art": true,
+                    "flag": false,
+                    "rating": null,
+                    "averagerating": null,
+                    "mbid": "d9591ca7-a36f-408c-86d9-59f7b94e0a51",
+                    "mbid_group": "c57dd6c3-0e4e-4128-8141-385768502bd7",
+                    "catalog": "1"
+                }
+            ],
+            "albumcount": 1,
+            "songs": [],
+            "songcount": 1,
+            "genre": [
+                {
+                    "id": "7",
+                    "name": "Electronic"
+                },
+                {
+                    "id": "9",
+                    "name": "Chiptune"
+                }
+            ],
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=artist&id=12&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "mbid": "052ac408-f834-4199-b8d4-5eb0c78202c5",
+            "summary": null,
+            "time": 185,
+            "yearformed": 0,
+            "placeformed": null
+        },
+        {
+            "id": "1",
             "name": "CARN\u00daN",
             "prefix": null,
             "basename": "CARN\u00daN",
             "albums": [
                 {
-                    "id": "10",
+                    "id": "1",
                     "name": "CARN\u00daN - MALKUTH (Demo 1996)",
                     "prefix": null,
                     "basename": "CARN\u00daN - MALKUTH (Demo 1996)",
                     "artist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "artists": [
                         {
-                            "id": "16",
+                            "id": "1",
                             "name": "CARN\u00daN",
                             "prefix": "",
                             "basename": "CARN\u00daN"
@@ -29,7 +112,7 @@
                     ],
                     "songartists": [
                         {
-                            "id": "16",
+                            "id": "1",
                             "name": "CARN\u00daN",
                             "prefix": "",
                             "basename": "CARN\u00daN"
@@ -42,7 +125,7 @@
                     "diskcount": 1,
                     "type": null,
                     "genre": [],
-                    "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&id=63&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=1&object_type=album&id=1&name=art.png",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -56,37 +139,37 @@
             "songs": [],
             "songcount": 9,
             "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=16&object_type=artist&id=134&name=art.jpg",
-            "has_art": true,
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false,
             "flag": false,
             "rating": null,
             "averagerating": null,
             "mbid": null,
-            "summary": "Formerly called DEFY CHRIST. CARN\u00daN were formed in 1995. Incorporating a mix of Black, Doom and Death Metal, and influenced by bands like BURZUM, DARKTHRONE, BATHORY, THOU ART LORD, IN THE WOODS\u2026, early KATATONIA and PRIMORDIAL, who Mick would eventually go on to join full-time.\n\nThey released one demo, \u2018Malkuth\u2019, which was recorded in Connolly\u2019s Of Leap, 4th January 1996 by Paddy McNicholl. The line-up for this recording was Marc (Bard Nocturnus) on Vocals, Damien on keyboards and Mick playing guitars, bass and drums. ",
+            "summary": null,
             "time": 3873,
             "yearformed": 0,
             "placeformed": null
         },
         {
-            "id": "27",
+            "id": "15",
             "name": "Chi.Otic",
             "prefix": null,
             "basename": "Chi.Otic",
             "albums": [
                 {
-                    "id": "12",
+                    "id": "6",
                     "name": "Buried in Nausea",
                     "prefix": null,
                     "basename": "Buried in Nausea",
                     "artist": {
-                        "id": "19",
+                        "id": "6",
                         "name": "Various Artists",
                         "prefix": "",
                         "basename": "Various Artists"
                     },
                     "artists": [
                         {
-                            "id": "19",
+                            "id": "6",
                             "name": "Various Artists",
                             "prefix": "",
                             "basename": "Various Artists"
@@ -94,58 +177,58 @@
                     ],
                     "songartists": [
                         {
-                            "id": "20",
-                            "name": "R\/B",
-                            "prefix": "",
-                            "basename": "R\/B"
-                        },
-                        {
-                            "id": "21",
-                            "name": "Tip-C (featuring Mike Beers)",
-                            "prefix": "",
-                            "basename": "Tip-C (featuring Mike Beers)"
-                        },
-                        {
-                            "id": "23",
-                            "name": "Manic Notion",
-                            "prefix": "",
-                            "basename": "Manic Notion"
-                        },
-                        {
-                            "id": "26",
-                            "name": "Stress Builds Character",
-                            "prefix": "",
-                            "basename": "Stress Builds Character"
-                        },
-                        {
-                            "id": "27",
-                            "name": "Chi.Otic",
-                            "prefix": "",
-                            "basename": "Chi.Otic"
-                        },
-                        {
-                            "id": "32",
+                            "id": "7",
                             "name": "Shorty Mac",
                             "prefix": "",
                             "basename": "Shorty Mac"
                         },
                         {
-                            "id": "33",
-                            "name": "MxBxCx",
-                            "prefix": "",
-                            "basename": "MxBxCx"
-                        },
-                        {
-                            "id": "34",
+                            "id": "8",
                             "name": "Comedown Kid",
                             "prefix": "",
                             "basename": "Comedown Kid"
                         },
                         {
-                            "id": "35",
+                            "id": "9",
+                            "name": "Stress Builds Character",
+                            "prefix": "",
+                            "basename": "Stress Builds Character"
+                        },
+                        {
+                            "id": "10",
                             "name": "Tip-C",
                             "prefix": "",
                             "basename": "Tip-C"
+                        },
+                        {
+                            "id": "11",
+                            "name": "Tip-C (featuring Mike Beers)",
+                            "prefix": "",
+                            "basename": "Tip-C (featuring Mike Beers)"
+                        },
+                        {
+                            "id": "12",
+                            "name": "Manic Notion",
+                            "prefix": "",
+                            "basename": "Manic Notion"
+                        },
+                        {
+                            "id": "13",
+                            "name": "R\/B",
+                            "prefix": "",
+                            "basename": "R\/B"
+                        },
+                        {
+                            "id": "14",
+                            "name": "MxBxCx",
+                            "prefix": "",
+                            "basename": "MxBxCx"
+                        },
+                        {
+                            "id": "15",
+                            "name": "Chi.Otic",
+                            "prefix": "",
+                            "basename": "Chi.Otic"
                         }
                     ],
                     "time": 1879,
@@ -156,11 +239,11 @@
                     "type": "compilation",
                     "genre": [
                         {
-                            "id": "7",
+                            "id": "6",
                             "name": "Punk"
                         }
                     ],
-                    "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -174,37 +257,37 @@
             "songs": [],
             "songcount": 1,
             "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=27&object_type=artist&id=136&name=art.jpg",
-            "has_art": true,
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false,
             "flag": false,
             "rating": null,
             "averagerating": null,
-            "mbid": "7",
+            "mbid": null,
             "summary": null,
             "time": 433,
             "yearformed": 0,
             "placeformed": null
         },
         {
-            "id": "34",
+            "id": "8",
             "name": "Comedown Kid",
             "prefix": null,
             "basename": "Comedown Kid",
             "albums": [
                 {
-                    "id": "12",
+                    "id": "6",
                     "name": "Buried in Nausea",
                     "prefix": null,
                     "basename": "Buried in Nausea",
                     "artist": {
-                        "id": "19",
+                        "id": "6",
                         "name": "Various Artists",
                         "prefix": "",
                         "basename": "Various Artists"
                     },
                     "artists": [
                         {
-                            "id": "19",
+                            "id": "6",
                             "name": "Various Artists",
                             "prefix": "",
                             "basename": "Various Artists"
@@ -212,58 +295,58 @@
                     ],
                     "songartists": [
                         {
-                            "id": "20",
-                            "name": "R\/B",
-                            "prefix": "",
-                            "basename": "R\/B"
-                        },
-                        {
-                            "id": "21",
-                            "name": "Tip-C (featuring Mike Beers)",
-                            "prefix": "",
-                            "basename": "Tip-C (featuring Mike Beers)"
-                        },
-                        {
-                            "id": "23",
-                            "name": "Manic Notion",
-                            "prefix": "",
-                            "basename": "Manic Notion"
-                        },
-                        {
-                            "id": "26",
-                            "name": "Stress Builds Character",
-                            "prefix": "",
-                            "basename": "Stress Builds Character"
-                        },
-                        {
-                            "id": "27",
-                            "name": "Chi.Otic",
-                            "prefix": "",
-                            "basename": "Chi.Otic"
-                        },
-                        {
-                            "id": "32",
+                            "id": "7",
                             "name": "Shorty Mac",
                             "prefix": "",
                             "basename": "Shorty Mac"
                         },
                         {
-                            "id": "33",
-                            "name": "MxBxCx",
-                            "prefix": "",
-                            "basename": "MxBxCx"
-                        },
-                        {
-                            "id": "34",
+                            "id": "8",
                             "name": "Comedown Kid",
                             "prefix": "",
                             "basename": "Comedown Kid"
                         },
                         {
-                            "id": "35",
+                            "id": "9",
+                            "name": "Stress Builds Character",
+                            "prefix": "",
+                            "basename": "Stress Builds Character"
+                        },
+                        {
+                            "id": "10",
                             "name": "Tip-C",
                             "prefix": "",
                             "basename": "Tip-C"
+                        },
+                        {
+                            "id": "11",
+                            "name": "Tip-C (featuring Mike Beers)",
+                            "prefix": "",
+                            "basename": "Tip-C (featuring Mike Beers)"
+                        },
+                        {
+                            "id": "12",
+                            "name": "Manic Notion",
+                            "prefix": "",
+                            "basename": "Manic Notion"
+                        },
+                        {
+                            "id": "13",
+                            "name": "R\/B",
+                            "prefix": "",
+                            "basename": "R\/B"
+                        },
+                        {
+                            "id": "14",
+                            "name": "MxBxCx",
+                            "prefix": "",
+                            "basename": "MxBxCx"
+                        },
+                        {
+                            "id": "15",
+                            "name": "Chi.Otic",
+                            "prefix": "",
+                            "basename": "Chi.Otic"
                         }
                     ],
                     "time": 1879,
@@ -274,11 +357,11 @@
                     "type": "compilation",
                     "genre": [
                         {
-                            "id": "7",
+                            "id": "6",
                             "name": "Punk"
                         }
                     ],
-                    "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -292,89 +375,14 @@
             "songs": [],
             "songcount": 1,
             "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=34&object_type=artist&id=288&name=art.jpg",
-            "has_art": true,
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false,
             "flag": false,
             "rating": null,
             "averagerating": null,
             "mbid": null,
             "summary": null,
             "time": 116,
-            "yearformed": 0,
-            "placeformed": null
-        },
-        {
-            "id": "36",
-            "name": "Comfort Fit",
-            "prefix": null,
-            "basename": "Comfort Fit",
-            "albums": [
-                {
-                    "id": "21",
-                    "name": "Forget and Remember",
-                    "prefix": null,
-                    "basename": "Forget and Remember",
-                    "artist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "artists": [
-                        {
-                            "id": "36",
-                            "name": "Comfort Fit",
-                            "prefix": "",
-                            "basename": "Comfort Fit"
-                        }
-                    ],
-                    "songartists": [
-                        {
-                            "id": "36",
-                            "name": "Comfort Fit",
-                            "prefix": "",
-                            "basename": "Comfort Fit"
-                        }
-                    ],
-                    "time": 4248,
-                    "year": 2005,
-                    "tracks": [],
-                    "songcount": 20,
-                    "diskcount": 1,
-                    "type": "album",
-                    "genre": [
-                        {
-                            "id": "8",
-                            "name": "Hip-Hop"
-                        }
-                    ],
-                    "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
-                    "has_art": true,
-                    "flag": false,
-                    "rating": null,
-                    "averagerating": null,
-                    "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
-                    "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a",
-                    "catalog": "4"
-                }
-            ],
-            "albumcount": 1,
-            "songs": [],
-            "songcount": 20,
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Hip-Hop"
-                }
-            ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=36&object_type=artist&id=320&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "mbid": "e6e2b787-0b4c-4267-8161-310399b101a5",
-            "summary": "Comfort Fit\u2019s(Boris Mezga) versatile influences range from early detroit techno and minimal electronica to jazz, broken beats and hip-hop. This makes it easy for him to invisibly switch between musical styles within a fingersnap, taking the listener onto long and exciting journies.\n\nWisely using music codes of genres such as hip-hop, dubstep and techno as a mere comic template, Comfort Fit has inspired hip-hop and techno artists around the world with his heavy beat techniques. ",
-            "time": 4248,
             "yearformed": 0,
             "placeformed": null
         }

@@ -1,3 +1,8 @@
 {
-    "success": "Synced episodes for podcast: 1"
+    "error": {
+        "errorCode": "4704",
+        "errorAction": "update_podcast",
+        "errorType": "filter",
+        "errorMessage": "Not Found: 1"
+    }
 }

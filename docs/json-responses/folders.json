@@ -1,6 +1,6 @@
 {
-    "total_count": 4,
-    "md5": "9a23d4b46692af86b5960815097e1260",
+    "total_count": 3,
+    "md5": "b642ae65c91ea7ad31b952a35c14339c",
     "folder": {
         "id": "-1",
         "title": "Home",
@@ -15,7 +15,7 @@
                 "title": "music",
                 "parent": "-1",
                 "path": "\/mnt\/files-music\/ampache-test\/music",
-                "time": 20702,
+                "time": 18203,
                 "art": "https:\/\/music.com.au\/images\/blankfolder.png",
                 "has_art": false,
                 "play_url": "",
@@ -23,12 +23,12 @@
                 "averagerating": null
             },
             {
-                "id": "23",
+                "id": "18",
                 "object_type": "folder",
                 "title": "podcast",
                 "parent": "-1",
                 "path": "\/mnt\/files-music\/ampache-test\/podcast",
-                "time": 3996,
+                "time": 0,
                 "art": "https:\/\/music.com.au\/images\/blankfolder.png",
                 "has_art": false,
                 "play_url": "",
@@ -36,25 +36,12 @@
                 "averagerating": null
             },
             {
-                "id": "19",
-                "object_type": "folder",
-                "title": "upload",
-                "parent": "-1",
-                "path": "\/mnt\/files-music\/ampache-test\/upload",
-                "time": 4248,
-                "art": "https:\/\/music.com.au\/images\/blankfolder.png",
-                "has_art": false,
-                "play_url": "",
-                "rating": null,
-                "averagerating": null
-            },
-            {
-                "id": "26",
+                "id": "20",
                 "object_type": "folder",
                 "title": "video",
                 "parent": "-1",
                 "path": "\/mnt\/files-music\/ampache-test\/video",
-                "time": 225,
+                "time": 193,
                 "art": "https:\/\/music.com.au\/images\/blankfolder.png",
                 "has_art": false,
                 "play_url": "",

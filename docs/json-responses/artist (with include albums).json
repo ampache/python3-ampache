@@ -1,83 +1,75 @@
 {
-    "id": "14",
-    "name": "Nofi\/found.",
+    "id": "16",
+    "name": "Synthetic",
     "prefix": null,
-    "basename": "Nofi\/found.",
+    "basename": "Synthetic",
     "albums": [
         {
-            "id": "8",
-            "name": "Nofi Devices",
+            "id": "7",
+            "name": "Colorsmoke EP",
             "prefix": null,
-            "basename": "Nofi Devices",
+            "basename": "Colorsmoke EP",
             "artist": {
-                "id": "14",
-                "name": "Nofi\/found.",
+                "id": "16",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "artists": [
                 {
-                    "id": "14",
-                    "name": "Nofi\/found.",
+                    "id": "16",
+                    "name": "Synthetic",
                     "prefix": "",
-                    "basename": "Nofi\/found."
+                    "basename": "Synthetic"
                 }
             ],
             "songartists": [
                 {
-                    "id": "14",
-                    "name": "Nofi\/found.",
+                    "id": "16",
+                    "name": "Synthetic",
                     "prefix": "",
-                    "basename": "Nofi\/found."
+                    "basename": "Synthetic"
                 }
             ],
-            "time": 4423,
-            "year": 0,
+            "time": 1884,
+            "year": 2007,
             "tracks": [],
-            "songcount": 11,
+            "songcount": 5,
             "diskcount": 1,
-            "type": null,
+            "type": "ep",
             "genre": [
                 {
-                    "id": "5",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "6",
-                    "name": "Dance"
+                    "id": "7",
+                    "name": "Electronic"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=7&name=art.png",
             "has_art": true,
             "flag": false,
-            "rating": 2,
+            "rating": null,
             "averagerating": null,
-            "mbid": null,
-            "mbid_group": null,
+            "mbid": "bda5b701-4df8-4247-8554-3a062a14a8a1",
+            "mbid_group": "2e7a95d5-8229-4906-89d1-d5bda7ffa42f",
             "catalog": "1"
         }
     ],
     "albumcount": 1,
     "songs": [],
-    "songcount": 11,
+    "songcount": 5,
     "genre": [
         {
-            "id": "5",
-            "name": "Electronica"
-        },
-        {
-            "id": "6",
-            "name": "Dance"
+            "id": "7",
+            "name": "Electronic"
         }
     ],
     "art": "https:\/\/music.com.au\/images\/blankalbum.png",
     "has_art": false,
     "flag": false,
-    "rating": 2,
+    "rating": null,
     "averagerating": null,
-    "mbid": null,
-    "summary": "Nofi\/found. is the work of Jeffrey Melton released prior to 2005. From the website:\nNofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. \u2019stateless\u2019). ",
-    "time": 4423,
+    "mbid": "5a3154f6-1d42-434b-93f9-ec060d978646",
+    "summary": null,
+    "time": 1884,
     "yearformed": 0,
     "placeformed": null
 }

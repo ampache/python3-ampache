@@ -295,10 +295,10 @@
             "widget": [
                 "select",
                 {
-                    "2": "admin",
-                    "3": "demo",
-                    "4": "user",
-                    "10": "generic"
+                    "1": "admin",
+                    "2": "demo",
+                    "3": "generic",
+                    "5": "user"
                 }
             ],
             "title": "Ratings"
@@ -570,10 +570,7 @@
             "widget": [
                 "select",
                 {
-                    "65": "Nofi",
-                    "3": "random - admin - private (admin)",
-                    "2": "random - admin - public (admin)",
-                    "4": "random - user - private"
+                    "1": "Example Playlist"
                 }
             ],
             "title": "Playlists"
@@ -585,24 +582,21 @@
             "widget": [
                 "select",
                 {
-                    "21": "admin - 02\/23\/2021 14:36:44 (admin)",
-                    "14": "Album 1* (System)",
-                    "13": "Album 2* (System)",
-                    "12": "Album 3* (System)",
-                    "11": "Album 4* (System)",
-                    "10": "Album 5* (System)",
-                    "9": "Artist 1* (System)",
-                    "8": "Artist 2* (System)",
-                    "7": "Artist 3* (System)",
-                    "6": "Artist 4* (System)",
-                    "5": "Artist 5* (System)",
-                    "19": "Song 1* (System)",
-                    "18": "Song 2* (System)",
-                    "17": "Song 3* (System)",
-                    "16": "Song 4* (System)",
-                    "15": "Song 5* (System)",
-                    "20": "Unplayed by me (demo)",
-                    "22": "user - 07\/18\/2024 11:54:12"
+                    "10": "Album 1* (System)",
+                    "9": "Album 2* (System)",
+                    "8": "Album 3*",
+                    "7": "Album 4* (System)",
+                    "6": "Album 5* (System)",
+                    "5": "Artist 1* (System)",
+                    "4": "Artist 2* (System)",
+                    "3": "Artist 3* (System)",
+                    "2": "Artist 4* (System)",
+                    "1": "Artist 5* (System)",
+                    "15": "Song 1* (System)",
+                    "14": "Song 2* (System)",
+                    "13": "Song 3* (System)",
+                    "12": "Song 4* (System)",
+                    "11": "Song 5* (System)"
                 }
             ],
             "title": "Playlists"
@@ -754,8 +748,7 @@
             "widget": [
                 "select",
                 {
-                    "1": "music",
-                    "4": "upload"
+                    "1": "music"
                 }
             ],
             "title": "File Data"

@@ -1,38 +1,47 @@
 {
-    "id": "10",
-    "name": "CARN\u00daN - MALKUTH (Demo 1996)",
+    "id": "5",
+    "name": "Nofi Devices",
     "prefix": null,
-    "basename": "CARN\u00daN - MALKUTH (Demo 1996)",
+    "basename": "Nofi Devices",
     "artist": {
-        "id": "16",
-        "name": "CARN\u00daN",
+        "id": "5",
+        "name": "Nofi\/found.",
         "prefix": "",
-        "basename": "CARN\u00daN"
+        "basename": "Nofi\/found."
     },
     "artists": [
         {
-            "id": "16",
-            "name": "CARN\u00daN",
+            "id": "5",
+            "name": "Nofi\/found.",
             "prefix": "",
-            "basename": "CARN\u00daN"
+            "basename": "Nofi\/found."
         }
     ],
     "songartists": [
         {
-            "id": "16",
-            "name": "CARN\u00daN",
+            "id": "5",
+            "name": "Nofi\/found.",
             "prefix": "",
-            "basename": "CARN\u00daN"
+            "basename": "Nofi\/found."
         }
     ],
-    "time": 3873,
-    "year": 1996,
+    "time": 4423,
+    "year": 1999,
     "tracks": [],
-    "songcount": 9,
+    "songcount": 11,
     "diskcount": 1,
     "type": null,
-    "genre": [],
-    "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&id=63&name=art.jpg",
+    "genre": [
+        {
+            "id": "4",
+            "name": "Electronica"
+        },
+        {
+            "id": "5",
+            "name": "Dance"
+        }
+    ],
+    "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
     "has_art": true,
     "flag": false,
     "rating": null,

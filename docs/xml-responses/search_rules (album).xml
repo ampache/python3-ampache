@@ -259,10 +259,10 @@
     <label><![CDATA[Another User]]></label>
     <type><![CDATA[user_numeric]]></type>
     <widget>
-      <select id="2"><![CDATA[admin]]></select>
-      <select id="3"><![CDATA[demo]]></select>
-      <select id="4"><![CDATA[user]]></select>
-      <select id="10"><![CDATA[generic]]></select>
+      <select id="1"><![CDATA[admin]]></select>
+      <select id="2"><![CDATA[demo]]></select>
+      <select id="3"><![CDATA[generic]]></select>
+      <select id="5"><![CDATA[user]]></select>
     </widget>
     <title><![CDATA[Ratings]]></title>
   </rule>
@@ -500,41 +500,26 @@
     </widget>
     <title><![CDATA[Genre]]></title>
   </rule>
-  <rule id="playlist">
-    <name><![CDATA[playlist]]></name>
-    <label><![CDATA[Playlist]]></label>
-    <type><![CDATA[boolean_subsearch]]></type>
-    <widget>
-      <select id="65"><![CDATA[Nofi]]></select>
-      <select id="3"><![CDATA[random - admin - private (admin)]]></select>
-      <select id="2"><![CDATA[random - admin - public (admin)]]></select>
-      <select id="4"><![CDATA[random - user - private]]></select>
-    </widget>
-    <title><![CDATA[Playlists]]></title>
-  </rule>
   <rule id="smartplaylist">
     <name><![CDATA[smartplaylist]]></name>
     <label><![CDATA[Smart Playlist]]></label>
     <type><![CDATA[boolean_subsearch]]></type>
     <widget>
-      <select id="21"><![CDATA[admin - 02/23/2021 14:36:44 (admin)]]></select>
-      <select id="14"><![CDATA[Album 1* (System)]]></select>
-      <select id="13"><![CDATA[Album 2* (System)]]></select>
-      <select id="12"><![CDATA[Album 3* (System)]]></select>
-      <select id="11"><![CDATA[Album 4* (System)]]></select>
-      <select id="10"><![CDATA[Album 5* (System)]]></select>
-      <select id="9"><![CDATA[Artist 1* (System)]]></select>
-      <select id="8"><![CDATA[Artist 2* (System)]]></select>
-      <select id="7"><![CDATA[Artist 3* (System)]]></select>
-      <select id="6"><![CDATA[Artist 4* (System)]]></select>
-      <select id="5"><![CDATA[Artist 5* (System)]]></select>
-      <select id="19"><![CDATA[Song 1* (System)]]></select>
-      <select id="18"><![CDATA[Song 2* (System)]]></select>
-      <select id="17"><![CDATA[Song 3* (System)]]></select>
-      <select id="16"><![CDATA[Song 4* (System)]]></select>
-      <select id="15"><![CDATA[Song 5* (System)]]></select>
-      <select id="20"><![CDATA[Unplayed by me (demo)]]></select>
-      <select id="22"><![CDATA[user - 07/18/2024 11:54:12]]></select>
+      <select id="10"><![CDATA[Album 1* (System)]]></select>
+      <select id="9"><![CDATA[Album 2* (System)]]></select>
+      <select id="8"><![CDATA[Album 3*]]></select>
+      <select id="7"><![CDATA[Album 4* (System)]]></select>
+      <select id="6"><![CDATA[Album 5* (System)]]></select>
+      <select id="5"><![CDATA[Artist 1* (System)]]></select>
+      <select id="4"><![CDATA[Artist 2* (System)]]></select>
+      <select id="3"><![CDATA[Artist 3* (System)]]></select>
+      <select id="2"><![CDATA[Artist 4* (System)]]></select>
+      <select id="1"><![CDATA[Artist 5* (System)]]></select>
+      <select id="15"><![CDATA[Song 1* (System)]]></select>
+      <select id="14"><![CDATA[Song 2* (System)]]></select>
+      <select id="13"><![CDATA[Song 3* (System)]]></select>
+      <select id="12"><![CDATA[Song 4* (System)]]></select>
+      <select id="11"><![CDATA[Song 5* (System)]]></select>
     </widget>
     <title><![CDATA[Playlists]]></title>
   </rule>
@@ -670,7 +655,6 @@
     <type><![CDATA[boolean_numeric]]></type>
     <widget>
       <select id="1"><![CDATA[music]]></select>
-      <select id="4"><![CDATA[upload]]></select>
     </widget>
     <title><![CDATA[File Data]]></title>
   </rule>

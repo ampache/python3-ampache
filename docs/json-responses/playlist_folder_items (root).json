@@ -4,89 +4,91 @@
         "name": "",
         "parent": "0",
         "sort_order": 0,
+        "type": "private",
+        "hidden": false,
         "items": 4,
         "contents": [
             {
                 "sort_order": 0,
-                "object_type": "playlist",
-                "playlist": {
-                    "id": "2",
-                    "name": "random - admin - public (admin)",
-                    "owner": "admin",
+                "object_type": "smartlist",
+                "smartlist": {
+                    "id": "smart_1",
+                    "name": "Artist 5* (System)",
+                    "owner": "System",
                     "user": {
-                        "id": "2",
-                        "username": "admin"
+                        "id": "-1",
+                        "username": "System"
                     },
-                    "items": 43,
+                    "items": 0,
                     "type": "public",
                     "art": "https://music.com.au/images/blankalbum.png",
                     "has_access": true,
                     "has_collaborate": true,
                     "has_art": false,
-                    "flag": true,
-                    "rating": null,
-                    "averagerating": null,
-                    "md5": null,
-                    "last_update": 1614054896,
-                    "time": 17786
-                }
-            },
-            {
-                "sort_order": 0,
-                "object_type": "playlist",
-                "playlist": {
-                    "id": "3",
-                    "name": "random - admin - private (admin)",
-                    "owner": "admin",
-                    "user": {
-                        "id": "2",
-                        "username": "admin"
-                    },
-                    "items": 43,
-                    "type": "private",
-                    "art": "https://music.com.au/images/blankalbum.png",
-                    "has_access": true,
-                    "has_collaborate": true,
-                    "has_art": false,
                     "flag": false,
                     "rating": null,
                     "averagerating": null,
                     "md5": null,
-                    "last_update": 1614054938,
-                    "time": 17875
-                }
-            },
-            {
-                "sort_order": 0,
-                "object_type": "playlist",
-                "playlist": {
-                    "id": "4",
-                    "name": "random - user - private",
-                    "owner": "user",
-                    "user": {
-                        "id": "4",
-                        "username": "user"
-                    },
-                    "items": 43,
-                    "type": "private",
-                    "art": "https://music.com.au/images/blankalbum.png",
-                    "has_access": true,
-                    "has_collaborate": true,
-                    "has_art": false,
-                    "flag": false,
-                    "rating": null,
-                    "averagerating": null,
-                    "md5": null,
-                    "last_update": 1614054938,
-                    "time": 17875
+                    "last_update": 0,
+                    "time": 0
                 }
             },
             {
                 "sort_order": 0,
                 "object_type": "smartlist",
                 "smartlist": {
-                    "id": "smart_5",
-                    "name": "Artist 5* (System)",
+                    "id": "smart_2",
+                    "name": "Artist 4* (System)",
+                    "owner": "System",
+                    "user": {
+                        "id": "-1",
+                        "username": "System"
+                    },
+                    "items": 0,
+                    "type": "public",
+                    "art": "https://music.com.au/images/blankalbum.png",
+                    "has_access": true,
+                    "has_collaborate": true,
+                    "has_art": false,
+                    "flag": false,
+                    "rating": null,
+                    "averagerating": null,
+                    "md5": null,
+                    "last_update": 0,
+                    "time": 0
+                }
+            },
+            {
+                "sort_order": 0,
+                "object_type": "smartlist",
+                "smartlist": {
+                    "id": "smart_3",
+                    "name": "Artist 3* (System)",
+                    "owner": "System",
+                    "user": {
+                        "id": "-1",
+                        "username": "System"
+                    },
+                    "items": 0,
+                    "type": "public",
+                    "art": "https://music.com.au/images/blankalbum.png",
+                    "has_access": true,
+                    "has_collaborate": true,
+                    "has_art": false,
+                    "flag": false,
+                    "rating": null,
+                    "averagerating": null,
+                    "md5": null,
+                    "last_update": 0,
+                    "time": 0
+                }
+            },
+            {
+                "sort_order": 0,
+                "object_type": "smartlist",
+                "smartlist": {
+                    "id": "smart_4",
+                    "name": "Artist 2* (System)",
                     "owner": "System",
                     "user": {
                         "id": "-1",

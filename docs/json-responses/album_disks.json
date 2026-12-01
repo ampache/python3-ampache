@@ -1,48 +1,101 @@
 {
     "total_count": 1,
-    "md5": "d63aca0b7e6237c7964320bd7fc95644",
+    "md5": "686c8315be36c96dc00d0d7ed3656b43",
     "album_disk": [
         {
-            "id": "7",
-            "name": "CARN\u00daN - MALKUTH (Demo 1996)",
+            "id": "6",
+            "name": "Buried in Nausea",
             "prefix": null,
-            "basename": "CARN\u00daN - MALKUTH (Demo 1996)",
+            "basename": "Buried in Nausea",
             "album": {
-                "id": "10",
-                "name": "CARN\u00daN - MALKUTH (Demo 1996)",
+                "id": "6",
+                "name": "Buried in Nausea",
                 "prefix": null,
-                "basename": "CARN\u00daN - MALKUTH (Demo 1996)"
+                "basename": "Buried in Nausea"
             },
             "artist": {
-                "id": "16",
-                "name": "CARN\u00daN",
+                "id": "6",
+                "name": "Various Artists",
                 "prefix": "",
-                "basename": "CARN\u00daN"
+                "basename": "Various Artists"
             },
             "artists": [
                 {
-                    "id": "16",
-                    "name": "CARN\u00daN",
+                    "id": "6",
+                    "name": "Various Artists",
                     "prefix": "",
-                    "basename": "CARN\u00daN"
+                    "basename": "Various Artists"
                 }
             ],
             "songartists": [
                 {
-                    "id": "16",
-                    "name": "CARN\u00daN",
+                    "id": "7",
+                    "name": "Shorty Mac",
                     "prefix": "",
-                    "basename": "CARN\u00daN"
+                    "basename": "Shorty Mac"
+                },
+                {
+                    "id": "8",
+                    "name": "Comedown Kid",
+                    "prefix": "",
+                    "basename": "Comedown Kid"
+                },
+                {
+                    "id": "9",
+                    "name": "Stress Builds Character",
+                    "prefix": "",
+                    "basename": "Stress Builds Character"
+                },
+                {
+                    "id": "10",
+                    "name": "Tip-C",
+                    "prefix": "",
+                    "basename": "Tip-C"
+                },
+                {
+                    "id": "11",
+                    "name": "Tip-C (featuring Mike Beers)",
+                    "prefix": "",
+                    "basename": "Tip-C (featuring Mike Beers)"
+                },
+                {
+                    "id": "12",
+                    "name": "Manic Notion",
+                    "prefix": "",
+                    "basename": "Manic Notion"
+                },
+                {
+                    "id": "13",
+                    "name": "R\/B",
+                    "prefix": "",
+                    "basename": "R\/B"
+                },
+                {
+                    "id": "14",
+                    "name": "MxBxCx",
+                    "prefix": "",
+                    "basename": "MxBxCx"
+                },
+                {
+                    "id": "15",
+                    "name": "Chi.Otic",
+                    "prefix": "",
+                    "basename": "Chi.Otic"
                 }
             ],
             "disk": 1,
             "disksubtitle": null,
-            "time": 3873,
-            "year": 1996,
+            "time": 1879,
+            "year": 2012,
             "tracks": [],
             "songcount": 9,
-            "type": null,
-            "genre": [],
+            "type": "compilation",
+            "genre": [
+                {
+                    "id": "6",
+                    "name": "Punk"
+                }
+            ],
             "art": "https:\/\/music.com.au\/images\/blankalbum.png",
             "has_art": true,
             "flag": false,

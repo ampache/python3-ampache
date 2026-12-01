@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>4</total_count>
-  <md5>9a23d4b46692af86b5960815097e1260</md5>
+  <total_count>3</total_count>
+  <md5>b642ae65c91ea7ad31b952a35c14339c</md5>
   <folder id="-1">
     <title>Home</title>
     <parent/>
@@ -14,43 +14,31 @@
         <title>music</title>
         <parent>-1</parent>
         <path>/media/music</path>
-        <time>20702</time>
+        <time>18203</time>
         <art>https://music.com.au/images/blankfolder.png</art>
         <has_art>0</has_art>
         <play_url/>
         <rating/>
         <averagerating/>
       </item>
-      <item id="23">
+      <item id="18">
         <object_type>folder</object_type>
         <title>podcast</title>
         <parent>-1</parent>
         <path>/media/podcast</path>
-        <time>3996</time>
+        <time>0</time>
         <art>https://music.com.au/images/blankfolder.png</art>
         <has_art>0</has_art>
         <play_url/>
         <rating/>
         <averagerating/>
       </item>
-      <item id="19">
-        <object_type>folder</object_type>
-        <title>upload</title>
-        <parent>-1</parent>
-        <path>/media/upload</path>
-        <time>4248</time>
-        <art>https://music.com.au/images/blankfolder.png</art>
-        <has_art>0</has_art>
-        <play_url/>
-        <rating/>
-        <averagerating/>
-      </item>
-      <item id="26">
+      <item id="20">
         <object_type>folder</object_type>
         <title>video</title>
         <parent>-1</parent>
         <path>/media/video</path>
-        <time>225</time>
+        <time>193</time>
         <art>https://music.com.au/images/blankfolder.png</art>
         <has_art>0</has_art>
         <play_url/>
