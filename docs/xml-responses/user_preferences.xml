@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <preference id="140">
+  <preference id="110">
     <name><![CDATA[notify_email]]></name>
     <level>25</level>
     <description><![CDATA[Allow E-mail notifications]]></description>
@@ -10,7 +10,7 @@
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="110">
+  <preference id="63">
     <name><![CDATA[demo_clear_sessions]]></name>
     <level>25</level>
     <description><![CDATA[Democratic - Clear votes for expired user sessions]]></description>
@@ -20,17 +20,7 @@
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="101">
-    <name><![CDATA[stream_beautiful_url]]></name>
-    <level>100</level>
-    <description><![CDATA[Enable URL Rewriting]]></description>
-    <value>1</value>
-    <type><![CDATA[boolean]]></type>
-    <category><![CDATA[streaming]]></category>
-    <subcategory><![CDATA[]]></subcategory>
-    <has_access><![CDATA[1]]></has_access>
-  </preference>
-  <preference id="31">
+  <preference id="96">
     <name><![CDATA[lang]]></name>
     <level>100</level>
     <description><![CDATA[Language]]></description>
@@ -80,27 +70,27 @@
       <value id="37"><![CDATA[zh_TW]]></value>
     </values>
   </preference>
-  <preference id="157">
+  <preference id="178">
     <name><![CDATA[unique_playlist]]></name>
     <level>25</level>
     <description><![CDATA[Only add unique items to playlists]]></description>
-    <value><![CDATA[]]></value>
+    <value>0</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[playlist]]></category>
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="183">
+  <preference id="32">
     <name><![CDATA[bookmark_latest]]></name>
     <level>25</level>
     <description><![CDATA[Only keep the latest media bookmark]]></description>
-    <value><![CDATA[]]></value>
+    <value>0</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[options]]></category>
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="32">
+  <preference id="120">
     <name><![CDATA[playlist_type]]></name>
     <level>100</level>
     <description><![CDATA[Playlist Type]]></description>
@@ -118,7 +108,7 @@
       <value id="5"><![CDATA[m3u]]></value>
     </values>
   </preference>
-  <preference id="222">
+  <preference id="141">
     <name><![CDATA[show_playlist_media_parent]]></name>
     <level>25</level>
     <description><![CDATA[Show Artist column on playlist media rows]]></description>
@@ -128,7 +118,17 @@
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="111">
+  <preference id="132">
+    <name><![CDATA[show_composer]]></name>
+    <level>25</level>
+    <description><![CDATA[Show Composer column on playlist media rows]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[playlist]]></category>
+    <subcategory><![CDATA[]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="133">
     <name><![CDATA[show_donate]]></name>
     <level>25</level>
     <description><![CDATA[Show donate button in footer]]></description>
@@ -138,7 +138,7 @@
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="211">
+  <preference id="74">
     <name><![CDATA[extended_playlist_links]]></name>
     <level>25</level>
     <description><![CDATA[Show extended links for playlist media]]></description>
@@ -148,27 +148,17 @@
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="240">
-    <name><![CDATA[temp_pref_json]]></name>
-    <level>100</level>
-    <description><![CDATA[]]></description>
-    <value>1</value>
-    <type><![CDATA[boolean]]></type>
-    <category><![CDATA[interface]]></category>
+  <preference id="6">
+    <name><![CDATA[rating_skip_minimum_stars]]></name>
+    <level>25</level>
+    <description><![CDATA[Skip songs rated this many stars or fewer when playing an album (0 is off)]]></description>
+    <value>0</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[playlist]]></category>
     <subcategory><![CDATA[]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="241">
-    <name><![CDATA[temp_pref_xml]]></name>
-    <level>100</level>
-    <description><![CDATA[]]></description>
-    <value>1</value>
-    <type><![CDATA[boolean]]></type>
-    <category><![CDATA[interface]]></category>
-    <subcategory><![CDATA[]]></subcategory>
-    <has_access><![CDATA[1]]></has_access>
-  </preference>
-  <preference id="165">
+  <preference id="20">
     <name><![CDATA[api_enable_3]]></name>
     <level>25</level>
     <description><![CDATA[Allow Ampache API3 responses]]></description>
@@ -178,7 +168,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="166">
+  <preference id="21">
     <name><![CDATA[api_enable_4]]></name>
     <level>25</level>
     <description><![CDATA[Allow Ampache API4 responses]]></description>
@@ -188,7 +178,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="167">
+  <preference id="22">
     <name><![CDATA[api_enable_5]]></name>
     <level>25</level>
     <description><![CDATA[Allow Ampache API5 responses]]></description>
@@ -198,7 +188,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="176">
+  <preference id="23">
     <name><![CDATA[api_enable_6]]></name>
     <level>25</level>
     <description><![CDATA[Allow Ampache API6 responses]]></description>
@@ -208,7 +198,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="226">
+  <preference id="24">
     <name><![CDATA[api_enable_8]]></name>
     <level>25</level>
     <description><![CDATA[Allow Ampache API8 responses]]></description>
@@ -218,7 +208,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="223">
+  <preference id="168">
     <name><![CDATA[subsonic_legacy]]></name>
     <level>25</level>
     <description><![CDATA[Enable legacy Subsonic API responses for compatibility issues]]></description>
@@ -228,7 +218,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="168">
+  <preference id="25">
     <name><![CDATA[api_force_version]]></name>
     <level>25</level>
     <description><![CDATA[Force a specific API response no matter what version you send]]></description>
@@ -243,9 +233,10 @@
       <value id="2"><![CDATA[4]]></value>
       <value id="3"><![CDATA[5]]></value>
       <value id="4"><![CDATA[6]]></value>
+      <value id="5"><![CDATA[8]]></value>
     </values>
   </preference>
-  <preference id="224">
+  <preference id="167">
     <name><![CDATA[subsonic_force_album_artist]]></name>
     <level>25</level>
     <description><![CDATA[Force Album Artist for Subsonic API responses]]></description>
@@ -255,7 +246,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="204">
+  <preference id="19">
     <name><![CDATA[api_always_download]]></name>
     <level>25</level>
     <description><![CDATA[Force API streams to download. (Enable scrobble in your client to record stats)]]></description>
@@ -265,7 +256,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="164">
+  <preference id="165">
     <name><![CDATA[subsonic_always_download]]></name>
     <level>25</level>
     <description><![CDATA[Force Subsonic streams to download. (Enable scrobble in your client to record stats)]]></description>
@@ -275,7 +266,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="170">
+  <preference id="26">
     <name><![CDATA[api_hidden_playlists]]></name>
     <level>25</level>
     <description><![CDATA[Hide playlists in Subsonic and API clients that start with this string]]></description>
@@ -285,7 +276,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="171">
+  <preference id="27">
     <name><![CDATA[api_hide_dupe_searches]]></name>
     <level>25</level>
     <description><![CDATA[Hide smartlists that match playlist names in Subsonic and API clients]]></description>
@@ -295,7 +286,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="225">
+  <preference id="169">
     <name><![CDATA[subsonic_single_user_data]]></name>
     <level>25</level>
     <description><![CDATA[Use single user data for Subsonic API responses]]></description>
@@ -305,7 +296,7 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="153">
+  <preference id="99">
     <name><![CDATA[libitem_browse_alpha]]></name>
     <level>75</level>
     <description><![CDATA[Alphabet browsing by default for following library items (album,artist,...)]]></description>
@@ -315,7 +306,7 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="161">
+  <preference id="189">
     <name><![CDATA[use_original_year]]></name>
     <level>25</level>
     <description><![CDATA[Browse by Original Year for albums (falls back to Year)]]></description>
@@ -325,7 +316,7 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="163">
+  <preference id="84">
     <name><![CDATA[hide_genres]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Genre column in browse table rows]]></description>
@@ -335,7 +326,17 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="162">
+  <preference id="85">
+    <name><![CDATA[hide_moods]]></name>
+    <level>25</level>
+    <description><![CDATA[Hide the Mood column in browse table rows]]></description>
+    <value>1</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[browse]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="86">
     <name><![CDATA[hide_single_artist]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Song Artist column for Albums with one Artist]]></description>
@@ -345,7 +346,7 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="84">
+  <preference id="140">
     <name><![CDATA[show_played_times]]></name>
     <level>25</level>
     <description><![CDATA[Show # played]]></description>
@@ -355,7 +356,7 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="154">
+  <preference id="143">
     <name><![CDATA[show_skipped_times]]></name>
     <level>25</level>
     <description><![CDATA[Show # skipped]]></description>
@@ -365,7 +366,7 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="179">
+  <preference id="139">
     <name><![CDATA[show_original_year]]></name>
     <level>25</level>
     <description><![CDATA[Show Album original year on links (if available)]]></description>
@@ -375,7 +376,7 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="178">
+  <preference id="144">
     <name><![CDATA[show_subtitle]]></name>
     <level>25</level>
     <description><![CDATA[Show Album subtitle on links (if available)]]></description>
@@ -385,17 +386,17 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="149">
+  <preference id="38">
     <name><![CDATA[browse_filter]]></name>
     <level>25</level>
     <description><![CDATA[Show filter box on browse]]></description>
-    <value>0</value>
+    <value>1</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="160">
+  <preference id="136">
     <name><![CDATA[show_license]]></name>
     <level>25</level>
     <description><![CDATA[Show License]]></description>
@@ -405,7 +406,7 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="169">
+  <preference id="142">
     <name><![CDATA[show_playlist_username]]></name>
     <level>25</level>
     <description><![CDATA[Show playlist owner username in titles]]></description>
@@ -415,7 +416,47 @@
     <subcategory><![CDATA[browse]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="214">
+  <preference id="204">
+    <name><![CDATA[catalogfav_gridview]]></name>
+    <level>25</level>
+    <description><![CDATA[Catalog favorites grid view display]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[catalog favorites]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="203">
+    <name><![CDATA[catalogfav_max_items]]></name>
+    <level>25</level>
+    <description><![CDATA[Catalog favorites max items]]></description>
+    <value>5</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[catalog favorites]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="206">
+    <name><![CDATA[catalogfav_compact]]></name>
+    <level>25</level>
+    <description><![CDATA[Catalog favorites media row display]]></description>
+    <value>1</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[catalog favorites]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="205">
+    <name><![CDATA[catalogfav_order]]></name>
+    <level>25</level>
+    <description><![CDATA[Plugin CSS order]]></description>
+    <value>5</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[catalog favorites]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="36">
     <name><![CDATA[browse_album_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Album browse]]></description>
@@ -425,7 +466,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="215">
+  <preference id="35">
     <name><![CDATA[browse_album_disk_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Album Disk browse]]></description>
@@ -435,7 +476,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="216">
+  <preference id="37">
     <name><![CDATA[browse_artist_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Artist browse]]></description>
@@ -445,7 +486,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="218">
+  <preference id="40">
     <name><![CDATA[browse_playlist_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Playlist browse]]></description>
@@ -455,7 +496,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="220">
+  <preference id="42">
     <name><![CDATA[browse_podcast_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Podcast browse]]></description>
@@ -465,7 +506,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="221">
+  <preference id="41">
     <name><![CDATA[browse_podcast_episode_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Podcast Episode browse]]></description>
@@ -475,7 +516,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="217">
+  <preference id="39">
     <name><![CDATA[browse_live_stream_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Radio Station browse]]></description>
@@ -485,7 +526,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="213">
+  <preference id="43">
     <name><![CDATA[browse_song_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Song browse]]></description>
@@ -495,7 +536,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="219">
+  <preference id="44">
     <name><![CDATA[browse_video_grid_view]]></name>
     <level>25</level>
     <description><![CDATA[Force Grid View on Video browse]]></description>
@@ -505,7 +546,7 @@
     <subcategory><![CDATA[cookies]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="151">
+  <preference id="50">
     <name><![CDATA[custom_blankalbum]]></name>
     <level>75</level>
     <description><![CDATA[Custom blank album default image]]></description>
@@ -515,7 +556,7 @@
     <subcategory><![CDATA[custom]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="155">
+  <preference id="51">
     <name><![CDATA[custom_datetime]]></name>
     <level>25</level>
     <description><![CDATA[Custom datetime]]></description>
@@ -525,7 +566,7 @@
     <subcategory><![CDATA[custom]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="182">
+  <preference id="60">
     <name><![CDATA[custom_timezone]]></name>
     <level>25</level>
     <description><![CDATA[Custom timezone (Override PHP date.timezone)]]></description>
@@ -535,7 +576,7 @@
     <subcategory><![CDATA[custom]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="129">
+  <preference id="58">
     <name><![CDATA[custom_logo]]></name>
     <level>25</level>
     <description><![CDATA[Custom URL - Logo]]></description>
@@ -545,7 +586,7 @@
     <subcategory><![CDATA[custom]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="196">
+  <preference id="57">
     <name><![CDATA[custom_logo_user]]></name>
     <level>25</level>
     <description><![CDATA[Custom URL - Use your avatar for header logo]]></description>
@@ -555,27 +596,27 @@
     <subcategory><![CDATA[custom]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="22">
-    <name><![CDATA[site_title]]></name>
+  <preference id="69">
+    <name><![CDATA[embed_player]]></name>
     <level>100</level>
-    <description><![CDATA[Website Title]]></description>
-    <value><![CDATA[Ampache :: For the Love of Music]]></value>
-    <type><![CDATA[string]]></type>
-    <category><![CDATA[interface]]></category>
-    <subcategory><![CDATA[custom]]></subcategory>
-    <has_access><![CDATA[1]]></has_access>
-  </preference>
-  <preference id="45">
-    <name><![CDATA[allow_democratic_playback]]></name>
-    <level>100</level>
-    <description><![CDATA[Allow Democratic Play]]></description>
-    <value>1</value>
+    <description><![CDATA[Allow an embedded player when a link to this server is posted on another site]]></description>
+    <value>0</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[options]]></category>
     <subcategory><![CDATA[feature]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="1">
+  <preference id="11">
+    <name><![CDATA[allow_democratic_playback]]></name>
+    <level>100</level>
+    <description><![CDATA[Allow Democratic Play]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[options]]></category>
+    <subcategory><![CDATA[feature]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="68">
     <name><![CDATA[download]]></name>
     <level>100</level>
     <description><![CDATA[Allow Downloads]]></description>
@@ -585,7 +626,7 @@
     <subcategory><![CDATA[feature]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="102">
+  <preference id="128">
     <name><![CDATA[share]]></name>
     <level>100</level>
     <description><![CDATA[Allow Share]]></description>
@@ -595,7 +636,7 @@
     <subcategory><![CDATA[feature]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="44">
+  <preference id="16">
     <name><![CDATA[allow_stream_playback]]></name>
     <level>100</level>
     <description><![CDATA[Allow Streaming]]></description>
@@ -605,7 +646,7 @@
     <subcategory><![CDATA[feature]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="121">
+  <preference id="18">
     <name><![CDATA[allow_video]]></name>
     <level>75</level>
     <description><![CDATA[Allow Video Features]]></description>
@@ -615,7 +656,7 @@
     <subcategory><![CDATA[feature]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="82">
+  <preference id="111">
     <name><![CDATA[now_playing_per_user]]></name>
     <level>50</level>
     <description><![CDATA[Now Playing filtered per user]]></description>
@@ -625,37 +666,37 @@
     <subcategory><![CDATA[home]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="158">
+  <preference id="114">
     <name><![CDATA[of_the_moment]]></name>
     <level>25</level>
     <description><![CDATA[Set the amount of items Album/Video of the Moment will display]]></description>
-    <value><![CDATA[]]></value>
+    <value>6</value>
     <type><![CDATA[integer]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[home]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="125">
+  <preference id="87">
     <name><![CDATA[home_moment_albums]]></name>
     <level>25</level>
     <description><![CDATA[Show Albums of the Moment]]></description>
-    <value>1</value>
-    <type><![CDATA[boolean]]></type>
-    <category><![CDATA[interface]]></category>
-    <subcategory><![CDATA[home]]></subcategory>
-    <has_access><![CDATA[1]]></has_access>
-  </preference>
-  <preference id="186">
-    <name><![CDATA[home_recently_played_all]]></name>
-    <level>25</level>
-    <description><![CDATA[Show all media types in Recently Played]]></description>
     <value>0</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[home]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="128">
+  <preference id="90">
+    <name><![CDATA[home_recently_played_all]]></name>
+    <level>25</level>
+    <description><![CDATA[Show all media types in Recently Played]]></description>
+    <value>1</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[home]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="89">
     <name><![CDATA[home_now_playing]]></name>
     <level>25</level>
     <description><![CDATA[Show Now Playing]]></description>
@@ -665,7 +706,7 @@
     <subcategory><![CDATA[home]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="127">
+  <preference id="91">
     <name><![CDATA[home_recently_played]]></name>
     <level>25</level>
     <description><![CDATA[Show Recently Played]]></description>
@@ -675,17 +716,17 @@
     <subcategory><![CDATA[home]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="126">
+  <preference id="88">
     <name><![CDATA[home_moment_videos]]></name>
     <level>25</level>
     <description><![CDATA[Show Videos of the Moment]]></description>
-    <value>1</value>
+    <value>0</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[home]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="197">
+  <preference id="93">
     <name><![CDATA[index_dashboard_form]]></name>
     <level>25</level>
     <description><![CDATA[Use Dashboard links for the index page header]]></description>
@@ -695,17 +736,87 @@
     <subcategory><![CDATA[home]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="83">
+  <preference id="196">
+    <name><![CDATA[homedash_max_items]]></name>
+    <level>25</level>
+    <description><![CDATA[Home Dashboard max items]]></description>
+    <value>6</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[home dashboard]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="198">
+    <name><![CDATA[homedash_newest]]></name>
+    <level>25</level>
+    <description><![CDATA[Newest]]></description>
+    <value>1</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[home dashboard]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="202">
+    <name><![CDATA[homedash_order]]></name>
+    <level>25</level>
+    <description><![CDATA[Plugin CSS order]]></description>
+    <value>0</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[home dashboard]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="201">
+    <name><![CDATA[homedash_popular]]></name>
+    <level>25</level>
+    <description><![CDATA[Popular]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[home dashboard]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="197">
+    <name><![CDATA[homedash_random]]></name>
+    <level>25</level>
+    <description><![CDATA[Random]]></description>
+    <value>1</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[home dashboard]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="199">
+    <name><![CDATA[homedash_recent]]></name>
+    <level>25</level>
+    <description><![CDATA[Recent]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[home dashboard]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="200">
+    <name><![CDATA[homedash_trending]]></name>
+    <level>25</level>
+    <description><![CDATA[Trending]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[home dashboard]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="10">
     <name><![CDATA[album_sort]]></name>
     <level>25</level>
     <description><![CDATA[Album - Default sort]]></description>
-    <value>0</value>
+    <value><![CDATA[default]]></value>
     <type><![CDATA[string]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="108">
+  <preference id="7">
     <name><![CDATA[album_group]]></name>
     <level>25</level>
     <description><![CDATA[Album - Group multiple disks]]></description>
@@ -715,7 +826,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="122">
+  <preference id="9">
     <name><![CDATA[album_release_type]]></name>
     <level>25</level>
     <description><![CDATA[Album - Group per release type]]></description>
@@ -725,7 +836,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="130">
+  <preference id="8">
     <name><![CDATA[album_release_type_sort]]></name>
     <level>25</level>
     <description><![CDATA[Album - Group per release type sort]]></description>
@@ -735,7 +846,27 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="146">
+  <preference id="5">
+    <name><![CDATA[rating_browse_minimum_stars]]></name>
+    <level>25</level>
+    <description><![CDATA[Hide albums and artists rated this many stars or fewer]]></description>
+    <value>1</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[library]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="4">
+    <name><![CDATA[rating_browse_filter]]></name>
+    <level>25</level>
+    <description><![CDATA[Hide low rated albums and artists from browse, random picks and stats]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[library]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="100">
     <name><![CDATA[libitem_contextmenu]]></name>
     <level>0</level>
     <description><![CDATA[Library item context menu]]></description>
@@ -745,7 +876,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="209">
+  <preference id="75">
     <name><![CDATA[external_links_bandcamp]]></name>
     <level>25</level>
     <description><![CDATA[Show Bandcamp search icon on library items]]></description>
@@ -755,7 +886,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="212">
+  <preference id="76">
     <name><![CDATA[external_links_discogs]]></name>
     <level>25</level>
     <description><![CDATA[Show Discogs search icon on library items]]></description>
@@ -765,7 +896,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="206">
+  <preference id="77">
     <name><![CDATA[external_links_duckduckgo]]></name>
     <level>25</level>
     <description><![CDATA[Show DuckDuckGo search icon on library items]]></description>
@@ -775,7 +906,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="205">
+  <preference id="78">
     <name><![CDATA[external_links_google]]></name>
     <level>25</level>
     <description><![CDATA[Show Google search icon on library items]]></description>
@@ -785,7 +916,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="208">
+  <preference id="79">
     <name><![CDATA[external_links_lastfm]]></name>
     <level>25</level>
     <description><![CDATA[Show Last.fm search icon on library items]]></description>
@@ -795,7 +926,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="210">
+  <preference id="80">
     <name><![CDATA[external_links_musicbrainz]]></name>
     <level>25</level>
     <description><![CDATA[Show MusicBrainz search icon on library items]]></description>
@@ -805,7 +936,7 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="207">
+  <preference id="81">
     <name><![CDATA[external_links_wikipedia]]></name>
     <level>25</level>
     <description><![CDATA[Show Wikipedia search icon on library items]]></description>
@@ -815,21 +946,21 @@
     <subcategory><![CDATA[library]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="46">
+  <preference id="12">
     <name><![CDATA[allow_localplay_playback]]></name>
     <level>100</level>
     <description><![CDATA[Allow Localplay Play]]></description>
-    <value>1</value>
+    <value>0</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[options]]></category>
     <subcategory><![CDATA[localplay]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="40">
+  <preference id="102">
     <name><![CDATA[localplay_level]]></name>
     <level>100</level>
     <description><![CDATA[Localplay Access]]></description>
-    <value>100</value>
+    <value>0</value>
     <type><![CDATA[special]]></type>
     <category><![CDATA[options]]></category>
     <subcategory><![CDATA[localplay]]></subcategory>
@@ -843,7 +974,7 @@
       <value id="5"><![CDATA[100]]></value>
     </values>
   </preference>
-  <preference id="41">
+  <preference id="101">
     <name><![CDATA[localplay_controller]]></name>
     <level>100</level>
     <description><![CDATA[Localplay Type]]></description>
@@ -860,7 +991,27 @@
       <value id="4"><![CDATA[xbmc]]></value>
     </values>
   </preference>
-  <preference id="131">
+  <preference id="109">
+    <name><![CDATA[musicbrainz_throttle]]></name>
+    <level>100</level>
+    <description><![CDATA[Hundredths of a second to wait between MusicBrainz calls, 0 to disable for your own mirror]]></description>
+    <value>100</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[musicbrainz]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="108">
+    <name><![CDATA[musicbrainz_server]]></name>
+    <level>100</level>
+    <description><![CDATA[MusicBrainz server URL, empty for musicbrainz.org]]></description>
+    <value><![CDATA[]]></value>
+    <type><![CDATA[string]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[musicbrainz]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="46">
     <name><![CDATA[browser_notify]]></name>
     <level>25</level>
     <description><![CDATA[Web Player browser notifications]]></description>
@@ -870,7 +1021,7 @@
     <subcategory><![CDATA[notification]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="132">
+  <preference id="45">
     <name><![CDATA[browser_notify_timeout]]></name>
     <level>25</level>
     <description><![CDATA[Web Player browser notifications timeout (seconds)]]></description>
@@ -880,7 +1031,27 @@
     <subcategory><![CDATA[notification]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="104">
+  <preference id="207">
+    <name><![CDATA[personalfav_display]]></name>
+    <level>25</level>
+    <description><![CDATA[Personal favorites on the homepage]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[personal favorites]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="210">
+    <name><![CDATA[personalfav_order]]></name>
+    <level>25</level>
+    <description><![CDATA[Plugin CSS order]]></description>
+    <value>0</value>
+    <type><![CDATA[integer]]></type>
+    <category><![CDATA[plugins]]></category>
+    <subcategory><![CDATA[personal favorites]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="161">
     <name><![CDATA[slideshow_time]]></name>
     <level>25</level>
     <description><![CDATA[Artist slideshow inactivity time]]></description>
@@ -890,7 +1061,7 @@
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="100">
+  <preference id="193">
     <name><![CDATA[webplayer_pausetabs]]></name>
     <level>25</level>
     <description><![CDATA[Auto-pause between tabs]]></description>
@@ -900,7 +1071,7 @@
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="105">
+  <preference id="33">
     <name><![CDATA[broadcast_by_default]]></name>
     <level>25</level>
     <description><![CDATA[Broadcast web player by default]]></description>
@@ -910,7 +1081,7 @@
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="99">
+  <preference id="192">
     <name><![CDATA[webplayer_confirmclose]]></name>
     <level>25</level>
     <description><![CDATA[Confirmation when closing current playing window]]></description>
@@ -920,7 +1091,7 @@
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="124">
+  <preference id="65">
     <name><![CDATA[direct_play_limit]]></name>
     <level>25</level>
     <description><![CDATA[Limit direct play to maximum media count]]></description>
@@ -930,7 +1101,7 @@
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="175">
+  <preference id="194">
     <name><![CDATA[webplayer_removeplayed]]></name>
     <level>25</level>
     <description><![CDATA[Remove tracks before the current playlist item in the webplayer when played]]></description>
@@ -949,7 +1120,7 @@
       <value id="6"><![CDATA[999]]></value>
     </values>
   </preference>
-  <preference id="239">
+  <preference id="34">
     <name><![CDATA[broadcast_private]]></name>
     <level>25</level>
     <description><![CDATA[Require a session to listen to my broadcasts]]></description>
@@ -959,37 +1130,37 @@
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="85">
+  <preference id="162">
     <name><![CDATA[song_page_title]]></name>
     <level>25</level>
-    <description><![CDATA[Show current song in Web Player page title]]></description>
+    <description><![CDATA[Show current song in Web player page title]]></description>
     <value>1</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="69">
+  <preference id="137">
     <name><![CDATA[show_lyrics]]></name>
     <level>0</level>
     <description><![CDATA[Show lyrics]]></description>
-    <value>0</value>
+    <value>1</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="187">
+  <preference id="145">
     <name><![CDATA[show_wrapped]]></name>
     <level>25</level>
     <description><![CDATA[Enable access to your personal "Spotify Wrapped" from your user page]]></description>
-    <value>0</value>
+    <value>1</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[privacy]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="90">
+  <preference id="13">
     <name><![CDATA[allow_personal_info_now]]></name>
     <level>25</level>
     <description><![CDATA[Share Now Playing information]]></description>
@@ -999,7 +1170,7 @@
     <subcategory><![CDATA[privacy]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="91">
+  <preference id="14">
     <name><![CDATA[allow_personal_info_recent]]></name>
     <level>25</level>
     <description><![CDATA[Share Recently Played information]]></description>
@@ -1009,17 +1180,7 @@
     <subcategory><![CDATA[privacy]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="93">
-    <name><![CDATA[allow_personal_info_agent]]></name>
-    <level>25</level>
-    <description><![CDATA[Share Recently Played information - Allow access to streaming agent]]></description>
-    <value>1</value>
-    <type><![CDATA[boolean]]></type>
-    <category><![CDATA[interface]]></category>
-    <subcategory><![CDATA[privacy]]></subcategory>
-    <has_access><![CDATA[1]]></has_access>
-  </preference>
-  <preference id="92">
+  <preference id="15">
     <name><![CDATA[allow_personal_info_time]]></name>
     <level>25</level>
     <description><![CDATA[Share Recently Played information - Allow access to streaming date/time]]></description>
@@ -1029,9 +1190,9 @@
     <subcategory><![CDATA[privacy]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="51">
+  <preference id="116">
     <name><![CDATA[offset_limit]]></name>
-    <level>5</level>
+    <level>0</level>
     <description><![CDATA[Offset Limit]]></description>
     <value>50</value>
     <type><![CDATA[integer]]></type>
@@ -1039,7 +1200,7 @@
     <subcategory><![CDATA[query]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="4">
+  <preference id="123">
     <name><![CDATA[popular_threshold]]></name>
     <level>25</level>
     <description><![CDATA[Popular Threshold]]></description>
@@ -1049,9 +1210,9 @@
     <subcategory><![CDATA[query]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="47">
+  <preference id="163">
     <name><![CDATA[stats_threshold]]></name>
-    <level>75</level>
+    <level>25</level>
     <description><![CDATA[Statistics Day Threshold]]></description>
     <value>7</value>
     <type><![CDATA[integer]]></type>
@@ -1059,7 +1220,17 @@
     <subcategory><![CDATA[query]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="198">
+  <preference id="126">
+    <name><![CDATA[rightbar_always_show]]></name>
+    <level>25</level>
+    <description><![CDATA[Always show the rightbar]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[sidebar]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="154">
     <name><![CDATA[sidebar_order_browse]]></name>
     <level>25</level>
     <description><![CDATA[Custom CSS Order - Browse]]></description>
@@ -1069,7 +1240,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="199">
+  <preference id="155">
     <name><![CDATA[sidebar_order_dashboard]]></name>
     <level>25</level>
     <description><![CDATA[Custom CSS Order - Dashboard]]></description>
@@ -1079,7 +1250,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="203">
+  <preference id="156">
     <name><![CDATA[sidebar_order_information]]></name>
     <level>25</level>
     <description><![CDATA[Custom CSS Order - Information]]></description>
@@ -1089,7 +1260,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="201">
+  <preference id="157">
     <name><![CDATA[sidebar_order_playlist]]></name>
     <level>25</level>
     <description><![CDATA[Custom CSS Order - Playlist]]></description>
@@ -1099,7 +1270,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="202">
+  <preference id="158">
     <name><![CDATA[sidebar_order_search]]></name>
     <level>25</level>
     <description><![CDATA[Custom CSS Order - Search]]></description>
@@ -1109,17 +1280,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="200">
-    <name><![CDATA[sidebar_order_video]]></name>
-    <level>25</level>
-    <description><![CDATA[Custom CSS Order - Video]]></description>
-    <value>20</value>
-    <type><![CDATA[integer]]></type>
-    <category><![CDATA[interface]]></category>
-    <subcategory><![CDATA[sidebar]]></subcategory>
-    <has_access><![CDATA[1]]></has_access>
-  </preference>
-  <preference id="188">
+  <preference id="151">
     <name><![CDATA[sidebar_hide_switcher]]></name>
     <level>25</level>
     <description><![CDATA[Hide sidebar switcher arrows]]></description>
@@ -1129,7 +1290,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="189">
+  <preference id="146">
     <name><![CDATA[sidebar_hide_browse]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Browse menu in the sidebar]]></description>
@@ -1139,7 +1300,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="190">
+  <preference id="147">
     <name><![CDATA[sidebar_hide_dashboard]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Dashboard menu in the sidebar]]></description>
@@ -1149,7 +1310,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="194">
+  <preference id="148">
     <name><![CDATA[sidebar_hide_information]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Information menu in the sidebar]]></description>
@@ -1159,7 +1320,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="193">
+  <preference id="149">
     <name><![CDATA[sidebar_hide_playlist]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Playlist menu in the sidebar]]></description>
@@ -1169,7 +1330,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="192">
+  <preference id="150">
     <name><![CDATA[sidebar_hide_search]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Search menu in the sidebar]]></description>
@@ -1179,7 +1340,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="191">
+  <preference id="152">
     <name><![CDATA[sidebar_hide_video]]></name>
     <level>25</level>
     <description><![CDATA[Hide the Video menu in the sidebar]]></description>
@@ -1189,7 +1350,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="150">
+  <preference id="153">
     <name><![CDATA[sidebar_light]]></name>
     <level>25</level>
     <description><![CDATA[Light sidebar by default]]></description>
@@ -1199,7 +1360,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="172">
+  <preference id="129">
     <name><![CDATA[show_album_artist]]></name>
     <level>25</level>
     <description><![CDATA[Show 'Album Artists' link in the main sidebar]]></description>
@@ -1209,7 +1370,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="173">
+  <preference id="130">
     <name><![CDATA[show_artist]]></name>
     <level>25</level>
     <description><![CDATA[Show 'Artists' link in the main sidebar]]></description>
@@ -1219,7 +1380,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="238">
+  <preference id="131">
     <name><![CDATA[show_collection]]></name>
     <level>25</level>
     <description><![CDATA[Show 'Collections' link in the main sidebar]]></description>
@@ -1229,7 +1390,7 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="227">
+  <preference id="134">
     <name><![CDATA[show_folder]]></name>
     <level>25</level>
     <description><![CDATA[Show 'Folders' link in the main sidebar]]></description>
@@ -1239,7 +1400,37 @@
     <subcategory><![CDATA[sidebar]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="94">
+  <preference id="138">
+    <name><![CDATA[show_mood]]></name>
+    <level>25</level>
+    <description><![CDATA[Show 'Moods' link in the main sidebar]]></description>
+    <value>1</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[sidebar]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="112">
+    <name><![CDATA[generated_art]]></name>
+    <level>25</level>
+    <description><![CDATA[Draw artwork for items that have no cover]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[theme]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="113">
+    <name><![CDATA[generated_art_template]]></name>
+    <level>25</level>
+    <description><![CDATA[Drawn artwork template]]></description>
+    <value><![CDATA[auto]]></value>
+    <type><![CDATA[string]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[theme]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="177">
     <name><![CDATA[ui_fixed]]></name>
     <level>25</level>
     <description><![CDATA[Fix header position on compatible themes]]></description>
@@ -1249,7 +1440,7 @@
     <subcategory><![CDATA[theme]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="234">
+  <preference id="106">
     <name><![CDATA[mini_player]]></name>
     <level>100</level>
     <description><![CDATA[Lock this user into the mini player interface]]></description>
@@ -1259,7 +1450,17 @@
     <subcategory><![CDATA[theme]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="109">
+  <preference id="115">
+    <name><![CDATA[page_title_icons]]></name>
+    <level>25</level>
+    <description><![CDATA[Show an icon for the page type in the browser tab title]]></description>
+    <value>0</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
+    <subcategory><![CDATA[theme]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="172">
     <name><![CDATA[topmenu]]></name>
     <level>25</level>
     <description><![CDATA[Top menu]]></description>
@@ -1269,7 +1470,7 @@
     <subcategory><![CDATA[theme]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="55">
+  <preference id="176">
     <name><![CDATA[transcode]]></name>
     <level>25</level>
     <description><![CDATA[Allow Transcoding]]></description>
@@ -1279,7 +1480,7 @@
     <subcategory><![CDATA[transcoding]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="52">
+  <preference id="125">
     <name><![CDATA[rate_limit]]></name>
     <level>100</level>
     <description><![CDATA[Download Rate Limit]]></description>
@@ -1289,7 +1490,7 @@
     <subcategory><![CDATA[transcoding]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="232">
+  <preference id="104">
     <name><![CDATA[max_bit_rate]]></name>
     <level>25</level>
     <description><![CDATA[Maximum transcode bitrate for dynamic downsampling in bps (0 = disabled)]]></description>
@@ -1299,7 +1500,7 @@
     <subcategory><![CDATA[transcoding]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="233">
+  <preference id="105">
     <name><![CDATA[min_bit_rate]]></name>
     <level>25</level>
     <description><![CDATA[Minimum transcode bitrate for dynamic downsampling in bps]]></description>
@@ -1309,7 +1510,7 @@
     <subcategory><![CDATA[transcoding]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="237">
+  <preference id="173">
     <name><![CDATA[transcode_bitrate_api]]></name>
     <level>25</level>
     <description><![CDATA[Transcode bitrate - API (overrides default)]]></description>
@@ -1319,17 +1520,17 @@
     <subcategory><![CDATA[transcoding]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="19">
+  <preference id="175">
     <name><![CDATA[transcode_bitrate]]></name>
     <level>25</level>
     <description><![CDATA[Transcode bitrate - Default]]></description>
-    <value>32000</value>
+    <value>128000</value>
     <type><![CDATA[integer]]></type>
     <category><![CDATA[streaming]]></category>
     <subcategory><![CDATA[transcoding]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="236">
+  <preference id="174">
     <name><![CDATA[transcode_bitrate_webplayer]]></name>
     <level>25</level>
     <description><![CDATA[Transcode bitrate - Web Player (overrides default)]]></description>
@@ -1339,7 +1540,7 @@
     <subcategory><![CDATA[transcoding]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
-  <preference id="231">
+  <preference id="70">
     <name><![CDATA[encode_player_api_target]]></name>
     <level>25</level>
     <description><![CDATA[Transcode output format - API (overrides default)]]></description>
@@ -1355,13 +1556,17 @@
       <value id="3"><![CDATA[opus]]></value>
       <value id="4"><![CDATA[m4a]]></value>
       <value id="5"><![CDATA[wav]]></value>
+      <value id="6"><![CDATA[mp3_rg]]></value>
+      <value id="7"><![CDATA[mp3_car]]></value>
+      <value id="8"><![CDATA[opus_rg]]></value>
+      <value id="9"><![CDATA[opus_car]]></value>
     </values>
   </preference>
-  <preference id="228">
+  <preference id="72">
     <name><![CDATA[encode_target]]></name>
     <level>25</level>
     <description><![CDATA[Transcode output format - Audio Default]]></description>
-    <value><![CDATA[mp3]]></value>
+    <value><![CDATA[]]></value>
     <type><![CDATA[transcoding]]></type>
     <category><![CDATA[streaming]]></category>
     <subcategory><![CDATA[transcoding]]></subcategory>
@@ -1373,13 +1578,17 @@
       <value id="3"><![CDATA[opus]]></value>
       <value id="4"><![CDATA[m4a]]></value>
       <value id="5"><![CDATA[wav]]></value>
+      <value id="6"><![CDATA[mp3_rg]]></value>
+      <value id="7"><![CDATA[mp3_car]]></value>
+      <value id="8"><![CDATA[opus_rg]]></value>
+      <value id="9"><![CDATA[opus_car]]></value>
     </values>
   </preference>
-  <preference id="229">
+  <preference id="73">
     <name><![CDATA[encode_video_target]]></name>
     <level>25</level>
     <description><![CDATA[Transcode output format - Video Default]]></description>
-    <value><![CDATA[webm]]></value>
+    <value><![CDATA[]]></value>
     <type><![CDATA[transcoding]]></type>
     <category><![CDATA[streaming]]></category>
     <subcategory><![CDATA[transcoding]]></subcategory>
@@ -1392,7 +1601,7 @@
       <value id="4"><![CDATA[ogv]]></value>
     </values>
   </preference>
-  <preference id="230">
+  <preference id="71">
     <name><![CDATA[encode_player_webplayer_target]]></name>
     <level>25</level>
     <description><![CDATA[Transcode output format - Web Player (overrides default)]]></description>
@@ -1408,6 +1617,10 @@
       <value id="3"><![CDATA[opus]]></value>
       <value id="4"><![CDATA[m4a]]></value>
       <value id="5"><![CDATA[wav]]></value>
+      <value id="6"><![CDATA[mp3_rg]]></value>
+      <value id="7"><![CDATA[mp3_car]]></value>
+      <value id="8"><![CDATA[opus_rg]]></value>
+      <value id="9"><![CDATA[opus_car]]></value>
     </values>
   </preference>
 </root>

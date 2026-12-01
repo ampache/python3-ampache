@@ -1,8 +1,8 @@
 {
     "error": {
-        "errorCode": "4704",
+        "errorCode": "4710",
         "errorAction": "playlist_add",
-        "errorType": "id",
-        "errorMessage": "Not Found: 32"
+        "errorType": "system",
+        "errorMessage": "Bad Request: 1"
     }
 }

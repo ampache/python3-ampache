@@ -1,9 +1,122 @@
 {
-    "total_count": 19,
-    "md5": "8aabc723b14c64e990f0c5bce2459d9e",
+    "total_count": 18,
+    "md5": "1019a43cedac2a88c0a059aa96d6534f",
     "artist": [
         {
-            "id": "16",
+            "id": "18",
+            "name": "8-Bit Circuit Bent",
+            "prefix": null,
+            "basename": "8-Bit Circuit Bent",
+            "albums": [],
+            "albumcount": 1,
+            "songs": [
+                {
+                    "id": "49",
+                    "title": "Word Problems",
+                    "name": "Word Problems",
+                    "artist": {
+                        "id": "18",
+                        "name": "8-Bit Circuit Bent",
+                        "prefix": "",
+                        "basename": "8-Bit Circuit Bent"
+                    },
+                    "artists": [
+                        {
+                            "id": "18",
+                            "name": "8-Bit Circuit Bent",
+                            "prefix": "",
+                            "basename": "8-Bit Circuit Bent"
+                        }
+                    ],
+                    "album": {
+                        "id": "9",
+                        "name": "Joystick Adventure",
+                        "prefix": null,
+                        "basename": "Joystick Adventure"
+                    },
+                    "albumartist": {
+                        "id": "18",
+                        "name": "8-Bit Circuit Bent",
+                        "prefix": "",
+                        "basename": "8-Bit Circuit Bent"
+                    },
+                    "disk": 1,
+                    "disksubtitle": null,
+                    "bpm": 37,
+                    "track": 7,
+                    "filename": "\/mnt\/files-music\/ampache-test\/music\/7 - Word Problems.mp3",
+                    "genre": [
+                        {
+                            "id": "7",
+                            "name": "Electronic"
+                        },
+                        {
+                            "id": "9",
+                            "name": "Chiptune"
+                        }
+                    ],
+                    "mood": [],
+                    "playlisttrack": 1,
+                    "time": 185,
+                    "year": 2010,
+                    "format": "mp3",
+                    "stream_format": "mp3",
+                    "bitrate": 320045,
+                    "stream_bitrate": 128000,
+                    "rate": 44100,
+                    "mode": "cbr",
+                    "mime": "audio\/mpeg",
+                    "stream_mime": "audio\/mpeg",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=49&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=8-Bit%20Circuit%20Bent%20-%20Word%20Problems.mp3",
+                    "size": 7492109,
+                    "mbid": "96c9cb65-940c-47d9-8c0c-4fc0f4b48b7d",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=9&name=art.jpg",
+                    "has_art": true,
+                    "flag": false,
+                    "rating": null,
+                    "averagerating": null,
+                    "playcount": 0,
+                    "last_played": null,
+                    "catalog": "1",
+                    "composer": null,
+                    "channels": 2,
+                    "comment": null,
+                    "license": null,
+                    "publisher": "Lakeshore Records",
+                    "language": null,
+                    "lyrics": null,
+                    "replaygain_album_gain": -7.6,
+                    "replaygain_album_peak": 1.073885,
+                    "replaygain_track_gain": -6.78,
+                    "replaygain_track_peak": 1.057988,
+                    "r128_album_gain": null,
+                    "r128_track_gain": null
+                }
+            ],
+            "songcount": 1,
+            "genre": [
+                {
+                    "id": "7",
+                    "name": "Electronic"
+                },
+                {
+                    "id": "9",
+                    "name": "Chiptune"
+                }
+            ],
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=artist&id=12&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "mbid": "052ac408-f834-4199-b8d4-5eb0c78202c5",
+            "summary": null,
+            "time": 185,
+            "yearformed": 0,
+            "placeformed": null
+        },
+        {
+            "id": "1",
             "name": "CARN\u00daN",
             "prefix": null,
             "basename": "CARN\u00daN",
@@ -11,61 +124,63 @@
             "albumcount": 1,
             "songs": [
                 {
-                    "id": "106",
+                    "id": "4",
                     "title": "Malkuth - Intro",
                     "name": "Malkuth - Intro",
                     "artist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "artists": [
                         {
-                            "id": "16",
+                            "id": "1",
                             "name": "CARN\u00daN",
                             "prefix": "",
                             "basename": "CARN\u00daN"
                         }
                     ],
                     "album": {
-                        "id": "10",
+                        "id": "1",
                         "name": "CARN\u00daN - MALKUTH (Demo 1996)",
                         "prefix": null,
                         "basename": "CARN\u00daN - MALKUTH (Demo 1996)"
                     },
                     "albumartist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "disk": 1,
                     "disksubtitle": null,
+                    "bpm": 160,
                     "track": 1,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Carn\u00fan\/Malkuth (Demo1996)\/01Intro.ogg",
                     "genre": [],
+                    "mood": [],
                     "playlisttrack": 1,
                     "time": 91,
                     "year": 1996,
                     "format": "ogg",
-                    "stream_format": "mp3",
-                    "bitrate": 80962,
-                    "stream_bitrate": 32000,
+                    "stream_format": "ogg",
+                    "bitrate": 81137,
+                    "stream_bitrate": 81137,
                     "rate": 44100,
                     "mode": "vbr",
                     "mime": "application\/ogg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=106&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20Malkuth%20-%20Intro.mp3",
-                    "size": 930226,
+                    "stream_mime": "application\/ogg",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=4&uid=1&player=api&name=CARN-N%20-%20Malkuth%20-%20Intro.ogg",
+                    "size": 932235,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=1&object_type=album&id=1&name=art.png",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
                     "averagerating": null,
-                    "playcount": 1,
-                    "last_played": "2021-02-24T05:43:54+00:00",
+                    "playcount": 0,
+                    "last_played": null,
                     "catalog": "1",
                     "composer": null,
                     "channels": 2,
@@ -82,55 +197,57 @@
                     "r128_track_gain": null
                 },
                 {
-                    "id": "100",
+                    "id": "2",
                     "title": "The Prophecies Of The Horned One",
                     "name": "The Prophecies Of The Horned One",
                     "artist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "artists": [
                         {
-                            "id": "16",
+                            "id": "1",
                             "name": "CARN\u00daN",
                             "prefix": "",
                             "basename": "CARN\u00daN"
                         }
                     ],
                     "album": {
-                        "id": "10",
+                        "id": "1",
                         "name": "CARN\u00daN - MALKUTH (Demo 1996)",
                         "prefix": null,
                         "basename": "CARN\u00daN - MALKUTH (Demo 1996)"
                     },
                     "albumartist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "disk": 1,
                     "disksubtitle": null,
+                    "bpm": 114,
                     "track": 2,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Carn\u00fan\/Malkuth (Demo1996)\/02ThePropheciesOfTheHornedOne.ogg",
                     "genre": [],
+                    "mood": [],
                     "playlisttrack": 2,
                     "time": 378,
                     "year": 1996,
                     "format": "ogg",
-                    "stream_format": "mp3",
-                    "bitrate": 89965,
-                    "stream_bitrate": 32000,
+                    "stream_format": "ogg",
+                    "bitrate": 90078,
+                    "stream_bitrate": 90078,
                     "rate": 44100,
                     "mode": "vbr",
                     "mime": "application\/ogg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=100&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Prophecies%20Of%20The%20Horned%20One.mp3",
-                    "size": 4265791,
+                    "stream_mime": "application\/ogg",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=2&uid=1&player=api&name=CARN-N%20-%20The%20Prophecies%20Of%20The%20Horned%20One.ogg",
+                    "size": 4271173,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=1&object_type=album&id=1&name=art.png",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -153,55 +270,57 @@
                     "r128_track_gain": null
                 },
                 {
-                    "id": "98",
+                    "id": "1",
                     "title": "In The Seven Woods",
                     "name": "In The Seven Woods",
                     "artist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "artists": [
                         {
-                            "id": "16",
+                            "id": "1",
                             "name": "CARN\u00daN",
                             "prefix": "",
                             "basename": "CARN\u00daN"
                         }
                     ],
                     "album": {
-                        "id": "10",
+                        "id": "1",
                         "name": "CARN\u00daN - MALKUTH (Demo 1996)",
                         "prefix": null,
                         "basename": "CARN\u00daN - MALKUTH (Demo 1996)"
                     },
                     "albumartist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "disk": 1,
                     "disksubtitle": null,
+                    "bpm": 71,
                     "track": 3,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Carn\u00fan\/Malkuth (Demo1996)\/03InTheSevenWoods.ogg",
                     "genre": [],
+                    "mood": [],
                     "playlisttrack": 3,
                     "time": 420,
                     "year": 1996,
                     "format": "ogg",
-                    "stream_format": "mp3",
-                    "bitrate": 84423,
-                    "stream_bitrate": 32000,
+                    "stream_format": "ogg",
+                    "bitrate": 84528,
+                    "stream_bitrate": 84528,
                     "rate": 44100,
                     "mode": "vbr",
                     "mime": "application\/ogg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=98&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods.mp3",
-                    "size": 4444403,
+                    "stream_mime": "application\/ogg",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=1&uid=1&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods.ogg",
+                    "size": 4449963,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=1&object_type=album&id=1&name=art.png",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -224,61 +343,63 @@
                     "r128_track_gain": null
                 },
                 {
-                    "id": "104",
+                    "id": "6",
                     "title": "The Infernal Serpent",
                     "name": "The Infernal Serpent",
                     "artist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "artists": [
                         {
-                            "id": "16",
+                            "id": "1",
                             "name": "CARN\u00daN",
                             "prefix": "",
                             "basename": "CARN\u00daN"
                         }
                     ],
                     "album": {
-                        "id": "10",
+                        "id": "1",
                         "name": "CARN\u00daN - MALKUTH (Demo 1996)",
                         "prefix": null,
                         "basename": "CARN\u00daN - MALKUTH (Demo 1996)"
                     },
                     "albumartist": {
-                        "id": "16",
+                        "id": "1",
                         "name": "CARN\u00daN",
                         "prefix": "",
                         "basename": "CARN\u00daN"
                     },
                     "disk": 1,
                     "disksubtitle": null,
+                    "bpm": 101,
                     "track": 4,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Carn\u00fan\/Malkuth (Demo1996)\/04TheInfernalSerpent.ogg",
                     "genre": [],
+                    "mood": [],
                     "playlisttrack": 4,
                     "time": 404,
                     "year": 1996,
                     "format": "ogg",
-                    "stream_format": "mp3",
-                    "bitrate": 100053,
-                    "stream_bitrate": 32000,
+                    "stream_format": "ogg",
+                    "bitrate": 100174,
+                    "stream_bitrate": 100174,
                     "rate": 44100,
                     "mode": "vbr",
                     "mime": "application\/ogg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=104&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Infernal%20Serpent.mp3",
-                    "size": 5066698,
+                    "stream_mime": "application\/ogg",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=6&uid=1&player=api&name=CARN-N%20-%20The%20Infernal%20Serpent.ogg",
+                    "size": 5072883,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=1&object_type=album&id=1&name=art.png",
                     "has_art": true,
                     "flag": false,
-                    "rating": 5,
-                    "averagerating": 4.5,
-                    "playcount": 1,
-                    "last_played": "2025-07-01T03:19:18+00:00",
+                    "rating": null,
+                    "averagerating": null,
+                    "playcount": 0,
+                    "last_played": null,
                     "catalog": "1",
                     "composer": null,
                     "channels": 2,
@@ -297,19 +418,19 @@
             ],
             "songcount": 9,
             "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=16&object_type=artist&id=134&name=art.jpg",
-            "has_art": true,
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false,
             "flag": false,
             "rating": null,
             "averagerating": null,
             "mbid": null,
-            "summary": "Formerly called DEFY CHRIST. CARN\u00daN were formed in 1995. Incorporating a mix of Black, Doom and Death Metal, and influenced by bands like BURZUM, DARKTHRONE, BATHORY, THOU ART LORD, IN THE WOODS\u2026, early KATATONIA and PRIMORDIAL, who Mick would eventually go on to join full-time.\n\nThey released one demo, \u2018Malkuth\u2019, which was recorded in Connolly\u2019s Of Leap, 4th January 1996 by Paddy McNicholl. The line-up for this recording was Marc (Bard Nocturnus) on Vocals, Damien on keyboards and Mick playing guitars, bass and drums. ",
+            "summary": null,
             "time": 3873,
             "yearformed": 0,
             "placeformed": null
         },
         {
-            "id": "27",
+            "id": "15",
             "name": "Chi.Otic",
             "prefix": null,
             "basename": "Chi.Otic",
@@ -317,55 +438,57 @@
             "albumcount": 0,
             "songs": [
                 {
-                    "id": "115",
+                    "id": "39",
                     "title": "Are we going Crazy",
                     "name": "Are we going Crazy",
                     "artist": {
-                        "id": "27",
+                        "id": "15",
                         "name": "Chi.Otic",
                         "prefix": "",
                         "basename": "Chi.Otic"
                     },
                     "artists": [
                         {
-                            "id": "27",
+                            "id": "15",
                             "name": "Chi.Otic",
                             "prefix": "",
                             "basename": "Chi.Otic"
                         }
                     ],
                     "album": {
-                        "id": "12",
+                        "id": "6",
                         "name": "Buried in Nausea",
                         "prefix": null,
                         "basename": "Buried in Nausea"
                     },
                     "albumartist": {
-                        "id": "19",
+                        "id": "6",
                         "name": "Various Artists",
                         "prefix": "",
                         "basename": "Various Artists"
                     },
                     "disk": 1,
                     "disksubtitle": null,
+                    "bpm": null,
                     "track": 7,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/07Chi.otic-AreWeGoingCrazy.wma",
                     "genre": [],
+                    "mood": [],
                     "playlisttrack": 1,
                     "time": 433,
                     "year": 2012,
                     "format": "wma",
-                    "stream_format": "mp3",
+                    "stream_format": "wma",
                     "bitrate": 32582,
-                    "stream_bitrate": 32000,
+                    "stream_bitrate": 32582,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/x-ms-wma",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=115&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Chi.Otic%20-%20Are%20we%20going%20Crazy.mp3",
+                    "stream_mime": "audio\/x-ms-wma",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=39&uid=1&player=api&name=Chi.Otic%20-%20Are%20we%20going%20Crazy.wma",
                     "size": 1776580,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -390,19 +513,19 @@
             ],
             "songcount": 1,
             "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=27&object_type=artist&id=136&name=art.jpg",
-            "has_art": true,
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false,
             "flag": false,
             "rating": null,
             "averagerating": null,
-            "mbid": "7",
+            "mbid": null,
             "summary": null,
             "time": 433,
             "yearformed": 0,
             "placeformed": null
         },
         {
-            "id": "34",
+            "id": "8",
             "name": "Comedown Kid",
             "prefix": null,
             "basename": "Comedown Kid",
@@ -410,55 +533,57 @@
             "albumcount": 0,
             "songs": [
                 {
-                    "id": "109",
+                    "id": "32",
                     "title": "Dance with the Devil",
                     "name": "Dance with the Devil",
                     "artist": {
-                        "id": "34",
+                        "id": "8",
                         "name": "Comedown Kid",
                         "prefix": "",
                         "basename": "Comedown Kid"
                     },
                     "artists": [
                         {
-                            "id": "34",
+                            "id": "8",
                             "name": "Comedown Kid",
                             "prefix": "",
                             "basename": "Comedown Kid"
                         }
                     ],
                     "album": {
-                        "id": "12",
+                        "id": "6",
                         "name": "Buried in Nausea",
                         "prefix": null,
                         "basename": "Buried in Nausea"
                     },
                     "albumartist": {
-                        "id": "19",
+                        "id": "6",
                         "name": "Various Artists",
                         "prefix": "",
                         "basename": "Various Artists"
                     },
                     "disk": 1,
                     "disksubtitle": null,
+                    "bpm": null,
                     "track": 3,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/03ComedownKid-DanceWithTheDevil.wma",
                     "genre": [],
+                    "mood": [],
                     "playlisttrack": 1,
                     "time": 116,
                     "year": 2012,
                     "format": "wma",
-                    "stream_format": "mp3",
+                    "stream_format": "wma",
                     "bitrate": 32582,
-                    "stream_bitrate": 32000,
+                    "stream_bitrate": 32582,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/x-ms-wma",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=109&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.mp3",
+                    "stream_mime": "audio\/x-ms-wma",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=32&uid=1&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.wma",
                     "size": 483444,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -483,345 +608,14 @@
             ],
             "songcount": 1,
             "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=34&object_type=artist&id=288&name=art.jpg",
-            "has_art": true,
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false,
             "flag": false,
             "rating": null,
             "averagerating": null,
             "mbid": null,
             "summary": null,
             "time": 116,
-            "yearformed": 0,
-            "placeformed": null
-        },
-        {
-            "id": "36",
-            "name": "Comfort Fit",
-            "prefix": null,
-            "basename": "Comfort Fit",
-            "albums": [],
-            "albumcount": 1,
-            "songs": [
-                {
-                    "id": "116",
-                    "title": "Can I Help U?",
-                    "name": "Can I Help U?",
-                    "artist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "artists": [
-                        {
-                            "id": "36",
-                            "name": "Comfort Fit",
-                            "prefix": "",
-                            "basename": "Comfort Fit"
-                        }
-                    ],
-                    "album": {
-                        "id": "21",
-                        "name": "Forget and Remember",
-                        "prefix": null,
-                        "basename": "Forget and Remember"
-                    },
-                    "albumartist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "disk": 1,
-                    "disksubtitle": null,
-                    "track": 1,
-                    "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/1 - Can I Help U?.mp3",
-                    "genre": [
-                        {
-                            "id": "8",
-                            "name": "Hip-Hop"
-                        }
-                    ],
-                    "playlisttrack": 1,
-                    "time": 103,
-                    "year": 2005,
-                    "format": "mp3",
-                    "stream_format": "mp3",
-                    "bitrate": 216839,
-                    "stream_bitrate": 32000,
-                    "rate": 44100,
-                    "mode": "vbr",
-                    "mime": "audio\/mpeg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=116&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Can%20I%20Help%20U-.mp3",
-                    "size": 2811819,
-                    "mbid": "51d0e252-f20c-414c-b169-8dcf18ef9d26",
-                    "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&name=art.jpg",
-                    "has_art": true,
-                    "flag": false,
-                    "rating": null,
-                    "averagerating": null,
-                    "playcount": 0,
-                    "last_played": null,
-                    "catalog": "4",
-                    "composer": null,
-                    "channels": 2,
-                    "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-01-comfort_fit-can_i_help_u\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
-                    "license": null,
-                    "publisher": "Tokyo Dawn Records",
-                    "language": null,
-                    "lyrics": null,
-                    "replaygain_album_gain": null,
-                    "replaygain_album_peak": null,
-                    "replaygain_track_gain": null,
-                    "replaygain_track_peak": null,
-                    "r128_album_gain": null,
-                    "r128_track_gain": null
-                },
-                {
-                    "id": "121",
-                    "title": "Planetary Picknick",
-                    "name": "Planetary Picknick",
-                    "artist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "artists": [
-                        {
-                            "id": "36",
-                            "name": "Comfort Fit",
-                            "prefix": "",
-                            "basename": "Comfort Fit"
-                        }
-                    ],
-                    "album": {
-                        "id": "21",
-                        "name": "Forget and Remember",
-                        "prefix": null,
-                        "basename": "Forget and Remember"
-                    },
-                    "albumartist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "disk": 1,
-                    "disksubtitle": null,
-                    "track": 2,
-                    "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/2 - Planetary Picknick.mp3",
-                    "genre": [
-                        {
-                            "id": "8",
-                            "name": "Hip-Hop"
-                        }
-                    ],
-                    "playlisttrack": 2,
-                    "time": 358,
-                    "year": 2005,
-                    "format": "mp3",
-                    "stream_format": "mp3",
-                    "bitrate": 238812,
-                    "stream_bitrate": 32000,
-                    "rate": 44100,
-                    "mode": "vbr",
-                    "mime": "audio\/mpeg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=121&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Planetary%20Picknick.mp3",
-                    "size": 10715592,
-                    "mbid": "6defae67-37da-4a85-90f6-80df5c27d88c",
-                    "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&name=art.jpg",
-                    "has_art": true,
-                    "flag": false,
-                    "rating": 5,
-                    "averagerating": null,
-                    "playcount": 1,
-                    "last_played": "2025-07-01T03:57:37+00:00",
-                    "catalog": "4",
-                    "composer": null,
-                    "channels": 2,
-                    "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-02-comfort_fit-planetary_picknick\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
-                    "license": null,
-                    "publisher": "Tokyo Dawn Records",
-                    "language": null,
-                    "lyrics": null,
-                    "replaygain_album_gain": null,
-                    "replaygain_album_peak": null,
-                    "replaygain_track_gain": null,
-                    "replaygain_track_peak": null,
-                    "r128_album_gain": null,
-                    "r128_track_gain": null
-                },
-                {
-                    "id": "119",
-                    "title": "Sorry",
-                    "name": "Sorry",
-                    "artist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "artists": [
-                        {
-                            "id": "36",
-                            "name": "Comfort Fit",
-                            "prefix": "",
-                            "basename": "Comfort Fit"
-                        }
-                    ],
-                    "album": {
-                        "id": "21",
-                        "name": "Forget and Remember",
-                        "prefix": null,
-                        "basename": "Forget and Remember"
-                    },
-                    "albumartist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "disk": 1,
-                    "disksubtitle": null,
-                    "track": 3,
-                    "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/3 - Sorry.mp3",
-                    "genre": [
-                        {
-                            "id": "8",
-                            "name": "Hip-Hop"
-                        }
-                    ],
-                    "playlisttrack": 3,
-                    "time": 200,
-                    "year": 2005,
-                    "format": "mp3",
-                    "stream_format": "mp3",
-                    "bitrate": 239161,
-                    "stream_bitrate": 32000,
-                    "rate": 44100,
-                    "mode": "vbr",
-                    "mime": "audio\/mpeg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=119&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Sorry.mp3",
-                    "size": 6018213,
-                    "mbid": "261964a4-8062-426d-b88e-82c0097ca98c",
-                    "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&name=art.jpg",
-                    "has_art": true,
-                    "flag": false,
-                    "rating": null,
-                    "averagerating": null,
-                    "playcount": 0,
-                    "last_played": null,
-                    "catalog": "4",
-                    "composer": null,
-                    "channels": 2,
-                    "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/03_Sorry\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: Creative Commons\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
-                    "license": null,
-                    "publisher": "Tokyo Dawn Records",
-                    "language": null,
-                    "lyrics": null,
-                    "replaygain_album_gain": null,
-                    "replaygain_album_peak": null,
-                    "replaygain_track_gain": null,
-                    "replaygain_track_peak": null,
-                    "r128_album_gain": null,
-                    "r128_track_gain": null
-                },
-                {
-                    "id": "120",
-                    "title": "Freeze the Cut",
-                    "name": "Freeze the Cut",
-                    "artist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "artists": [
-                        {
-                            "id": "36",
-                            "name": "Comfort Fit",
-                            "prefix": "",
-                            "basename": "Comfort Fit"
-                        }
-                    ],
-                    "album": {
-                        "id": "21",
-                        "name": "Forget and Remember",
-                        "prefix": null,
-                        "basename": "Forget and Remember"
-                    },
-                    "albumartist": {
-                        "id": "36",
-                        "name": "Comfort Fit",
-                        "prefix": "",
-                        "basename": "Comfort Fit"
-                    },
-                    "disk": 1,
-                    "disksubtitle": null,
-                    "track": 4,
-                    "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/4 - Freeze The Cut.mp3",
-                    "genre": [
-                        {
-                            "id": "8",
-                            "name": "Hip-Hop"
-                        }
-                    ],
-                    "playlisttrack": 4,
-                    "time": 168,
-                    "year": 2005,
-                    "format": "mp3",
-                    "stream_format": "mp3",
-                    "bitrate": 246979,
-                    "stream_bitrate": 32000,
-                    "rate": 44100,
-                    "mode": "vbr",
-                    "mime": "audio\/mpeg",
-                    "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=120&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Freeze%20the%20Cut.mp3",
-                    "size": 5216305,
-                    "mbid": "d927db0b-7d3a-4fba-867c-d140cb19aeb9",
-                    "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&name=art.jpg",
-                    "has_art": true,
-                    "flag": false,
-                    "rating": null,
-                    "averagerating": null,
-                    "playcount": 0,
-                    "last_played": null,
-                    "catalog": "4",
-                    "composer": null,
-                    "channels": 2,
-                    "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-04-comfort_fit-freeze_the_cut_feat_blaktroniks\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
-                    "license": null,
-                    "publisher": "Tokyo Dawn Records",
-                    "language": null,
-                    "lyrics": null,
-                    "replaygain_album_gain": null,
-                    "replaygain_album_peak": null,
-                    "replaygain_track_gain": null,
-                    "replaygain_track_peak": null,
-                    "r128_album_gain": null,
-                    "r128_track_gain": null
-                }
-            ],
-            "songcount": 20,
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Hip-Hop"
-                }
-            ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=36&object_type=artist&id=320&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "mbid": "e6e2b787-0b4c-4267-8161-310399b101a5",
-            "summary": "Comfort Fit\u2019s(Boris Mezga) versatile influences range from early detroit techno and minimal electronica to jazz, broken beats and hip-hop. This makes it easy for him to invisibly switch between musical styles within a fingersnap, taking the listener onto long and exciting journies.\n\nWisely using music codes of genres such as hip-hop, dubstep and techno as a mere comic template, Comfort Fit has inspired hip-hop and techno artists around the world with his heavy beat techniques. ",
-            "time": 4248,
             "yearformed": 0,
             "placeformed": null
         }

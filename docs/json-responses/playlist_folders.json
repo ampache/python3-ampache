@@ -1,12 +1,23 @@
 {
-    "total_count": 1,
-    "md5": "84876a92125bf5a9eac9aeec5f7615f8",
+    "total_count": 2,
+    "md5": "89fefb193877ee62e29d1da5975dcc47",
     "playlist_folder": [
         {
-            "id": "3",
-            "name": "Example Folder",
+            "id": "1",
+            "name": "folder_json",
             "parent": "0",
             "sort_order": 1,
+            "type": "private",
+            "hidden": false,
+            "items": 0
+        },
+        {
+            "id": "2",
+            "name": "child_json",
+            "parent": "1",
+            "sort_order": 1,
+            "type": "private",
+            "hidden": false,
             "items": 0
         }
     ]

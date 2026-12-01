@@ -15,7 +15,7 @@ api = 'demo'
 user = 'demodemo'
 limit = 4
 offset = 0
-api_version = '8.0.0'
+api_version = '8.5.0'
 song_url = 'https://music.com.au/play/index.php?ssid=eeb9f1b6056246a7d563f479f518bb34&type=song&oid=60&uid=4&player=api&name=Synthetic%20-%20BrownSmoke.wma'
 try:
     if sys.argv[1]:
@@ -873,7 +873,7 @@ def build_docs(ampache_url, ampache_api, ampache_user, api_format):
 
     """ shares
     """
-    shares = ampacheConnection.shares(False, False, offset, limit)
+    shares = ampacheConnection.shares(filter_str=False, exact=False, offset=offset, limit=limit)
     share_id = first_id(ampacheConnection, shares, 'share')
 
     """ share
@@ -1219,12 +1219,14 @@ def self_check(api_format, ampache_url, ampache_api, ampache_session):
         filedata = f.read()
         f.close()
 
-        url_text = ampache_url.replace("https://", "")
-        url_text = ampache_url.replace("http://", "")
+        url_text = ampache_url.replace("https://", "").replace("http://", "").rstrip("/")
         newdata = re.sub(url_text, "music.com.au", filedata)
         newdata = re.sub(r"CDATA\[/media/", "CDATA[/mnt/files-music/ampache-test/", newdata)
         newdata = re.sub(r"\\/media\\/", r"\\/mnt\\/files-music\\/ampache-test\\/", newdata)
         newdata = re.sub(url_text.replace("/", r"\\/"), "music.com.au", newdata)
+        # the docs use the site root (https://music.com.au/), not a /client install path
+        newdata = re.sub(r"music\.com\.au/client/", "music.com.au/", newdata)
+        newdata = re.sub(r"music\.com\.au\\/client\\/", r"music.com.au\\/", newdata)
         newdata = re.sub("http://music.com.au", "https://music.com.au", newdata)
         newdata = re.sub(r"http:\\/\\/music.com.au", r"https:\\/\\/music.com.au", newdata)
         newdata = re.sub("\"session_expire\": \".*\"", "\"session_expire\": \"2022-08-17T06:21:00+00:00\"", newdata)

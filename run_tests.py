@@ -73,7 +73,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
     def handshake(user = False, timestamp = False, version = '6.0.0', api_format = 'xml'):
     """
     # processed details
-    ampache_api = ampacheConnection.handshake(ampache_url, encrypted_key, '', 0, '6.0.0')
+    ampache_api = ampacheConnection.handshake(ampache_url, encrypted_key, '', 0, '8.5.0')
     if ampache_api:
         print(f"ampacheConnection.handshake: {OKGREEN}PASS{ENDC}")
         #print("\nreturned:\n" + ampache_api)
@@ -161,7 +161,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
     """
     failed = False
     message = ''
-    edituser = ampacheConnection.user_update(tempusername, False, False, False, False, False, False, True, False)
+    edituser = ampacheConnection.user_edit(tempusername, disable=True)
     if api_format == 'xml':
         for child in edituser:
             if child.tag == 'error':
@@ -256,28 +256,28 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
     'song'|'album'|'artist'|'playlist'
     """
     
-    songs     = ampacheConnection.get_indexes(object_type='song', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
+    songs     = ampacheConnection.index(object_type='song', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
     if api_format == 'xml':
         tmpcount = songs.findall('song')
         #if len(tmpcount) > int(limit):
         #    print(f"ampacheConnection.get_indexes: {FAIL}FAIL{ENDC}")
         #    sys.exit(f"\n{FAIL}ERROR:{ENDC} songs " + str(len(tmpcount)) + ' found more items than the limit ' + str(limit))
 
-    albums    = ampacheConnection.get_indexes(object_type='album', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
+    albums    = ampacheConnection.index(object_type='album', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
     if api_format == 'xml':
         tmpcount = albums.findall('album')
         #if len(tmpcount) > int(limit):
         #    print(f"ampacheConnection.get_indexes: {FAIL}FAIL{ENDC}")
         #    sys.exit(f"\n{FAIL}ERROR:{ENDC} albums " + str(len(tmpcount)) + ' found more items than the limit ' + str(limit))
 
-    artists   = ampacheConnection.get_indexes(object_type='artist', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
+    artists   = ampacheConnection.index(object_type='artist', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
     if api_format == 'xml':
         tmpcount = ampacheConnection.get_object_list(artists, 'artist')
         #if len(tmpcount) > int(limit):
         #    print(f"ampacheConnection.get_indexes: {FAIL}FAIL{ENDC}")
         #    sys.exit(f"\n{FAIL}ERROR:{ENDC} artists " + str(len(tmpcount)) + ' found more items than the limit ' + str(limit))
 
-    playlists = ampacheConnection.get_indexes(object_type='playlist', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
+    playlists = ampacheConnection.index(object_type='playlist', filter_str=False, exact=False, add=False, update=False, include=False, offset=offset, limit=limit)
     if api_format == 'xml':
         tmpcount = playlists.findall('playlist')
         #if len(tmpcount) > int(limit):
@@ -299,10 +299,10 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
             if child.tag == 'playlist':
                 single_playlist = child.attrib['id']
     else:
-        single_song     = songs[0]['id']
-        single_album    = albums[0]['id']
-        single_artist   = artists[0]['id']
-        single_playlist = playlists[0]['id']
+        single_song     = songs['song'][0]
+        single_album    = albums['album'][0]
+        single_artist   = artists['artist'][0]
+        single_playlist = playlists['playlist'][0]
 
     if single_song and single_album and single_artist and single_playlist:
         print(f"ampacheConnection.get_indexes: {OKGREEN}PASS{ENDC}")
@@ -317,7 +317,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
 
     if api_format == 'xml':
         for child in search_song:
-            if child.tag == 'total_count':
+            if child.tag in ('total_count', 'md5'):
                     continue
             #    #if int(child.text) > int(limit):
             #    #    print(f"ampacheConnection.advanced_search: {FAIL}FAIL{ENDC}")
@@ -329,14 +329,14 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
             #    #print(str(subchildren.tag) + ': ' + str(subchildren.text))
             song_title = child.find('title').text
     else:
-        song_title = search_song[0]['title']
+        song_title = search_song['song'][0]['title']
 
     search_rules = [['favorite', 0, '%'], ['artist', 0, 'Car']]
     search_album = ampacheConnection.advanced_search(search_rules, 'or', 'album', 0, 4)
 
     if api_format == 'xml':
         for child in search_album:
-            if child.tag == 'total_count':
+            if child.tag in ('total_count', 'md5'):
                     continue
             #    if int(child.text) > int(limit):
             #        print(f"ampacheConnection.advanced_search: {FAIL}FAIL{ENDC}")
@@ -348,14 +348,14 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
             #    print(str(subchildren.tag) + ': ' + str(subchildren.text))
             album_title = child.find('name').text
     else:
-        album_title = search_album[0]['name']
+        album_title = search_album['album'][0]['name']
 
     search_rules = [['favorite', 0, '%'], ['artist', 4, 'Prodigy']]
     search_artist = ampacheConnection.advanced_search(search_rules, 'or', 'artist', 0, 4)
 
     if api_format == 'xml':
         for child in search_artist:
-            if child.tag == 'total_count':
+            if child.tag in ('total_count', 'md5'):
                     continue
             #    if int(child.text) > int(limit):
             #        print(f"ampacheConnection.advanced_search: {FAIL}FAIL{ENDC}")
@@ -367,7 +367,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
             #    print(str(subchildren.tag) + ': ' + str(subchildren.text))
             artist_title = child.find('name').text
     else:
-        artist_title = search_artist[0]['name']
+        artist_title = search_artist['artist'][0]['name']
 
     if search_song and search_album and search_artist and song_title and album_title and artist_title:
         print(f"ampacheConnection.get_indexes: {OKGREEN}PASS{ENDC}")
@@ -387,7 +387,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
                 #for subchildren in child:
                 #    print(str(subchildren.tag) + ': ' + str(subchildren.text))
     else:
-        album_title = search_album[0]['name']
+        album_title = album['name']
 
     if album_title:
         print(f"ampacheConnection.album: {OKGREEN}PASS{ENDC}")
@@ -445,7 +445,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
                 #for subchildren in child:
                 #    print(str(subchildren.tag) + ': ' + str(subchildren.text))
     else:
-        single_artist = stats[0]['id']
+        single_artist = stats['artist'][0]['id']
     stats = ampacheConnection.stats('album', 'random', ampache_user, None, 0, limit)
 
     if api_format == 'xml':
@@ -458,8 +458,8 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
                 #for subchildren in child:
                 #    print(str(subchildren.tag) + ': ' + str(subchildren.text))
     else:
-        single_album = stats[0]['id']
-        album_title  = stats[0]['name']
+        single_album = stats['album'][0]['id']
+        album_title  = stats['album'][0]['name']
 
     if single_artist and single_album and album_title:
         print(f"ampacheConnection.stats: {OKGREEN}PASS{ENDC}")
@@ -651,32 +651,29 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
     def tags(filter = False, exact = False, offset = 0, limit = 0, api_format = 'xml'):
     """
     genre = ''
-    tags = ampacheConnection.tags('Brutal Death Metal', '1', 0, 4)
+    tags = ampacheConnection.genres('Dance', 1, 0, 4)
     if api_format == 'xml':
         for child in tags:
-            if child.tag == 'total_count':
-                if int(child.text) > int(limit):
-                    print(f"ampacheConnection.tags: {FAIL}FAIL{ENDC}")
-                    sys.exit(f"\n{FAIL}ERROR:{ENDC} tags " + child.text + ' found more items than the limit ' + str(limit))
-                else:
-                    continue
+            if child.tag in ('total_count', 'md5'):
+                # total_count is the full result size, not the page size
+                continue
             #print(child.tag, child.attrib)
             genre = child.attrib['id']
             #for subchildren in child:
             #    print(str(subchildren.tag) + ': ' + str(subchildren.text))
     else:
-        genre = tags[0]['tag']['id']
+        genre = tags['genre'][0]['id']
 
     """ tag
     def tag(filter, api_format = 'xml'):
     """
-    tag = ampacheConnection.tag(genre)
+    tag = ampacheConnection.genre(genre)
 
 
     """ tag_albums
     def tag_albums(filter, offset = 0, limit = 0, api_format = 'xml'):
     """
-    tag_albums = ampacheConnection.tag_albums(genre, 0, limit)
+    tag_albums = ampacheConnection.genre_albums(genre, 0, limit)
     #if api_format == 'xml':
     #    for child in tag_albums:
     #        #print(child.tag, child.attrib)
@@ -686,7 +683,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
     """ tag_artists
     def tag_artists(filter, offset = 0, limit = 0, api_format = 'xml'):
     """
-    tag_artists = ampacheConnection.tag_artists(genre, 0, 1)
+    tag_artists = ampacheConnection.genre_artists(genre, 0, 1)
     #if api_format == 'xml':
     #    for child in tag_artists:
     #        #print(child.tag, child.attrib)
@@ -696,7 +693,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
     """ tag_songs
     def tag_songs(filter, offset = 0, limit = 0, api_format = 'xml'):
     """
-    tag_songs = ampacheConnection.tag_songs(genre, 0, 1)
+    tag_songs = ampacheConnection.genre_songs(genre, 0, 1)
 
     """ timeline
     def timeline(username, limit = 0, since = 0, api_format = 'xml'):

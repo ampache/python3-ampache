@@ -1,22 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>19</total_count>
-  <md5>b0f32c59fdafcd35cc6af79e2da261b5</md5>
-  <artist id="16">
+  <total_count>18</total_count>
+  <md5>1019a43cedac2a88c0a059aa96d6534f</md5>
+  <artist id="18">
+    <name><![CDATA[8-Bit Circuit Bent]]></name>
+    <prefix><![CDATA[]]></prefix>
+    <basename><![CDATA[8-Bit Circuit Bent]]></basename>
+    <genre id="7">
+      <name><![CDATA[Electronic]]></name>
+    </genre>
+    <genre id="9">
+      <name><![CDATA[Chiptune]]></name>
+    </genre>
+    <albums>
+      <album id="9">
+        <name><![CDATA[Joystick Adventure]]></name>
+        <prefix><![CDATA[]]></prefix>
+        <basename><![CDATA[Joystick Adventure]]></basename>
+        <artist id="18">
+          <name><![CDATA[8-Bit Circuit Bent]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[8-Bit Circuit Bent]]></basename>
+        </artist>
+        <songartist id="18">
+          <name><![CDATA[8-Bit Circuit Bent]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[8-Bit Circuit Bent]]></basename>
+        </songartist>
+        <time>185</time>
+        <year>2010</year>
+        <tracks/>
+        <songcount>1</songcount>
+        <diskcount>1</diskcount>
+        <type>album</type>
+        <genre id="7">
+          <name><![CDATA[Electronic]]></name>
+        </genre>
+        <genre id="9">
+          <name><![CDATA[Chiptune]]></name>
+        </genre>
+        <art><![CDATA[https://music.com.au/image.php?object_id=9&object_type=album&id=9&name=art.jpg]]></art>
+        <has_art>1</has_art>
+        <flag>0</flag>
+        <rating/>
+        <averagerating/>
+        <mbid><![CDATA[d9591ca7-a36f-408c-86d9-59f7b94e0a51]]></mbid>
+        <mbid_group><![CDATA[c57dd6c3-0e4e-4128-8141-385768502bd7]]></mbid_group>
+        <catalog>1</catalog>
+      </album>
+    </albums>
+    <albumcount>1</albumcount>
+    <songs/>
+    <songcount>1</songcount>
+    <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=artist&id=12&name=art.jpg]]></art>
+    <has_art>1</has_art>
+    <flag>0</flag>
+    <rating/>
+    <averagerating/>
+    <mbid><![CDATA[052ac408-f834-4199-b8d4-5eb0c78202c5]]></mbid>
+    <summary><![CDATA[]]></summary>
+    <time><![CDATA[185]]></time>
+    <yearformed>0</yearformed>
+    <placeformed><![CDATA[]]></placeformed>
+  </artist>
+  <artist id="1">
     <name><![CDATA[CARNÚN]]></name>
     <prefix><![CDATA[]]></prefix>
     <basename><![CDATA[CARNÚN]]></basename>
     <albums>
-      <album id="10">
+      <album id="1">
         <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-        <artist id="16">
+        <artist id="1">
           <name><![CDATA[CARNÚN]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[CARNÚN]]></basename>
         </artist>
-        <songartist id="16">
+        <songartist id="1">
           <name><![CDATA[CARNÚN]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[CARNÚN]]></basename>
@@ -27,7 +88,7 @@
         <songcount>9</songcount>
         <diskcount>1</diskcount>
         <type/>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=album&id=1&name=art.png]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating/>
@@ -40,77 +101,75 @@
     <albumcount>1</albumcount>
     <songs/>
     <songcount>9</songcount>
-    <art><![CDATA[https://music.com.au/image.php?object_id=16&object_type=artist&id=134&name=art.jpg]]></art>
-    <has_art>1</has_art>
+    <art><![CDATA[https://music.com.au/images/blankalbum.png]]></art>
+    <has_art>0</has_art>
     <flag>0</flag>
     <rating/>
     <averagerating/>
     <mbid><![CDATA[]]></mbid>
-    <summary><![CDATA[Formerly called DEFY CHRIST. CARNÚN were formed in 1995. Incorporating a mix of Black, Doom and Death Metal, and influenced by bands like BURZUM, DARKTHRONE, BATHORY, THOU ART LORD, IN THE WOODS…, early KATATONIA and PRIMORDIAL, who Mick would eventually go on to join full-time.
-
-They released one demo, ‘Malkuth’, which was recorded in Connolly’s Of Leap, 4th January 1996 by Paddy McNicholl. The line-up for this recording was Marc (Bard Nocturnus) on Vocals, Damien on keyboards and Mick playing guitars, bass and drums. ]]></summary>
+    <summary><![CDATA[]]></summary>
     <time><![CDATA[3873]]></time>
     <yearformed>0</yearformed>
     <placeformed><![CDATA[]]></placeformed>
   </artist>
-  <artist id="27">
+  <artist id="15">
     <name><![CDATA[Chi.Otic]]></name>
     <prefix><![CDATA[]]></prefix>
     <basename><![CDATA[Chi.Otic]]></basename>
     <albums>
-      <album id="23">
+      <album id="6">
         <name><![CDATA[Buried in Nausea]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[Buried in Nausea]]></basename>
-        <artist id="38">
+        <artist id="6">
           <name><![CDATA[Various Artists]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Various Artists]]></basename>
         </artist>
-        <songartist id="23">
-          <name><![CDATA[Manic Notion]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Manic Notion]]></basename>
-        </songartist>
-        <songartist id="26">
-          <name><![CDATA[Stress Builds Character]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Stress Builds Character]]></basename>
-        </songartist>
-        <songartist id="34">
-          <name><![CDATA[Comedown Kid]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Comedown Kid]]></basename>
-        </songartist>
-        <songartist id="32">
+        <songartist id="7">
           <name><![CDATA[Shorty Mac]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Shorty Mac]]></basename>
         </songartist>
-        <songartist id="35">
+        <songartist id="8">
+          <name><![CDATA[Comedown Kid]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[Comedown Kid]]></basename>
+        </songartist>
+        <songartist id="9">
+          <name><![CDATA[Stress Builds Character]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[Stress Builds Character]]></basename>
+        </songartist>
+        <songartist id="10">
           <name><![CDATA[Tip-C]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Tip-C]]></basename>
         </songartist>
-        <songartist id="21">
+        <songartist id="11">
           <name><![CDATA[Tip-C (featuring Mike Beers)]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Tip-C (featuring Mike Beers)]]></basename>
         </songartist>
-        <songartist id="27">
-          <name><![CDATA[Chi.Otic]]></name>
+        <songartist id="12">
+          <name><![CDATA[Manic Notion]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Chi.Otic]]></basename>
+          <basename><![CDATA[Manic Notion]]></basename>
         </songartist>
-        <songartist id="33">
+        <songartist id="13">
+          <name><![CDATA[R/B]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[R/B]]></basename>
+        </songartist>
+        <songartist id="14">
           <name><![CDATA[MxBxCx]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[MxBxCx]]></basename>
         </songartist>
-        <songartist id="20">
-          <name><![CDATA[R/B]]></name>
+        <songartist id="15">
+          <name><![CDATA[Chi.Otic]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[R/B]]></basename>
+          <basename><![CDATA[Chi.Otic]]></basename>
         </songartist>
         <time>1879</time>
         <year>2012</year>
@@ -118,10 +177,10 @@ They released one demo, ‘Malkuth’, which was recorded in Connolly’s Of Lea
         <songcount>9</songcount>
         <diskcount>1</diskcount>
         <type>compilation</type>
-        <genre id="7">
+        <genre id="6">
           <name><![CDATA[Punk]]></name>
         </genre>
-        <art><![CDATA[https://music.com.au/image.php?object_id=23&object_type=album&id=421&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating/>
@@ -134,75 +193,75 @@ They released one demo, ‘Malkuth’, which was recorded in Connolly’s Of Lea
     <albumcount>0</albumcount>
     <songs/>
     <songcount>1</songcount>
-    <art><![CDATA[https://music.com.au/image.php?object_id=27&object_type=artist&id=136&name=art.jpg]]></art>
-    <has_art>1</has_art>
+    <art><![CDATA[https://music.com.au/images/blankalbum.png]]></art>
+    <has_art>0</has_art>
     <flag>0</flag>
     <rating/>
     <averagerating/>
-    <mbid><![CDATA[7]]></mbid>
+    <mbid><![CDATA[]]></mbid>
     <summary><![CDATA[]]></summary>
     <time><![CDATA[433]]></time>
     <yearformed>0</yearformed>
     <placeformed><![CDATA[]]></placeformed>
   </artist>
-  <artist id="34">
+  <artist id="8">
     <name><![CDATA[Comedown Kid]]></name>
     <prefix><![CDATA[]]></prefix>
     <basename><![CDATA[Comedown Kid]]></basename>
     <albums>
-      <album id="23">
+      <album id="6">
         <name><![CDATA[Buried in Nausea]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[Buried in Nausea]]></basename>
-        <artist id="38">
+        <artist id="6">
           <name><![CDATA[Various Artists]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Various Artists]]></basename>
         </artist>
-        <songartist id="23">
-          <name><![CDATA[Manic Notion]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Manic Notion]]></basename>
-        </songartist>
-        <songartist id="26">
-          <name><![CDATA[Stress Builds Character]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Stress Builds Character]]></basename>
-        </songartist>
-        <songartist id="34">
-          <name><![CDATA[Comedown Kid]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Comedown Kid]]></basename>
-        </songartist>
-        <songartist id="32">
+        <songartist id="7">
           <name><![CDATA[Shorty Mac]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Shorty Mac]]></basename>
         </songartist>
-        <songartist id="35">
+        <songartist id="8">
+          <name><![CDATA[Comedown Kid]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[Comedown Kid]]></basename>
+        </songartist>
+        <songartist id="9">
+          <name><![CDATA[Stress Builds Character]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[Stress Builds Character]]></basename>
+        </songartist>
+        <songartist id="10">
           <name><![CDATA[Tip-C]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Tip-C]]></basename>
         </songartist>
-        <songartist id="21">
+        <songartist id="11">
           <name><![CDATA[Tip-C (featuring Mike Beers)]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[Tip-C (featuring Mike Beers)]]></basename>
         </songartist>
-        <songartist id="27">
-          <name><![CDATA[Chi.Otic]]></name>
+        <songartist id="12">
+          <name><![CDATA[Manic Notion]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Chi.Otic]]></basename>
+          <basename><![CDATA[Manic Notion]]></basename>
         </songartist>
-        <songartist id="33">
+        <songartist id="13">
+          <name><![CDATA[R/B]]></name>
+          <prefix><![CDATA[]]></prefix>
+          <basename><![CDATA[R/B]]></basename>
+        </songartist>
+        <songartist id="14">
           <name><![CDATA[MxBxCx]]></name>
           <prefix><![CDATA[]]></prefix>
           <basename><![CDATA[MxBxCx]]></basename>
         </songartist>
-        <songartist id="20">
-          <name><![CDATA[R/B]]></name>
+        <songartist id="15">
+          <name><![CDATA[Chi.Otic]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[R/B]]></basename>
+          <basename><![CDATA[Chi.Otic]]></basename>
         </songartist>
         <time>1879</time>
         <year>2012</year>
@@ -210,10 +269,10 @@ They released one demo, ‘Malkuth’, which was recorded in Connolly’s Of Lea
         <songcount>9</songcount>
         <diskcount>1</diskcount>
         <type>compilation</type>
-        <genre id="7">
+        <genre id="6">
           <name><![CDATA[Punk]]></name>
         </genre>
-        <art><![CDATA[https://music.com.au/image.php?object_id=23&object_type=album&id=421&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating/>
@@ -226,71 +285,14 @@ They released one demo, ‘Malkuth’, which was recorded in Connolly’s Of Lea
     <albumcount>0</albumcount>
     <songs/>
     <songcount>1</songcount>
-    <art><![CDATA[https://music.com.au/image.php?object_id=34&object_type=artist&id=288&name=art.jpg]]></art>
-    <has_art>1</has_art>
+    <art><![CDATA[https://music.com.au/images/blankalbum.png]]></art>
+    <has_art>0</has_art>
     <flag>0</flag>
     <rating/>
     <averagerating/>
     <mbid><![CDATA[]]></mbid>
     <summary><![CDATA[]]></summary>
     <time><![CDATA[116]]></time>
-    <yearformed>0</yearformed>
-    <placeformed><![CDATA[]]></placeformed>
-  </artist>
-  <artist id="36">
-    <name><![CDATA[Comfort Fit]]></name>
-    <prefix><![CDATA[]]></prefix>
-    <basename><![CDATA[Comfort Fit]]></basename>
-    <genre id="8">
-      <name><![CDATA[Hip-Hop]]></name>
-    </genre>
-    <albums>
-      <album id="21">
-        <name><![CDATA[Forget and Remember]]></name>
-        <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[Forget and Remember]]></basename>
-        <artist id="36">
-          <name><![CDATA[Comfort Fit]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Comfort Fit]]></basename>
-        </artist>
-        <songartist id="36">
-          <name><![CDATA[Comfort Fit]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Comfort Fit]]></basename>
-        </songartist>
-        <time>4248</time>
-        <year>2005</year>
-        <tracks/>
-        <songcount>20</songcount>
-        <diskcount>1</diskcount>
-        <type>album</type>
-        <genre id="8">
-          <name><![CDATA[Hip-Hop]]></name>
-        </genre>
-        <art><![CDATA[https://music.com.au/image.php?object_id=21&object_type=album&id=334&name=art.jpg]]></art>
-        <has_art>1</has_art>
-        <flag>0</flag>
-        <rating/>
-        <averagerating/>
-        <mbid><![CDATA[6e1d48f7-717c-416e-af35-5d2454a13af2]]></mbid>
-        <mbid_group><![CDATA[1501fe8a-f060-3b6f-8cb0-7babfc65192a]]></mbid_group>
-        <catalog>4</catalog>
-      </album>
-    </albums>
-    <albumcount>1</albumcount>
-    <songs/>
-    <songcount>20</songcount>
-    <art><![CDATA[https://music.com.au/image.php?object_id=36&object_type=artist&id=320&name=art.jpg]]></art>
-    <has_art>1</has_art>
-    <flag>0</flag>
-    <rating/>
-    <averagerating/>
-    <mbid><![CDATA[e6e2b787-0b4c-4267-8161-310399b101a5]]></mbid>
-    <summary><![CDATA[Comfort Fit’s(Boris Mezga) versatile influences range from early detroit techno and minimal electronica to jazz, broken beats and hip-hop. This makes it easy for him to invisibly switch between musical styles within a fingersnap, taking the listener onto long and exciting journies.
-
-Wisely using music codes of genres such as hip-hop, dubstep and techno as a mere comic template, Comfort Fit has inspired hip-hop and techno artists around the world with his heavy beat techniques. ]]></summary>
-    <time><![CDATA[4248]]></time>
     <yearformed>0</yearformed>
     <placeformed><![CDATA[]]></placeformed>
   </artist>

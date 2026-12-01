@@ -1,75 +1,96 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
   <search>
-    <album id="23">
+    <album id="6">
       <name><![CDATA[Buried in Nausea]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Buried in Nausea]]></basename>
-      <artist id="38">
+      <artist id="6">
         <name><![CDATA[Various Artists]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[Various Artists]]></basename>
       </artist>
     </album>
-    <album id="10">
+    <album id="1">
       <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-      <artist id="16">
+      <artist id="1">
         <name><![CDATA[CARNÚN]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN]]></basename>
       </artist>
     </album>
-    <album id="21">
-      <name><![CDATA[Forget and Remember]]></name>
+    <album id="9">
+      <name><![CDATA[Joystick Adventure]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Forget and Remember]]></basename>
-      <artist id="36">
-        <name><![CDATA[Comfort Fit]]></name>
+      <basename><![CDATA[Joystick Adventure]]></basename>
+      <artist id="18">
+        <name><![CDATA[8-Bit Circuit Bent]]></name>
         <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[Comfort Fit]]></basename>
+        <basename><![CDATA[8-Bit Circuit Bent]]></basename>
       </artist>
     </album>
-    <album id="8">
+    <album id="5">
       <name><![CDATA[Nofi Devices]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Nofi Devices]]></basename>
-      <artist id="14">
+      <artist id="5">
         <name><![CDATA[Nofi/found.]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[Nofi/found.]]></basename>
       </artist>
     </album>
-    <artist id="34">
+    <artist id="8">
       <name><![CDATA[Comedown Kid]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Comedown Kid]]></basename>
     </artist>
-    <artist id="14">
+    <artist id="5">
       <name><![CDATA[Nofi/found.]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Nofi/found.]]></basename>
     </artist>
-    <artist id="26">
+    <artist id="9">
       <name><![CDATA[Stress Builds Character]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Stress Builds Character]]></basename>
     </artist>
-    <song id="100">
+    <song id="49">
+      <title><![CDATA[Word Problems]]></title>
+      <name><![CDATA[Word Problems]]></name>
+      <artist id="18">
+        <name><![CDATA[8-Bit Circuit Bent]]></name>
+        <prefix><![CDATA[]]></prefix>
+        <basename><![CDATA[8-Bit Circuit Bent]]></basename>
+      </artist>
+      <album id="9">
+        <name><![CDATA[Joystick Adventure]]></name>
+        <prefix><![CDATA[]]></prefix>
+        <basename><![CDATA[Joystick Adventure]]></basename>
+      </album>
+      <albumartist id="18">
+        <name><![CDATA[8-Bit Circuit Bent]]></name>
+        <prefix><![CDATA[]]></prefix>
+        <basename><![CDATA[8-Bit Circuit Bent]]></basename>
+      </albumartist>
+      <disk><![CDATA[1]]></disk>
+      <track>7</track>
+    </song>
+    <song id="2">
       <title><![CDATA[The Prophecies Of The Horned One]]></title>
       <name><![CDATA[The Prophecies Of The Horned One]]></name>
-      <artist id="16">
+      <artist id="1">
         <name><![CDATA[CARNÚN]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN]]></basename>
       </artist>
-      <album id="10">
+      <album id="1">
         <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
       </album>
-      <albumartist id="16">
+      <albumartist id="1">
         <name><![CDATA[CARNÚN]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN]]></basename>
@@ -77,20 +98,20 @@
       <disk><![CDATA[1]]></disk>
       <track>2</track>
     </song>
-    <song id="98">
+    <song id="1">
       <title><![CDATA[In The Seven Woods]]></title>
       <name><![CDATA[In The Seven Woods]]></name>
-      <artist id="16">
+      <artist id="1">
         <name><![CDATA[CARNÚN]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN]]></basename>
       </artist>
-      <album id="10">
+      <album id="1">
         <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
       </album>
-      <albumartist id="16">
+      <albumartist id="1">
         <name><![CDATA[CARNÚN]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN]]></basename>
@@ -98,47 +119,26 @@
       <disk><![CDATA[1]]></disk>
       <track>3</track>
     </song>
-    <song id="99">
+    <song id="7">
       <title><![CDATA[The Prophecies Of The Horned One (Instrumental Re-Recording)]]></title>
       <name><![CDATA[The Prophecies Of The Horned One (Instrumental Re-Recording)]]></name>
-      <artist id="16">
+      <artist id="1">
         <name><![CDATA[CARNÚN]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN]]></basename>
       </artist>
-      <album id="10">
+      <album id="1">
         <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
       </album>
-      <albumartist id="16">
+      <albumartist id="1">
         <name><![CDATA[CARNÚN]]></name>
         <prefix><![CDATA[]]></prefix>
         <basename><![CDATA[CARNÚN]]></basename>
       </albumartist>
       <disk><![CDATA[1]]></disk>
       <track>6</track>
-    </song>
-    <song id="103">
-      <title><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></title>
-      <name><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></name>
-      <artist id="16">
-        <name><![CDATA[CARNÚN]]></name>
-        <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[CARNÚN]]></basename>
-      </artist>
-      <album id="10">
-        <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
-        <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-      </album>
-      <albumartist id="16">
-        <name><![CDATA[CARNÚN]]></name>
-        <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[CARNÚN]]></basename>
-      </albumartist>
-      <disk><![CDATA[1]]></disk>
-      <track>7</track>
     </song>
   </search>
 </root>

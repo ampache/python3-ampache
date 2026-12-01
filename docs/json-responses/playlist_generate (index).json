@@ -1,57 +1,68 @@
 {
-    "total_count": 4,
-    "md5": "d713e21f4d0ab3a0483af9d6f77f623b",
+    "total_count": 49,
+    "md5": "82bf7fb8ab98e110a96a093389d2f66b",
     "song": [
         {
-            "id": "112",
-            "title": "Personal Truth",
-            "name": "Personal Truth",
+            "id": "29",
+            "title": "Home Capsules",
+            "name": "Home Capsules",
             "artist": {
-                "id": "33",
-                "name": "MxBxCx",
+                "id": "5",
+                "name": "Nofi\/found.",
                 "prefix": "",
-                "basename": "MxBxCx"
+                "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "33",
-                    "name": "MxBxCx",
+                    "id": "5",
+                    "name": "Nofi\/found.",
                     "prefix": "",
-                    "basename": "MxBxCx"
+                    "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "12",
-                "name": "Buried in Nausea",
+                "id": "5",
+                "name": "Nofi Devices",
                 "prefix": null,
-                "basename": "Buried in Nausea"
+                "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "19",
-                "name": "Various Artists",
+                "id": "5",
+                "name": "Nofi\/found.",
                 "prefix": "",
-                "basename": "Various Artists"
+                "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "track": 8,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/08Mxbxcx-PersonalTruth.mp3",
-            "genre": [],
+            "bpm": 117,
+            "track": 9,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/09_Home_Capsules.mp3",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Electronica"
+                },
+                {
+                    "id": "5",
+                    "name": "Dance"
+                }
+            ],
+            "mood": [],
             "playlisttrack": 1,
-            "time": 208,
-            "year": 2012,
+            "time": 294,
+            "year": 1999,
             "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 179860,
-            "stream_bitrate": 32000,
+            "bitrate": 192000,
+            "stream_bitrate": 128000,
             "rate": 44100,
-            "mode": "vbr",
+            "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=112&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=MxBxCx%20-%20Personal%20Truth.mp3",
-            "size": 4693165,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=29&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Home%20Capsules.mp3",
+            "size": 7076300,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -59,233 +70,83 @@
             "playcount": 0,
             "last_played": null,
             "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "http:\/\/archive.org\/details\/gt477BuriedInNausea",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": -8.27,
-            "replaygain_track_peak": 0.881,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "76",
-            "title": "inominavel p04",
-            "name": "inominavel p04",
-            "artist": {
-                "id": "11",
-                "name": "structura",
-                "prefix": "",
-                "basename": "structura"
-            },
-            "artists": [
-                {
-                    "id": "11",
-                    "name": "structura",
-                    "prefix": "",
-                    "basename": "structura"
-                }
-            ],
-            "album": {
-                "id": "18",
-                "name": "Inominavel (live.v.01)",
-                "prefix": null,
-                "basename": "Inominavel (live.v.01)"
-            },
-            "albumartist": {
-                "id": "11",
-                "name": "structura",
-                "prefix": "",
-                "basename": "structura"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/04_structura_-_inominavel_p04.mp3",
-            "genre": [
-                {
-                    "id": "3",
-                    "name": "Noise"
-                }
-            ],
-            "playlisttrack": 2,
-            "time": 317,
-            "year": 2007,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=76&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p04.mp3",
-            "size": 7629821,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": 3,
-            "averagerating": 3,
-            "playcount": 1,
-            "last_played": "2021-02-23T04:36:54+00:00",
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "http:\/\/enoughrecords.scene.org",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": 0,
-            "replaygain_track_peak": 0,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "86",
-            "title": "Caloonashine",
-            "name": "Caloonashine",
-            "artist": {
-                "id": "14",
-                "name": "Nofi\/found.",
-                "prefix": "",
-                "basename": "Nofi\/found."
-            },
-            "artists": [
-                {
-                    "id": "14",
-                    "name": "Nofi\/found.",
-                    "prefix": "",
-                    "basename": "Nofi\/found."
-                }
-            ],
-            "album": {
-                "id": "8",
-                "name": "Nofi Devices",
-                "prefix": null,
-                "basename": "Nofi Devices"
-            },
-            "albumartist": {
-                "id": "14",
-                "name": "Nofi\/found.",
-                "prefix": "",
-                "basename": "Nofi\/found."
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 5,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/05_Caloonashine.mp3",
-            "genre": [
-                {
-                    "id": "5",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "6",
-                    "name": "Dance"
-                }
-            ],
-            "playlisttrack": 3,
-            "time": 330,
-            "year": 0,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=86&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Caloonashine.mp3",
-            "size": 7929692,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 1,
-            "last_played": "2025-07-01T03:58:45+00:00",
-            "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+            "comment": "9",
             "license": null,
             "publisher": "archive.org",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -0.35,
-            "replaygain_track_peak": 0.955,
+            "replaygain_track_gain": -2.97,
+            "replaygain_track_peak": 1,
             "r128_album_gain": null,
             "r128_track_gain": null
         },
         {
-            "id": "57",
-            "title": "PurpleSmoke",
-            "name": "PurpleSmoke",
+            "id": "11",
+            "title": "\u0425\u0438\u043a\u043a\u0438 \u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u044e \u0422\u044f\u043d",
+            "name": "\u0425\u0438\u043a\u043a\u0438 \u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u044e \u0422\u044f\u043d",
             "artist": {
                 "id": "2",
-                "name": "Synthetic",
+                "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
             },
             "artists": [
                 {
                     "id": "2",
-                    "name": "Synthetic",
+                    "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
                     "prefix": "",
-                    "basename": "Synthetic"
+                    "basename": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
                 }
             ],
             "album": {
                 "id": "2",
-                "name": "Colorsmoke EP",
+                "name": "\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)",
                 "prefix": null,
-                "basename": "Colorsmoke EP"
+                "basename": "\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)"
             },
             "albumartist": {
                 "id": "2",
-                "name": "Synthetic",
+                "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
             },
             "disk": 1,
             "disksubtitle": null,
-            "track": 3,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007(1)\/03-Synthetic_-_PurpleSmokeVMix20k22khS2_64kb.mp3",
+            "bpm": 92,
+            "track": 1,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c\/\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)\/01 - \u0425\u0438\u043a\u043a\u0438 \u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u044e \u0422\u044f\u043d.wav",
             "genre": [
                 {
                     "id": "1",
-                    "name": "Electronic"
+                    "name": "Harsh Noise Wall"
+                },
+                {
+                    "id": "2",
+                    "name": "Shit Noise Wall"
                 }
             ],
-            "playlisttrack": 4,
-            "time": 390,
-            "year": 2007,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 64000,
-            "stream_bitrate": 32000,
-            "rate": 22050,
+            "mood": [],
+            "playlisttrack": 2,
+            "time": 300,
+            "year": 2018,
+            "format": "wav",
+            "stream_format": "wav",
+            "bitrate": 1411200,
+            "stream_bitrate": 128000,
+            "rate": 44100,
             "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=57&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20PurpleSmoke.mp3",
-            "size": 3131519,
+            "mime": "audio\/wav",
+            "stream_mime": "audio\/wav",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=11&uid=1&transcode_to=wav&bitrate=128000&player=api&name=-%20-%20-%20-%20-%20-%20-.wav",
+            "size": 53027174,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&name=art.png",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=2&name=art.jpg",
             "has_art": true,
-            "flag": false,
+            "flag": true,
             "rating": null,
             "averagerating": null,
             "playcount": 0,
@@ -295,13 +156,164 @@
             "channels": 2,
             "comment": null,
             "license": null,
-            "publisher": "20kbps rec.",
+            "publisher": "archive.org",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -5.13,
+            "replaygain_track_gain": -21.75,
             "replaygain_track_peak": 1,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "40",
+            "title": "Black & Blue Smoke",
+            "name": "Black & Blue Smoke",
+            "artist": {
+                "id": "16",
+                "name": "Synthetic",
+                "prefix": "",
+                "basename": "Synthetic"
+            },
+            "artists": [
+                {
+                    "id": "16",
+                    "name": "Synthetic",
+                    "prefix": "",
+                    "basename": "Synthetic"
+                }
+            ],
+            "album": {
+                "id": "7",
+                "name": "Colorsmoke EP",
+                "prefix": null,
+                "basename": "Colorsmoke EP"
+            },
+            "albumartist": {
+                "id": "16",
+                "name": "Synthetic",
+                "prefix": "",
+                "basename": "Synthetic"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 1,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/01-Synthetic_-_BlackBlueSmokeDM20k22kh.wma",
+            "genre": [
+                {
+                    "id": "7",
+                    "name": "Electronic"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 3,
+            "time": 500,
+            "year": 2007,
+            "format": "wma",
+            "stream_format": "wma",
+            "bitrate": 20627,
+            "stream_bitrate": 20627,
+            "rate": 22050,
+            "mode": "cbr",
+            "mime": "audio\/x-ms-wma",
+            "stream_mime": "audio\/x-ms-wma",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=40&uid=1&player=api&name=Synthetic%20-%20Black%20-%20Blue%20Smoke.wma",
+            "size": 1302323,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=7&name=art.png",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": "Made with Sony ACID 5",
+            "license": null,
+            "publisher": "20kbps Records",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "32",
+            "title": "Dance with the Devil",
+            "name": "Dance with the Devil",
+            "artist": {
+                "id": "8",
+                "name": "Comedown Kid",
+                "prefix": "",
+                "basename": "Comedown Kid"
+            },
+            "artists": [
+                {
+                    "id": "8",
+                    "name": "Comedown Kid",
+                    "prefix": "",
+                    "basename": "Comedown Kid"
+                }
+            ],
+            "album": {
+                "id": "6",
+                "name": "Buried in Nausea",
+                "prefix": null,
+                "basename": "Buried in Nausea"
+            },
+            "albumartist": {
+                "id": "6",
+                "name": "Various Artists",
+                "prefix": "",
+                "basename": "Various Artists"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 3,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/03ComedownKid-DanceWithTheDevil.wma",
+            "genre": [],
+            "mood": [],
+            "playlisttrack": 4,
+            "time": 116,
+            "year": 2012,
+            "format": "wma",
+            "stream_format": "wma",
+            "bitrate": 32582,
+            "stream_bitrate": 32582,
+            "rate": 44100,
+            "mode": "cbr",
+            "mime": "audio\/x-ms-wma",
+            "stream_mime": "audio\/x-ms-wma",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=32&uid=1&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.wma",
+            "size": 483444,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 1,
+            "comment": null,
+            "license": null,
+            "publisher": null,
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
             "r128_album_gain": null,
             "r128_track_gain": null
         }

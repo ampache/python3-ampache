@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <error errorCode="4704">
-    <errorAction><![CDATA[browse]]></errorAction>
-    <errorType><![CDATA[filter]]></errorType>
-    <errorMessage><![CDATA[Not Found: 12]]></errorMessage>
-  </error>
+  <total_count>9</total_count>
+  <md5>92ea29800ee6b9e41c06c1998e99954f</md5>
+  <catalog_id>1</catalog_id>
+  <parent_id>6</parent_id>
+  <parent_type>album</parent_type>
+  <child_type>song</child_type>
+  <browse id="31">
+    <name><![CDATA[Representin]]></name>
+    <prefix><![CDATA[]]></prefix>
+    <basename><![CDATA[Representin]]></basename>
+  </browse>
+  <browse id="32">
+    <name><![CDATA[Dance with the Devil]]></name>
+    <prefix><![CDATA[]]></prefix>
+    <basename><![CDATA[Dance with the Devil]]></basename>
+  </browse>
+  <browse id="33">
+    <name><![CDATA[He is the Master of War]]></name>
+    <prefix><![CDATA[]]></prefix>
+    <basename><![CDATA[He is the Master of War]]></basename>
+  </browse>
+  <browse id="34">
+    <name><![CDATA[The art of free expression]]></name>
+    <prefix><![CDATA[The]]></prefix>
+    <basename><![CDATA[art of free expression]]></basename>
+  </browse>
 </root>

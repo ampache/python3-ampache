@@ -4,6 +4,8 @@
         "name": "folder_json",
         "parent": "0",
         "sort_order": 1,
+        "type": "private",
+        "hidden": false,
         "items": 1,
         "contents": [
             {
@@ -19,7 +21,7 @@
                     },
                     "items": 0,
                     "type": "private",
-                    "art": "https://music.com.au/client/images/blankalbum.png",
+                    "art": "https://music.com.au/images/blankalbum.png",
                     "has_access": true,
                     "has_collaborate": true,
                     "has_art": false,
@@ -27,7 +29,7 @@
                     "rating": null,
                     "averagerating": null,
                     "md5": null,
-                    "last_update": 1789095809,
+                    "last_update": 1796163750,
                     "time": 0,
                     "playlist_folder_id": "1",
                     "playlist_folder_sort_order": 2

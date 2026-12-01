@@ -1,240 +1,215 @@
 {
-    "total_count": 3,
-    "md5": "7d278e47b50bfa2a93eee653b4d34e5f",
+    "total_count": 9,
+    "md5": "8cf208f9100ce98bd6930aa7527243c3",
     "song": [
         {
-            "id": "26",
-            "title": "I Feel Terrible (demo)",
-            "name": "I Feel Terrible (demo)",
+            "id": "36",
+            "title": "I wanna walk through the fire",
+            "name": "I wanna walk through the fire",
             "artist": {
-                "id": "3",
-                "name": "Sofia Hershberger",
+                "id": "12",
+                "name": "Manic Notion",
                 "prefix": "",
-                "basename": "Sofia Hershberger"
+                "basename": "Manic Notion"
             },
             "artists": [
                 {
-                    "id": "3",
-                    "name": "Sofia Hershberger",
+                    "id": "12",
+                    "name": "Manic Notion",
                     "prefix": "",
-                    "basename": "Sofia Hershberger"
+                    "basename": "Manic Notion"
                 }
             ],
             "album": {
-                "id": "27",
-                "name": "Sofia Hershberger EP",
+                "id": "6",
+                "name": "Buried in Nausea",
                 "prefix": null,
-                "basename": "Sofia Hershberger EP"
+                "basename": "Buried in Nausea"
             },
             "albumartist": {
-                "id": "3",
-                "name": "Sofia Hershberger",
+                "id": "6",
+                "name": "Various Artists",
                 "prefix": "",
-                "basename": "Sofia Hershberger"
+                "basename": "Various Artists"
             },
             "disk": 1,
             "disksubtitle": null,
+            "bpm": 69,
             "track": 1,
-            "filename": "\/mnt\/music\/demo\/music\/other\/01 - I Feel Terrible (demo).mp3",
-            "genre": [
-                {
-                    "id": "31",
-                    "name": "Electronic"
-                },
-                {
-                    "id": "13",
-                    "name": "Pop"
-                },
-                {
-                    "id": "34",
-                    "name": "Experimental"
-                },
-                {
-                    "id": "39",
-                    "name": "Electro"
-                },
-                {
-                    "id": "40",
-                    "name": "Vocal"
-                }
-            ],
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/01ManicNotion-IWannaWalkThroughTheFire.m4a",
+            "genre": [],
+            "mood": [],
             "playlisttrack": 1,
-            "time": 72,
-            "year": 2017,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 320000,
+            "time": 197,
+            "year": 2012,
+            "format": "m4a",
+            "stream_format": "m4a",
+            "bitrate": 256000,
             "stream_bitrate": 128000,
             "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=26&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Sofia%20Hershberger%20-%20I%20Feel%20Terrible%20-demo-.mp3",
-            "size": 2986474,
+            "mode": "vbr",
+            "mime": "audio\/mp4",
+            "stream_mime": "audio\/mp4",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=36&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=Manic%20Notion%20-%20I%20wanna%20walk%20through%20the%20fire.m4a",
+            "size": 6651911,
             "mbid": null,
-            "art": "music.com.au\/image.php?object_id=27&object_type=album&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": 5,
-            "averagerating": 3.67,
-            "playcount": 701,
-            "last_played": "2026-07-09T04:59:31+10:00",
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "Released by Cian Orbe Netlab",
-            "license": null,
-            "publisher": null,
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "24",
-            "title": "First Choice",
-            "name": "First Choice",
-            "artist": {
-                "id": "3",
-                "name": "Sofia Hershberger",
-                "prefix": "",
-                "basename": "Sofia Hershberger"
-            },
-            "artists": [
-                {
-                    "id": "3",
-                    "name": "Sofia Hershberger",
-                    "prefix": "",
-                    "basename": "Sofia Hershberger"
-                }
-            ],
-            "album": {
-                "id": "27",
-                "name": "Sofia Hershberger EP",
-                "prefix": null,
-                "basename": "Sofia Hershberger EP"
-            },
-            "albumartist": {
-                "id": "3",
-                "name": "Sofia Hershberger",
-                "prefix": "",
-                "basename": "Sofia Hershberger"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 2,
-            "filename": "\/mnt\/music\/demo\/music\/other\/02 - First Choice.mp3",
-            "genre": [
-                {
-                    "id": "31",
-                    "name": "Electronic"
-                }
-            ],
-            "playlisttrack": 2,
-            "time": 145,
-            "year": 2017,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 320000,
-            "stream_bitrate": 128000,
-            "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=24&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Sofia%20Hershberger%20-%20First%20Choice.mp3",
-            "size": 5903116,
-            "mbid": null,
-            "art": "music.com.au\/image.php?object_id=27&object_type=album&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": 3,
-            "averagerating": 3.33,
-            "playcount": 517,
-            "last_played": "2026-07-24T02:30:19+10:00",
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "Released by Cian Orbe Netlabel: https:\/\/humanfobia.jimdo.com\/cian-orbe-netlabel\/",
-            "license": null,
-            "publisher": null,
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "23",
-            "title": "Nothing 2 you",
-            "name": "Nothing 2 you",
-            "artist": {
-                "id": "3",
-                "name": "Sofia Hershberger",
-                "prefix": "",
-                "basename": "Sofia Hershberger"
-            },
-            "artists": [
-                {
-                    "id": "3",
-                    "name": "Sofia Hershberger",
-                    "prefix": "",
-                    "basename": "Sofia Hershberger"
-                }
-            ],
-            "album": {
-                "id": "27",
-                "name": "Sofia Hershberger EP",
-                "prefix": null,
-                "basename": "Sofia Hershberger EP"
-            },
-            "albumartist": {
-                "id": "3",
-                "name": "Sofia Hershberger",
-                "prefix": "",
-                "basename": "Sofia Hershberger"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 3,
-            "filename": "\/mnt\/music\/demo\/music\/other\/03 - Nothing 2 you.mp3",
-            "genre": [
-                {
-                    "id": "31",
-                    "name": "Electronic"
-                }
-            ],
-            "playlisttrack": 3,
-            "time": 157,
-            "year": 2017,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 320000,
-            "stream_bitrate": 128000,
-            "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=23&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Sofia%20Hershberger%20-%20Nothing%202%20you.mp3",
-            "size": 6379070,
-            "mbid": null,
-            "art": "music.com.au\/image.php?object_id=27&object_type=album&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
             "averagerating": null,
-            "playcount": 360,
-            "last_played": "2026-07-03T06:25:09+10:00",
+            "playcount": 0,
+            "last_played": null,
             "catalog": "1",
             "composer": null,
             "channels": 2,
-            "comment": "Released by Cian Orbe Netlabel: https:\/\/humanfobia.jimdo.com\/cian-orbe-netlabel\/",
+            "comment": null,
+            "license": null,
+            "publisher": null,
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -5.15,
+            "replaygain_track_peak": 0.989,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "33",
+            "title": "He is the Master of War",
+            "name": "He is the Master of War",
+            "artist": {
+                "id": "9",
+                "name": "Stress Builds Character",
+                "prefix": "",
+                "basename": "Stress Builds Character"
+            },
+            "artists": [
+                {
+                    "id": "9",
+                    "name": "Stress Builds Character",
+                    "prefix": "",
+                    "basename": "Stress Builds Character"
+                }
+            ],
+            "album": {
+                "id": "6",
+                "name": "Buried in Nausea",
+                "prefix": null,
+                "basename": "Buried in Nausea"
+            },
+            "albumartist": {
+                "id": "6",
+                "name": "Various Artists",
+                "prefix": "",
+                "basename": "Various Artists"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": 104,
+            "track": 2,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/02StressBuildsCharacter-HeIsTheMasterOfWar.m4a",
+            "genre": [],
+            "mood": [],
+            "playlisttrack": 2,
+            "time": 233,
+            "year": 2012,
+            "format": "m4a",
+            "stream_format": "m4a",
+            "bitrate": 256000,
+            "stream_bitrate": 128000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mp4",
+            "stream_mime": "audio\/mp4",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=33&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.m4a",
+            "size": 7535126,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": null,
+            "license": null,
+            "publisher": null,
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -10.74,
+            "replaygain_track_peak": 1.035,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "32",
+            "title": "Dance with the Devil",
+            "name": "Dance with the Devil",
+            "artist": {
+                "id": "8",
+                "name": "Comedown Kid",
+                "prefix": "",
+                "basename": "Comedown Kid"
+            },
+            "artists": [
+                {
+                    "id": "8",
+                    "name": "Comedown Kid",
+                    "prefix": "",
+                    "basename": "Comedown Kid"
+                }
+            ],
+            "album": {
+                "id": "6",
+                "name": "Buried in Nausea",
+                "prefix": null,
+                "basename": "Buried in Nausea"
+            },
+            "albumartist": {
+                "id": "6",
+                "name": "Various Artists",
+                "prefix": "",
+                "basename": "Various Artists"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 3,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/03ComedownKid-DanceWithTheDevil.wma",
+            "genre": [],
+            "mood": [],
+            "playlisttrack": 3,
+            "time": 116,
+            "year": 2012,
+            "format": "wma",
+            "stream_format": "wma",
+            "bitrate": 32582,
+            "stream_bitrate": 32582,
+            "rate": 44100,
+            "mode": "cbr",
+            "mime": "audio\/x-ms-wma",
+            "stream_mime": "audio\/x-ms-wma",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=32&uid=1&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.wma",
+            "size": 483444,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 1,
+            "comment": null,
             "license": null,
             "publisher": null,
             "language": null,
@@ -243,6 +218,79 @@
             "replaygain_album_peak": null,
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "31",
+            "title": "Representin",
+            "name": "Representin",
+            "artist": {
+                "id": "7",
+                "name": "Shorty Mac",
+                "prefix": "",
+                "basename": "Shorty Mac"
+            },
+            "artists": [
+                {
+                    "id": "7",
+                    "name": "Shorty Mac",
+                    "prefix": "",
+                    "basename": "Shorty Mac"
+                }
+            ],
+            "album": {
+                "id": "6",
+                "name": "Buried in Nausea",
+                "prefix": null,
+                "basename": "Buried in Nausea"
+            },
+            "albumartist": {
+                "id": "6",
+                "name": "Various Artists",
+                "prefix": "",
+                "basename": "Various Artists"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": 109,
+            "track": 4,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/04ShortyMac-Representin.mp3",
+            "genre": [],
+            "mood": [],
+            "playlisttrack": 4,
+            "time": 234,
+            "year": 2012,
+            "format": "mp3",
+            "stream_format": "mp3",
+            "bitrate": 123814,
+            "stream_bitrate": 123814,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mpeg",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=31&uid=1&player=api&name=Shorty%20Mac%20-%20Representin.mp3",
+            "size": 3628199,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": "http:\/\/archive.org\/details\/gt",
+            "license": null,
+            "publisher": "archive.org",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": 1.91,
+            "replaygain_track_peak": 0.851,
             "r128_album_gain": null,
             "r128_track_gain": null
         }

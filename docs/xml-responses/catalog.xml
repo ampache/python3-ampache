@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>4</total_count>
-  <md5>d4745e82aecb406b29b31e88c9ff0e4a</md5>
   <catalog id="1">
     <name><![CDATA[music]]></name>
     <type><![CDATA[local]]></type>
     <gather_types><![CDATA[music]]></gather_types>
     <enabled>1</enabled>
-    <last_add>1627949046</last_add>
-    <last_clean>1627949154</last_clean>
-    <last_update>1626835896</last_update>
+    <last_add>1796163749</last_add>
+    <last_clean>0</last_clean>
+    <last_update>0</last_update>
     <path><![CDATA[/mnt/files-music/ampache-test/music]]></path>
     <rename_pattern><![CDATA[%T - %t]]></rename_pattern>
     <sort_pattern><![CDATA[%a/%A]]></sort_pattern>

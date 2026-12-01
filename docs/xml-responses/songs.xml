@@ -1,44 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>75</total_count>
-  <md5>c776c28ee7bb4e7f46fd3bbfbf34c5ff</md5>
-  <song id="115">
+  <total_count>49</total_count>
+  <md5>792a241f44859e06e425f325fd9a0d9b</md5>
+  <song id="39">
     <name><![CDATA[Are we going Crazy]]></name>
     <title><![CDATA[Are we going Crazy]]></title>
-    <artist id="27">
+    <artist id="15">
       <name><![CDATA[Chi.Otic]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Chi.Otic]]></basename>
     </artist>
-    <album id="23">
+    <album id="6">
       <name><![CDATA[Buried in Nausea]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Buried in Nausea]]></basename>
     </album>
-    <albumartist id="38">
+    <albumartist id="6">
       <name><![CDATA[Various Artists]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Various Artists]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm/>
     <track>7</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/07Chi.otic-AreWeGoingCrazy.wma]]></filename>
     <playlisttrack>1</playlisttrack>
     <time>433</time>
     <year>2012</year>
     <format>wma</format>
-    <stream_format>mp3</stream_format>
+    <stream_format>wma</stream_format>
     <bitrate>32582</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
+    <stream_bitrate>32582</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[cbr]]></mode>
     <mime><![CDATA[audio/x-ms-wma]]></mime>
-    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=115&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Chi.Otic%20-%20Are%20we%20going%20Crazy.mp3]]></url>
+    <stream_mime><![CDATA[audio/x-ms-wma]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=39&uid=1&player=api&name=Chi.Otic%20-%20Are%20we%20going%20Crazy.wma]]></url>
     <size>1776580</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=23&object_type=album&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -60,28 +61,29 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="107">
+  <song id="37">
     <name><![CDATA[Arrest Me]]></name>
     <title><![CDATA[Arrest Me]]></title>
-    <artist id="20">
+    <artist id="13">
       <name><![CDATA[R/B]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[R/B]]></basename>
     </artist>
-    <album id="23">
+    <album id="6">
       <name><![CDATA[Buried in Nausea]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Buried in Nausea]]></basename>
     </album>
-    <albumartist id="38">
+    <albumartist id="6">
       <name><![CDATA[Various Artists]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Various Artists]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm>97</bpm>
     <track>9</track>
-    <genre id="7">
+    <genre id="6">
       <name><![CDATA[Punk]]></name>
     </genre>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/09R_b-ArrestMe.m4a]]></filename>
@@ -89,17 +91,17 @@
     <time>96</time>
     <year>2012</year>
     <format>m4a</format>
-    <stream_format>mp3</stream_format>
+    <stream_format>m4a</stream_format>
     <bitrate>256000</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
+    <stream_bitrate>128000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[audio/mp4]]></mime>
-    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=107&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=R-B%20-%20Arrest%20Me.mp3]]></url>
+    <stream_mime><![CDATA[audio/mp4]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=37&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=R-B%20-%20Arrest%20Me.m4a]]></url>
     <size>3091727</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=23&object_type=album&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -121,113 +123,50 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="118">
-    <name><![CDATA[As Pure as Possible]]></name>
-    <title><![CDATA[As Pure as Possible]]></title>
-    <artist id="36">
-      <name><![CDATA[Comfort Fit]]></name>
-      <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Comfort Fit]]></basename>
-    </artist>
-    <album id="21">
-      <name><![CDATA[Forget and Remember]]></name>
-      <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Forget and Remember]]></basename>
-    </album>
-    <albumartist id="36">
-      <name><![CDATA[Comfort Fit]]></name>
-      <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Comfort Fit]]></basename>
-    </albumartist>
-    <disk><![CDATA[1]]></disk>
-    <disksubtitle><![CDATA[]]></disksubtitle>
-    <track>9</track>
-    <genre id="8">
-      <name><![CDATA[Hip-Hop]]></name>
-    </genre>
-    <filename><![CDATA[/mnt/files-music/ampache-test/upload/user/Comfort Fit/Forget And Remember/9 - As Pure as Possible.mp3]]></filename>
-    <playlisttrack>3</playlisttrack>
-    <time>128</time>
-    <year>2005</year>
-    <format>mp3</format>
-    <stream_format>mp3</stream_format>
-    <bitrate>234690</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
-    <rate>44100</rate>
-    <mode><![CDATA[vbr]]></mode>
-    <mime><![CDATA[audio/mpeg]]></mime>
-    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=118&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20As%20Pure%20as%20Possible.mp3]]></url>
-    <size>3789410</size>
-    <mbid><![CDATA[7a3d740d-5546-4900-88af-b97b42c3344e]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=21&object_type=album&name=art.jpg]]></art>
-    <has_art>1</has_art>
-    <flag>0</flag>
-    <rating/>
-    <averagerating/>
-    <playcount>0</playcount>
-    <last_played><![CDATA[]]></last_played>
-    <catalog>4</catalog>
-    <composer><![CDATA[]]></composer>
-    <channels>2</channels>
-    <comment><![CDATA[URL: http://freemusicarchive.org/music/Comfort_Fit/Forget_And_Remember/tdrlp02-09-comfort_fit-as_pure_as_possible
-Comments: http://freemusicarchive.org/
-Curator: WFMU
-Copyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http://creativecommons.org/licenses/by-nc-nd/3.0/de/]]></comment>
-    <license><![CDATA[]]></license>
-    <publisher><![CDATA[Tokyo Dawn Records]]></publisher>
-    <language/>
-    <lyrics><![CDATA[]]></lyrics>
-    <replaygain_album_gain/>
-    <replaygain_album_peak/>
-    <replaygain_track_gain/>
-    <replaygain_track_peak/>
-    <r128_album_gain/>
-    <r128_track_gain/>
-  </song>
-  <song id="85">
+  <song id="26">
     <name><![CDATA[Beq Ultra Fat]]></name>
     <title><![CDATA[Beq Ultra Fat]]></title>
-    <artist id="14">
+    <artist id="5">
       <name><![CDATA[Nofi/found.]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Nofi/found.]]></basename>
     </artist>
-    <album id="8">
+    <album id="5">
       <name><![CDATA[Nofi Devices]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Nofi Devices]]></basename>
     </album>
-    <albumartist id="14">
+    <albumartist id="5">
       <name><![CDATA[Nofi/found.]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Nofi/found.]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm>139</bpm>
     <track>4</track>
-    <genre id="5">
+    <genre id="4">
       <name><![CDATA[Electronica]]></name>
     </genre>
-    <genre id="6">
+    <genre id="5">
       <name><![CDATA[Dance]]></name>
     </genre>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Nofi_found/Nofi Devices LP/04_Beq_Ultra_Fat.mp3]]></filename>
-    <playlisttrack>4</playlisttrack>
+    <playlisttrack>3</playlisttrack>
     <time>413</time>
-    <year>0</year>
+    <year>1999</year>
     <format>mp3</format>
     <stream_format>mp3</stream_format>
     <bitrate>192000</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
+    <stream_bitrate>128000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[cbr]]></mode>
     <mime><![CDATA[audio/mpeg]]></mime>
     <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=85&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3]]></url>
-    <size>9935896</size>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=26&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3]]></url>
+    <size>9935768</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=8&object_type=album&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=5&object_type=album&id=14&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -237,7 +176,7 @@ Copyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http://cre
     <catalog>1</catalog>
     <composer><![CDATA[Jeffrey Melton]]></composer>
     <channels>2</channels>
-    <comment><![CDATA[8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087]]></comment>
+    <comment><![CDATA[4]]></comment>
     <license><![CDATA[]]></license>
     <publisher><![CDATA[archive.org]]></publisher>
     <language/>
@@ -246,6 +185,68 @@ Copyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http://cre
     <replaygain_album_peak/>
     <replaygain_track_gain>0.94</replaygain_track_gain>
     <replaygain_track_peak>0.989</replaygain_track_peak>
+    <r128_album_gain/>
+    <r128_track_gain/>
+  </song>
+  <song id="40">
+    <name><![CDATA[Black & Blue Smoke]]></name>
+    <title><![CDATA[Black & Blue Smoke]]></title>
+    <artist id="16">
+      <name><![CDATA[Synthetic]]></name>
+      <prefix><![CDATA[]]></prefix>
+      <basename><![CDATA[Synthetic]]></basename>
+    </artist>
+    <album id="7">
+      <name><![CDATA[Colorsmoke EP]]></name>
+      <prefix><![CDATA[]]></prefix>
+      <basename><![CDATA[Colorsmoke EP]]></basename>
+    </album>
+    <albumartist id="16">
+      <name><![CDATA[Synthetic]]></name>
+      <prefix><![CDATA[]]></prefix>
+      <basename><![CDATA[Synthetic]]></basename>
+    </albumartist>
+    <disk><![CDATA[1]]></disk>
+    <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm/>
+    <track>1</track>
+    <genre id="7">
+      <name><![CDATA[Electronic]]></name>
+    </genre>
+    <filename><![CDATA[/mnt/files-music/ampache-test/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/01-Synthetic_-_BlackBlueSmokeDM20k22kh.wma]]></filename>
+    <playlisttrack>4</playlisttrack>
+    <time>500</time>
+    <year>2007</year>
+    <format>wma</format>
+    <stream_format>wma</stream_format>
+    <bitrate>20627</bitrate>
+    <stream_bitrate>20627</stream_bitrate>
+    <rate>22050</rate>
+    <mode><![CDATA[cbr]]></mode>
+    <mime><![CDATA[audio/x-ms-wma]]></mime>
+    <stream_mime><![CDATA[audio/x-ms-wma]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=40&uid=1&player=api&name=Synthetic%20-%20Black%20-%20Blue%20Smoke.wma]]></url>
+    <size>1302323</size>
+    <mbid><![CDATA[]]></mbid>
+    <art><![CDATA[https://music.com.au/image.php?object_id=7&object_type=album&id=7&name=art.png]]></art>
+    <has_art>1</has_art>
+    <flag>0</flag>
+    <rating/>
+    <averagerating/>
+    <playcount>0</playcount>
+    <last_played><![CDATA[]]></last_played>
+    <catalog>1</catalog>
+    <composer><![CDATA[]]></composer>
+    <channels>2</channels>
+    <comment><![CDATA[Made with Sony ACID 5]]></comment>
+    <license><![CDATA[]]></license>
+    <publisher><![CDATA[20kbps Records]]></publisher>
+    <language/>
+    <lyrics><![CDATA[]]></lyrics>
+    <replaygain_album_gain/>
+    <replaygain_album_peak/>
+    <replaygain_track_gain/>
+    <replaygain_track_peak/>
     <r128_album_gain/>
     <r128_track_gain/>
   </song>

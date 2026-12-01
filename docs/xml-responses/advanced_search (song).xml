@@ -1,50 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>75</total_count>
-  <md5>30c99159a069e64769e6cef998f2cdb1</md5>
-  <song id="106">
+  <total_count>11</total_count>
+  <md5>0d031774bc21ed5810c957772f1a3e07</md5>
+  <song id="4">
     <name><![CDATA[Malkuth - Intro]]></name>
     <title><![CDATA[Malkuth - Intro]]></title>
-    <artist id="16">
+    <artist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="10">
+    <album id="1">
       <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="16">
+    <albumartist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm>160</bpm>
     <track>1</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/01Intro.ogg]]></filename>
     <playlisttrack>1</playlisttrack>
     <time>91</time>
     <year>1996</year>
     <format>ogg</format>
-    <stream_format>mp3</stream_format>
-    <bitrate>80962</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
+    <stream_format>ogg</stream_format>
+    <bitrate>81137</bitrate>
+    <stream_bitrate>81137</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[application/ogg]]></mime>
-    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=106&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20Malkuth%20-%20Intro.mp3]]></url>
-    <size>930226</size>
+    <stream_mime><![CDATA[application/ogg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=4&uid=1&player=api&name=CARN-N%20-%20Malkuth%20-%20Intro.ogg]]></url>
+    <size>932235</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=album&id=1&name=art.png]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
     <averagerating/>
-    <playcount>1</playcount>
-    <last_played><![CDATA[2021-02-24T05:43:54+00:00]]></last_played>
+    <playcount>0</playcount>
+    <last_played><![CDATA[]]></last_played>
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>
@@ -60,43 +61,44 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="100">
+  <song id="2">
     <name><![CDATA[The Prophecies Of The Horned One]]></name>
     <title><![CDATA[The Prophecies Of The Horned One]]></title>
-    <artist id="16">
+    <artist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="10">
+    <album id="1">
       <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="16">
+    <albumartist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm>114</bpm>
     <track>2</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/02ThePropheciesOfTheHornedOne.ogg]]></filename>
     <playlisttrack>2</playlisttrack>
     <time>378</time>
     <year>1996</year>
     <format>ogg</format>
-    <stream_format>mp3</stream_format>
-    <bitrate>89965</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
+    <stream_format>ogg</stream_format>
+    <bitrate>90078</bitrate>
+    <stream_bitrate>90078</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[application/ogg]]></mime>
-    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=100&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Prophecies%20Of%20The%20Horned%20One.mp3]]></url>
-    <size>4265791</size>
+    <stream_mime><![CDATA[application/ogg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=2&uid=1&player=api&name=CARN-N%20-%20The%20Prophecies%20Of%20The%20Horned%20One.ogg]]></url>
+    <size>4271173</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=album&id=1&name=art.png]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -118,43 +120,44 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="98">
+  <song id="1">
     <name><![CDATA[In The Seven Woods]]></name>
     <title><![CDATA[In The Seven Woods]]></title>
-    <artist id="16">
+    <artist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="10">
+    <album id="1">
       <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="16">
+    <albumartist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm>71</bpm>
     <track>3</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/03InTheSevenWoods.ogg]]></filename>
     <playlisttrack>3</playlisttrack>
     <time>420</time>
     <year>1996</year>
     <format>ogg</format>
-    <stream_format>mp3</stream_format>
-    <bitrate>84423</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
+    <stream_format>ogg</stream_format>
+    <bitrate>84528</bitrate>
+    <stream_bitrate>84528</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[application/ogg]]></mime>
-    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=98&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods.mp3]]></url>
-    <size>4444403</size>
+    <stream_mime><![CDATA[application/ogg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=1&uid=1&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods.ogg]]></url>
+    <size>4449963</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=album&id=1&name=art.png]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -176,49 +179,50 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="104">
+  <song id="6">
     <name><![CDATA[The Infernal Serpent]]></name>
     <title><![CDATA[The Infernal Serpent]]></title>
-    <artist id="16">
+    <artist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="10">
+    <album id="1">
       <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="16">
+    <albumartist id="1">
       <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
+    <bpm>101</bpm>
     <track>4</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/04TheInfernalSerpent.ogg]]></filename>
     <playlisttrack>4</playlisttrack>
     <time>404</time>
     <year>1996</year>
     <format>ogg</format>
-    <stream_format>mp3</stream_format>
-    <bitrate>100053</bitrate>
-    <stream_bitrate>32000</stream_bitrate>
+    <stream_format>ogg</stream_format>
+    <bitrate>100174</bitrate>
+    <stream_bitrate>100174</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[application/ogg]]></mime>
-    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=104&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Infernal%20Serpent.mp3]]></url>
-    <size>5066698</size>
+    <stream_mime><![CDATA[application/ogg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=6&uid=1&player=api&name=CARN-N%20-%20The%20Infernal%20Serpent.ogg]]></url>
+    <size>5072883</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=album&id=1&name=art.png]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
-    <rating>5</rating>
-    <averagerating>4.5</averagerating>
-    <playcount>1</playcount>
-    <last_played><![CDATA[2025-07-01T03:19:18+00:00]]></last_played>
+    <rating/>
+    <averagerating/>
+    <playcount>0</playcount>
+    <last_played><![CDATA[]]></last_played>
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>

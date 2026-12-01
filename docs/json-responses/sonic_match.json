@@ -1,0 +1,321 @@
+{
+    "total_count": 48,
+    "md5": "5d1f0c3a9b7e42d68a0e1c4f7b2a9d35",
+    "song": [
+        {
+            "id": "39",
+            "title": "Are we going Crazy",
+            "name": "Are we going Crazy",
+            "artist": {
+                "id": "15",
+                "name": "Chi.Otic",
+                "prefix": "",
+                "basename": "Chi.Otic"
+            },
+            "artists": [
+                {
+                    "id": "15",
+                    "name": "Chi.Otic",
+                    "prefix": "",
+                    "basename": "Chi.Otic"
+                }
+            ],
+            "album": {
+                "id": "6",
+                "name": "Buried in Nausea",
+                "prefix": null,
+                "basename": "Buried in Nausea"
+            },
+            "albumartist": {
+                "id": "6",
+                "name": "Various Artists",
+                "prefix": "",
+                "basename": "Various Artists"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 7,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/07Chi.otic-AreWeGoingCrazy.wma",
+            "genre": [],
+            "mood": [],
+            "playlisttrack": 1,
+            "time": 433,
+            "year": 2012,
+            "format": "wma",
+            "stream_format": "wma",
+            "bitrate": 32582,
+            "stream_bitrate": 32582,
+            "rate": 44100,
+            "mode": "cbr",
+            "mime": "audio\/x-ms-wma",
+            "stream_mime": "audio\/x-ms-wma",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=39&uid=1&player=api&name=Chi.Otic%20-%20Are%20we%20going%20Crazy.wma",
+            "size": 1776580,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 1,
+            "comment": null,
+            "license": null,
+            "publisher": null,
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "similarity": 0.97
+        },
+        {
+            "id": "37",
+            "title": "Arrest Me",
+            "name": "Arrest Me",
+            "artist": {
+                "id": "13",
+                "name": "R\/B",
+                "prefix": "",
+                "basename": "R\/B"
+            },
+            "artists": [
+                {
+                    "id": "13",
+                    "name": "R\/B",
+                    "prefix": "",
+                    "basename": "R\/B"
+                }
+            ],
+            "album": {
+                "id": "6",
+                "name": "Buried in Nausea",
+                "prefix": null,
+                "basename": "Buried in Nausea"
+            },
+            "albumartist": {
+                "id": "6",
+                "name": "Various Artists",
+                "prefix": "",
+                "basename": "Various Artists"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": 97,
+            "track": 9,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/09R_b-ArrestMe.m4a",
+            "genre": [
+                {
+                    "id": "6",
+                    "name": "Punk"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 2,
+            "time": 96,
+            "year": 2012,
+            "format": "m4a",
+            "stream_format": "m4a",
+            "bitrate": 256000,
+            "stream_bitrate": 128000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mp4",
+            "stream_mime": "audio\/mp4",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=37&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=R-B%20-%20Arrest%20Me.m4a",
+            "size": 3091727,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": null,
+            "license": null,
+            "publisher": null,
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -1.35,
+            "replaygain_track_peak": 0.881,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "similarity": 0.93
+        },
+        {
+            "id": "26",
+            "title": "Beq Ultra Fat",
+            "name": "Beq Ultra Fat",
+            "artist": {
+                "id": "5",
+                "name": "Nofi\/found.",
+                "prefix": "",
+                "basename": "Nofi\/found."
+            },
+            "artists": [
+                {
+                    "id": "5",
+                    "name": "Nofi\/found.",
+                    "prefix": "",
+                    "basename": "Nofi\/found."
+                }
+            ],
+            "album": {
+                "id": "5",
+                "name": "Nofi Devices",
+                "prefix": null,
+                "basename": "Nofi Devices"
+            },
+            "albumartist": {
+                "id": "5",
+                "name": "Nofi\/found.",
+                "prefix": "",
+                "basename": "Nofi\/found."
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": 139,
+            "track": 4,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/04_Beq_Ultra_Fat.mp3",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Electronica"
+                },
+                {
+                    "id": "5",
+                    "name": "Dance"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 3,
+            "time": 413,
+            "year": 1999,
+            "format": "mp3",
+            "stream_format": "mp3",
+            "bitrate": 192000,
+            "stream_bitrate": 128000,
+            "rate": 44100,
+            "mode": "cbr",
+            "mime": "audio\/mpeg",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=26&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
+            "size": 9935768,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": "Jeffrey Melton",
+            "channels": 2,
+            "comment": "4",
+            "license": null,
+            "publisher": "archive.org",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": 0.94,
+            "replaygain_track_peak": 0.989,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "similarity": 0.88
+        },
+        {
+            "id": "40",
+            "title": "Black & Blue Smoke",
+            "name": "Black & Blue Smoke",
+            "artist": {
+                "id": "16",
+                "name": "Synthetic",
+                "prefix": "",
+                "basename": "Synthetic"
+            },
+            "artists": [
+                {
+                    "id": "16",
+                    "name": "Synthetic",
+                    "prefix": "",
+                    "basename": "Synthetic"
+                }
+            ],
+            "album": {
+                "id": "7",
+                "name": "Colorsmoke EP",
+                "prefix": null,
+                "basename": "Colorsmoke EP"
+            },
+            "albumartist": {
+                "id": "16",
+                "name": "Synthetic",
+                "prefix": "",
+                "basename": "Synthetic"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 1,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/01-Synthetic_-_BlackBlueSmokeDM20k22kh.wma",
+            "genre": [
+                {
+                    "id": "7",
+                    "name": "Electronic"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 4,
+            "time": 500,
+            "year": 2007,
+            "format": "wma",
+            "stream_format": "wma",
+            "bitrate": 20627,
+            "stream_bitrate": 20627,
+            "rate": 22050,
+            "mode": "cbr",
+            "mime": "audio\/x-ms-wma",
+            "stream_mime": "audio\/x-ms-wma",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=40&uid=1&player=api&name=Synthetic%20-%20Black%20-%20Blue%20Smoke.wma",
+            "size": 1302323,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=7&name=art.png",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": "Made with Sony ACID 5",
+            "license": null,
+            "publisher": "20kbps Records",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "similarity": 0.81
+        }
+    ]
+}

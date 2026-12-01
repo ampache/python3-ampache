@@ -1,66 +1,26 @@
 {
-    "total_count": 6,
-    "md5": "8bfb77a606c708e933b6e030dc738d32",
+    "total_count": 2,
+    "md5": "89fefb193877ee62e29d1da5975dcc47",
     "bookmark": [
         {
-            "id": "3",
-            "owner": "user",
+            "id": "1",
+            "owner": "admin",
             "object_type": "song",
-            "object_id": "115",
+            "object_id": "5",
             "position": 0,
-            "client": "client1",
+            "client": "python3-ampache",
             "creation_date": 1670202706,
-            "update_date": 1698974919
+            "update_date": 1796163749
         },
         {
-            "id": "4",
-            "owner": "user",
+            "id": "2",
+            "owner": "admin",
             "object_type": "song",
-            "object_id": "64",
-            "position": 10,
-            "client": "client",
-            "creation_date": 1670202706,
-            "update_date": 1698974919
-        },
-        {
-            "id": "5",
-            "owner": "user",
-            "object_type": "song",
-            "object_id": "115",
+            "object_id": "15",
             "position": 0,
-            "client": "client1",
+            "client": "python3-ampache",
             "creation_date": 1670202706,
-            "update_date": 1698974919
-        },
-        {
-            "id": "6",
-            "owner": "user",
-            "object_type": "song",
-            "object_id": "64",
-            "position": 10,
-            "client": "client",
-            "creation_date": 1670202706,
-            "update_date": 1698974919
-        },
-        {
-            "id": "7",
-            "owner": "user",
-            "object_type": "song",
-            "object_id": "115",
-            "position": 0,
-            "client": "client1",
-            "creation_date": 1670202706,
-            "update_date": 1698974919
-        },
-        {
-            "id": "8",
-            "owner": "user",
-            "object_type": "song",
-            "object_id": "64",
-            "position": 10,
-            "client": "client",
-            "creation_date": 1670202706,
-            "update_date": 1698974919
+            "update_date": 1796163749
         }
     ]
 }

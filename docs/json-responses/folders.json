@@ -1,5 +1,53 @@
 {
-    "total_count": 0,
-    "md5": "40cd750bba9870f18aada2478b24840a",
-    "folder": []
+    "total_count": 3,
+    "md5": "b642ae65c91ea7ad31b952a35c14339c",
+    "folder": {
+        "id": "-1",
+        "title": "Home",
+        "parent": null,
+        "path": "\/",
+        "catalog": "0",
+        "time": 0,
+        "items": [
+            {
+                "id": "1",
+                "object_type": "folder",
+                "title": "music",
+                "parent": "-1",
+                "path": "\/mnt\/files-music\/ampache-test\/music",
+                "time": 18203,
+                "art": "https:\/\/music.com.au\/images\/blankfolder.png",
+                "has_art": false,
+                "play_url": "",
+                "rating": null,
+                "averagerating": null
+            },
+            {
+                "id": "18",
+                "object_type": "folder",
+                "title": "podcast",
+                "parent": "-1",
+                "path": "\/mnt\/files-music\/ampache-test\/podcast",
+                "time": 0,
+                "art": "https:\/\/music.com.au\/images\/blankfolder.png",
+                "has_art": false,
+                "play_url": "",
+                "rating": null,
+                "averagerating": null
+            },
+            {
+                "id": "20",
+                "object_type": "folder",
+                "title": "video",
+                "parent": "-1",
+                "path": "\/mnt\/files-music\/ampache-test\/video",
+                "time": 193,
+                "art": "https:\/\/music.com.au\/images\/blankfolder.png",
+                "has_art": false,
+                "play_url": "",
+                "rating": null,
+                "averagerating": null
+            }
+        ]
+    }
 }

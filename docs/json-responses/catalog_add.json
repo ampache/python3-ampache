@@ -1,8 +1,13 @@
 {
-    "error": {
-        "errorCode": "4710",
-        "errorAction": "catalog_add",
-        "errorType": "path",
-        "errorMessage": "Bad Request: \/mnt\/files-music\/ampache-test\/music"
-    }
+    "id": "4",
+    "name": "ZZZ_DELETE_ME_TEST_CATALOG_json",
+    "type": "local",
+    "gather_types": "music",
+    "enabled": true,
+    "last_add": 0,
+    "last_clean": 0,
+    "last_update": 0,
+    "path": "\/tmp",
+    "rename_pattern": "%T - %t",
+    "sort_pattern": "%a\/%A"
 }
