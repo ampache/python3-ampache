@@ -1,3 +1,11 @@
+# python3-ampache 8.5.1
+
+### Added
+
+- `smartlist_create()` and `smartlist_edit()` (API8) save and change a smartlist from song search rules
+
+---
+
 # python3-ampache 8.5.0
 
 ### Changed

@@ -1,4 +1,4 @@
-# Copyright 2023 Ampache.org
+# Copyright 2026 Ampache.org
 
 """
 ampache metadata
@@ -14,6 +14,6 @@ ampache metadata
 """
 
 __author__ = "Lachlan de Waard (lachlan-00)"
-__version__ = "8.5.0"
+__version__ = "8.5.1"
 
 DEBUG = False

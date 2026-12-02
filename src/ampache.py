@@ -2414,6 +2414,74 @@ class API(object):
                 'filter': filter_id}
         return self.get_request(ampache_url, data, api_method)
 
+    def smartlist_create(self, name: str, rules: dict, playlist_type='private', operator='and', random=0, limit=0):
+        """ smartlist_create
+            MINIMUM_API_VERSION=8.0.0
+
+            Save song search rules as a smartlist and return it. The rules are the same as advanced_search.
+
+            A name you already use, or any invalid rule, is an error and nothing is saved.
+
+            INPUTS
+            * name          = (string) smartlist name
+            * rules         = (dict) rule_1, rule_1_operator, rule_1_input, rule_2... (and rule_N_group, group_N_operator)
+            * playlist_type = (string) 'private', 'public' //optional
+            * operator      = (string) 'and', 'or' //optional
+            * random        = (integer) 0, 1 //optional
+            * limit         = (integer) maximum number of songs, 0 for all //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'smartlist_create'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'name': name,
+                'type': playlist_type,
+                'operator': operator,
+                'random': random,
+                'limit': limit}
+        data.update(rules)
+        return self.get_request(ampache_url, data, api_method)
+
+    def smartlist_edit(self, filter_id, name=False, playlist_type=False, operator=False, random=None, limit=None, rules=None):
+        """ smartlist_edit
+            MINIMUM_API_VERSION=8.0.0
+
+            Change a smartlist and return it. Sending any rule replaces every rule, so send the whole set.
+
+            INPUTS
+            * filter_id     = (string) $smartlist_id, with or without the smart_ prefix
+            * name          = (string) //optional
+            * playlist_type = (string) 'private', 'public' //optional
+            * operator      = (string) 'and', 'or' //optional
+            * random        = (integer) 0, 1 //optional
+            * limit         = (integer) maximum number of songs, 0 for all //optional
+            * rules         = (dict) rule_1, rule_1_operator, rule_1_input... //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'smartlist_edit'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_id,
+                'name': name,
+                'type': playlist_type,
+                'operator': operator,
+                'random': random,
+                'limit': limit}
+        if not name:
+            data.pop('name')
+        if not playlist_type:
+            data.pop('type')
+        if not operator:
+            data.pop('operator')
+        # 0 is a real value for both, so only an unset one is dropped
+        if random is None:
+            data.pop('random')
+        if limit is None:
+            data.pop('limit')
+        if rules:
+            data.update(rules)
+        return self.get_request(ampache_url, data, api_method)
+
     def playlist_folders(self, offset=0, limit=0):
         """ playlist_folders
             MINIMUM_API_VERSION=8.0.0
