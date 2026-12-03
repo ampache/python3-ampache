@@ -1,21 +1,26 @@
 {
-    "id": "16",
-    "name": "CARN\u00daN",
+    "id": "2",
+    "name": "Synthetic",
     "prefix": null,
-    "basename": "CARN\u00daN",
+    "basename": "Synthetic",
     "albums": [],
     "albumcount": 1,
     "songs": [],
-    "songcount": 9,
-    "genre": [],
-    "art": "https:\/\/music.com.au\/image.php?object_id=16&object_type=artist&id=134&name=art.jpg",
+    "songcount": 12,
+    "genre": [
+        {
+            "id": "1",
+            "name": "Electronic"
+        }
+    ],
+    "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=artist&id=256&name=art.jpg",
     "has_art": true,
-    "flag": false,
-    "rating": null,
-    "averagerating": null,
-    "mbid": null,
-    "summary": "Formerly called DEFY CHRIST. CARN\u00daN were formed in 1995. Incorporating a mix of Black, Doom and Death Metal, and influenced by bands like BURZUM, DARKTHRONE, BATHORY, THOU ART LORD, IN THE WOODS\u2026, early KATATONIA and PRIMORDIAL, who Mick would eventually go on to join full-time.\n\nThey released one demo, \u2018Malkuth\u2019, which was recorded in Connolly\u2019s Of Leap, 4th January 1996 by Paddy McNicholl. The line-up for this recording was Marc (Bard Nocturnus) on Vocals, Damien on keyboards and Mick playing guitars, bass and drums. ",
-    "time": 3873,
+    "flag": true,
+    "rating": 5,
+    "averagerating": 3,
+    "mbid": "1",
+    "summary": "Synthetic was formed in the late 90's by Steve Engler (formerly of Primitive Modern, Twitch Revolt & Domestic Violence), Synthetic is an eclectic act. Influences range from Aphex Twin to Frank Zappa and everything in between. Currently has 3 remixes on Bush-of-ghosts.com under artist names: AAASYNTHETIC and STEVEEDENVER. Has several remixes on RealWorldRemixed.com (Peter Gabriel's Label). Also is he represented on mp3unsigned.com as Synthetic. Synthetic has completed 5 LPs and 8-10 EPs. ",
+    "time": 4568,
     "yearformed": 0,
     "placeformed": null
 }
