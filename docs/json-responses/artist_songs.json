@@ -1,316 +1,77 @@
 {
-    "total_count": 4,
-    "md5": "91cd6d67d6220aafcdad90de5270d58e",
+    "total_count": 1,
+    "md5": "f895dc1f335924ef681df47ba50790a4",
     "song": [
         {
-            "id": "45",
-            "title": "Galenskap",
-            "name": "Galenskap",
+            "id": "108",
+            "title": "I've been down this road before",
+            "name": "I've been down this road before",
             "artist": {
-                "id": "17",
-                "name": "IOK-1",
+                "id": "21",
+                "name": "Tip-C (featuring Mike Beers)",
                 "prefix": "",
-                "basename": "IOK-1"
+                "basename": "Tip-C (featuring Mike Beers)"
             },
             "artists": [
                 {
-                    "id": "17",
-                    "name": "IOK-1",
+                    "id": "21",
+                    "name": "Tip-C (featuring Mike Beers)",
                     "prefix": "",
-                    "basename": "IOK-1"
+                    "basename": "Tip-C (featuring Mike Beers)"
                 }
             ],
             "album": {
-                "id": "8",
-                "name": "Sensorisk Deprivation",
+                "id": "12",
+                "name": "Buried in Nausea",
                 "prefix": null,
-                "basename": "Sensorisk Deprivation"
+                "basename": "Buried in Nausea"
             },
             "albumartist": {
-                "id": "17",
-                "name": "IOK-1",
+                "id": "19",
+                "name": "Various Artists",
                 "prefix": "",
-                "basename": "IOK-1"
+                "basename": "Various Artists"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 115,
-            "track": 3,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/03_-_IOK-1_-_Galenskap.flac",
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Dark Ambient"
-                }
-            ],
+            "bpm": null,
+            "track": 6,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/06Tip-cfeaturingMikeBeers-IveBeenDownThisRoadBefore.wma",
+            "genre": [],
             "mood": [],
             "playlisttrack": 1,
-            "time": 998,
-            "year": 2011,
-            "format": "flac",
-            "stream_format": "flac",
-            "bitrate": 389683,
-            "stream_bitrate": 389683,
+            "time": 252,
+            "year": 2012,
+            "format": "wma",
+            "stream_format": "mp3",
+            "bitrate": 32582,
+            "stream_bitrate": 32000,
             "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "stream_mime": "audio\/flac",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=45&uid=1&player=api&name=IOK-1%20-%20Galenskap.flac",
-            "size": 48633049,
+            "mode": "cbr",
+            "mime": "audio\/x-ms-wma",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=108&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Tip-C%20-featuring%20Mike%20Beers-%20-%20I-ve%20been%20down%20this%20road%20before.mp3",
+            "size": 1035322,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=8&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
             "playcount": 0,
             "last_played": null,
             "catalog": "1",
             "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
+            "channels": 1,
+            "comment": null,
             "license": null,
-            "publisher": "DNA Production",
+            "publisher": null,
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -5.33,
-            "replaygain_track_peak": 0.977,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "47",
-            "title": "Sensorisk Deprivation",
-            "name": "Sensorisk Deprivation",
-            "artist": {
-                "id": "17",
-                "name": "IOK-1",
-                "prefix": "",
-                "basename": "IOK-1"
-            },
-            "artists": [
-                {
-                    "id": "17",
-                    "name": "IOK-1",
-                    "prefix": "",
-                    "basename": "IOK-1"
-                }
-            ],
-            "album": {
-                "id": "8",
-                "name": "Sensorisk Deprivation",
-                "prefix": null,
-                "basename": "Sensorisk Deprivation"
-            },
-            "albumartist": {
-                "id": "17",
-                "name": "IOK-1",
-                "prefix": "",
-                "basename": "IOK-1"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": 92,
-            "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/01_-_IOK-1_-_Sensorisk_Deprivation.flac",
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Dark Ambient"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 2,
-            "time": 818,
-            "year": 2011,
-            "format": "flac",
-            "stream_format": "flac",
-            "bitrate": 385823,
-            "stream_bitrate": 385823,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "stream_mime": "audio\/flac",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=47&uid=1&player=api&name=IOK-1%20-%20Sensorisk%20Deprivation.flac",
-            "size": 39473388,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=8&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
-            "license": null,
-            "publisher": "DNA Production",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": 1.11,
-            "replaygain_track_peak": 0.977,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "46",
-            "title": "Vansinne",
-            "name": "Vansinne",
-            "artist": {
-                "id": "17",
-                "name": "IOK-1",
-                "prefix": "",
-                "basename": "IOK-1"
-            },
-            "artists": [
-                {
-                    "id": "17",
-                    "name": "IOK-1",
-                    "prefix": "",
-                    "basename": "IOK-1"
-                }
-            ],
-            "album": {
-                "id": "8",
-                "name": "Sensorisk Deprivation",
-                "prefix": null,
-                "basename": "Sensorisk Deprivation"
-            },
-            "albumartist": {
-                "id": "17",
-                "name": "IOK-1",
-                "prefix": "",
-                "basename": "IOK-1"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": 109,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/04_-_IOK-1_-_Vansinne.flac",
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Dark Ambient"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 3,
-            "time": 787,
-            "year": 2011,
-            "format": "flac",
-            "stream_format": "flac",
-            "bitrate": 713176,
-            "stream_bitrate": 713176,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "stream_mime": "audio\/flac",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=46&uid=1&player=api&name=IOK-1%20-%20Vansinne.flac",
-            "size": 70182824,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=8&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
-            "license": null,
-            "publisher": "DNA Production",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": -5.35,
-            "replaygain_track_peak": 0.7,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "48",
-            "title": "Vanvett",
-            "name": "Vanvett",
-            "artist": {
-                "id": "17",
-                "name": "IOK-1",
-                "prefix": "",
-                "basename": "IOK-1"
-            },
-            "artists": [
-                {
-                    "id": "17",
-                    "name": "IOK-1",
-                    "prefix": "",
-                    "basename": "IOK-1"
-                }
-            ],
-            "album": {
-                "id": "8",
-                "name": "Sensorisk Deprivation",
-                "prefix": null,
-                "basename": "Sensorisk Deprivation"
-            },
-            "albumartist": {
-                "id": "17",
-                "name": "IOK-1",
-                "prefix": "",
-                "basename": "IOK-1"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": 95,
-            "track": 2,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/02_-_IOK-1_-_Vanvett.flac",
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Dark Ambient"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 4,
-            "time": 825,
-            "year": 2011,
-            "format": "flac",
-            "stream_format": "flac",
-            "bitrate": 371855,
-            "stream_bitrate": 371855,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "stream_mime": "audio\/flac",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=48&uid=1&player=api&name=IOK-1%20-%20Vanvett.flac",
-            "size": 38389422,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=8&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
-            "license": null,
-            "publisher": "DNA Production",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": -2.57,
-            "replaygain_track_peak": 0.977,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
             "r128_album_gain": null,
             "r128_track_gain": null
         }

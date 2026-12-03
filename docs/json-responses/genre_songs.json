@@ -1,68 +1,68 @@
 {
     "total_count": 11,
-    "md5": "620642ae5966f313ef79b6afda9c7959",
+    "md5": "676b67467939d8c86ea3b9a7dcab2396",
     "song": [
         {
-            "id": "26",
+            "id": "85",
             "title": "Beq Ultra Fat",
             "name": "Beq Ultra Fat",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 139,
+            "bpm": null,
             "track": 4,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/04_Beq_Ultra_Fat.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 1,
             "time": 413,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=26&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
-            "size": 9935768,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=85&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
+            "size": 9935896,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -72,7 +72,7 @@
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "4",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,

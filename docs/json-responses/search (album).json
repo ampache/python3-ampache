@@ -1,21 +1,21 @@
 {
-    "total_count": 1,
-    "md5": "d4745e82aecb406b29b31e88c9ff0e4a",
+    "total_count": 2,
+    "md5": "764cd2edd79a8adb606b9d6e77cf82a1",
     "album": [
         {
-            "id": "1",
+            "id": "10",
             "name": "CARN\u00daN - MALKUTH (Demo 1996)",
             "prefix": null,
             "basename": "CARN\u00daN - MALKUTH (Demo 1996)",
             "artist": {
-                "id": "1",
+                "id": "16",
                 "name": "CARN\u00daN",
                 "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "artists": [
                 {
-                    "id": "1",
+                    "id": "16",
                     "name": "CARN\u00daN",
                     "prefix": "",
                     "basename": "CARN\u00daN"
@@ -23,7 +23,7 @@
             ],
             "songartists": [
                 {
-                    "id": "1",
+                    "id": "16",
                     "name": "CARN\u00daN",
                     "prefix": "",
                     "basename": "CARN\u00daN"
@@ -36,7 +36,7 @@
             "diskcount": 1,
             "type": null,
             "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=1&object_type=album&id=1&name=art.png",
+            "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&id=63&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -44,6 +44,54 @@
             "mbid": null,
             "mbid_group": null,
             "catalog": "1"
+        },
+        {
+            "id": "21",
+            "name": "Forget and Remember",
+            "prefix": null,
+            "basename": "Forget and Remember",
+            "artist": {
+                "id": "36",
+                "name": "Comfort Fit",
+                "prefix": "",
+                "basename": "Comfort Fit"
+            },
+            "artists": [
+                {
+                    "id": "36",
+                    "name": "Comfort Fit",
+                    "prefix": "",
+                    "basename": "Comfort Fit"
+                }
+            ],
+            "songartists": [
+                {
+                    "id": "36",
+                    "name": "Comfort Fit",
+                    "prefix": "",
+                    "basename": "Comfort Fit"
+                }
+            ],
+            "time": 4248,
+            "year": 2005,
+            "tracks": [],
+            "songcount": 20,
+            "diskcount": 1,
+            "type": "album",
+            "genre": [
+                {
+                    "id": "8",
+                    "name": "Hip-Hop"
+                }
+            ],
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
+            "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a",
+            "catalog": "4"
         }
     ]
 }

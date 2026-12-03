@@ -1,15 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <user id="1">
+  <user id="2">
     <username><![CDATA[admin]]></username>
   </user>
-  <user id="2">
+  <user id="3">
     <username><![CDATA[demo]]></username>
   </user>
-  <user id="3">
+  <user id="4">
+    <username><![CDATA[user]]></username>
+  </user>
+  <user id="10">
     <username><![CDATA[generic]]></username>
   </user>
-  <user id="5">
-    <username><![CDATA[user]]></username>
+  <user id="110">
+    <username><![CDATA[probe]]></username>
+  </user>
+  <user id="111">
+    <username><![CDATA[vguest]]></username>
+  </user>
+  <user id="112">
+    <username><![CDATA[vuser]]></username>
+  </user>
+  <user id="113">
+    <username><![CDATA[vcm]]></username>
+  </user>
+  <user id="114">
+    <username><![CDATA[vmanager]]></username>
+  </user>
+  <user id="115">
+    <username><![CDATA[guest]]></username>
+  </user>
+  <user id="116">
+    <username><![CDATA[content]]></username>
+  </user>
+  <user id="117">
+    <username><![CDATA[catmanager]]></username>
   </user>
 </root>

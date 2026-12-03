@@ -1,3 +1,48 @@
 {
-    "activity": []
+    "activity": [
+        {
+            "id": "344",
+            "date": 1796340228,
+            "object_type": "song",
+            "object_id": "93",
+            "action": "userflag",
+            "user": {
+                "id": "4",
+                "username": "user"
+            }
+        },
+        {
+            "id": "341",
+            "date": 1751343852,
+            "object_type": "song",
+            "object_id": "56",
+            "action": "rating",
+            "user": {
+                "id": "4",
+                "username": "user"
+            }
+        },
+        {
+            "id": "342",
+            "date": 1751343852,
+            "object_type": "song",
+            "object_id": "56",
+            "action": "userflag",
+            "user": {
+                "id": "4",
+                "username": "user"
+            }
+        },
+        {
+            "id": "339",
+            "date": 1751343837,
+            "object_type": "song",
+            "object_id": "56",
+            "action": "rating",
+            "user": {
+                "id": "4",
+                "username": "user"
+            }
+        }
+    ]
 }

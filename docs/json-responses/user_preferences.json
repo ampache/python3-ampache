@@ -1,7 +1,7 @@
 {
     "preference": [
         {
-            "id": "110",
+            "id": "140",
             "name": "notify_email",
             "level": 25,
             "description": "Allow E-mail notifications",
@@ -12,7 +12,7 @@
             "has_access": true
         },
         {
-            "id": "63",
+            "id": "110",
             "name": "demo_clear_sessions",
             "level": 25,
             "description": "Democratic - Clear votes for expired user sessions",
@@ -23,7 +23,7 @@
             "has_access": true
         },
         {
-            "id": "96",
+            "id": "31",
             "name": "lang",
             "level": 100,
             "description": "Language",
@@ -74,29 +74,29 @@
             ]
         },
         {
-            "id": "178",
+            "id": "157",
             "name": "unique_playlist",
             "level": 25,
             "description": "Only add unique items to playlists",
-            "value": "0",
+            "value": "",
             "type": "boolean",
             "category": "playlist",
             "subcategory": null,
             "has_access": true
         },
         {
-            "id": "32",
+            "id": "183",
             "name": "bookmark_latest",
             "level": 25,
             "description": "Only keep the latest media bookmark",
-            "value": "0",
+            "value": "",
             "type": "boolean",
             "category": "options",
             "subcategory": null,
             "has_access": true
         },
         {
-            "id": "120",
+            "id": "32",
             "name": "playlist_type",
             "level": 100,
             "description": "Playlist Type",
@@ -115,7 +115,7 @@
             ]
         },
         {
-            "id": "141",
+            "id": "222",
             "name": "show_playlist_media_parent",
             "level": 25,
             "description": "Show Artist column on playlist media rows",
@@ -126,7 +126,7 @@
             "has_access": true
         },
         {
-            "id": "132",
+            "id": "242",
             "name": "show_composer",
             "level": 25,
             "description": "Show Composer column on playlist media rows",
@@ -137,7 +137,7 @@
             "has_access": true
         },
         {
-            "id": "133",
+            "id": "111",
             "name": "show_donate",
             "level": 25,
             "description": "Show donate button in footer",
@@ -148,7 +148,7 @@
             "has_access": true
         },
         {
-            "id": "74",
+            "id": "211",
             "name": "extended_playlist_links",
             "level": 25,
             "description": "Show extended links for playlist media",
@@ -159,7 +159,7 @@
             "has_access": true
         },
         {
-            "id": "6",
+            "id": "260",
             "name": "rating_skip_minimum_stars",
             "level": 25,
             "description": "Skip songs rated this many stars or fewer when playing an album (0 is off)",
@@ -170,7 +170,7 @@
             "has_access": true
         },
         {
-            "id": "20",
+            "id": "165",
             "name": "api_enable_3",
             "level": 25,
             "description": "Allow Ampache API3 responses",
@@ -181,7 +181,7 @@
             "has_access": true
         },
         {
-            "id": "21",
+            "id": "166",
             "name": "api_enable_4",
             "level": 25,
             "description": "Allow Ampache API4 responses",
@@ -192,7 +192,7 @@
             "has_access": true
         },
         {
-            "id": "22",
+            "id": "167",
             "name": "api_enable_5",
             "level": 25,
             "description": "Allow Ampache API5 responses",
@@ -203,7 +203,7 @@
             "has_access": true
         },
         {
-            "id": "23",
+            "id": "176",
             "name": "api_enable_6",
             "level": 25,
             "description": "Allow Ampache API6 responses",
@@ -214,7 +214,7 @@
             "has_access": true
         },
         {
-            "id": "24",
+            "id": "226",
             "name": "api_enable_8",
             "level": 25,
             "description": "Allow Ampache API8 responses",
@@ -225,7 +225,7 @@
             "has_access": true
         },
         {
-            "id": "168",
+            "id": "223",
             "name": "subsonic_legacy",
             "level": 25,
             "description": "Enable legacy Subsonic API responses for compatibility issues",
@@ -236,7 +236,7 @@
             "has_access": true
         },
         {
-            "id": "25",
+            "id": "168",
             "name": "api_force_version",
             "level": 25,
             "description": "Force a specific API response no matter what version you send",
@@ -255,7 +255,7 @@
             ]
         },
         {
-            "id": "167",
+            "id": "224",
             "name": "subsonic_force_album_artist",
             "level": 25,
             "description": "Force Album Artist for Subsonic API responses",
@@ -266,7 +266,7 @@
             "has_access": true
         },
         {
-            "id": "19",
+            "id": "204",
             "name": "api_always_download",
             "level": 25,
             "description": "Force API streams to download. (Enable scrobble in your client to record stats)",
@@ -277,7 +277,7 @@
             "has_access": true
         },
         {
-            "id": "165",
+            "id": "164",
             "name": "subsonic_always_download",
             "level": 25,
             "description": "Force Subsonic streams to download. (Enable scrobble in your client to record stats)",
@@ -288,7 +288,7 @@
             "has_access": true
         },
         {
-            "id": "26",
+            "id": "170",
             "name": "api_hidden_playlists",
             "level": 25,
             "description": "Hide playlists in Subsonic and API clients that start with this string",
@@ -299,7 +299,7 @@
             "has_access": true
         },
         {
-            "id": "27",
+            "id": "171",
             "name": "api_hide_dupe_searches",
             "level": 25,
             "description": "Hide smartlists that match playlist names in Subsonic and API clients",
@@ -310,7 +310,7 @@
             "has_access": true
         },
         {
-            "id": "169",
+            "id": "225",
             "name": "subsonic_single_user_data",
             "level": 25,
             "description": "Use single user data for Subsonic API responses",
@@ -321,7 +321,7 @@
             "has_access": true
         },
         {
-            "id": "99",
+            "id": "153",
             "name": "libitem_browse_alpha",
             "level": 75,
             "description": "Alphabet browsing by default for following library items (album,artist,...)",
@@ -332,7 +332,7 @@
             "has_access": true
         },
         {
-            "id": "189",
+            "id": "161",
             "name": "use_original_year",
             "level": 25,
             "description": "Browse by Original Year for albums (falls back to Year)",
@@ -343,7 +343,7 @@
             "has_access": true
         },
         {
-            "id": "84",
+            "id": "163",
             "name": "hide_genres",
             "level": 25,
             "description": "Hide the Genre column in browse table rows",
@@ -354,7 +354,7 @@
             "has_access": true
         },
         {
-            "id": "85",
+            "id": "241",
             "name": "hide_moods",
             "level": 25,
             "description": "Hide the Mood column in browse table rows",
@@ -365,7 +365,7 @@
             "has_access": true
         },
         {
-            "id": "86",
+            "id": "162",
             "name": "hide_single_artist",
             "level": 25,
             "description": "Hide the Song Artist column for Albums with one Artist",
@@ -376,7 +376,7 @@
             "has_access": true
         },
         {
-            "id": "140",
+            "id": "84",
             "name": "show_played_times",
             "level": 25,
             "description": "Show # played",
@@ -387,7 +387,7 @@
             "has_access": true
         },
         {
-            "id": "143",
+            "id": "154",
             "name": "show_skipped_times",
             "level": 25,
             "description": "Show # skipped",
@@ -398,7 +398,7 @@
             "has_access": true
         },
         {
-            "id": "139",
+            "id": "179",
             "name": "show_original_year",
             "level": 25,
             "description": "Show Album original year on links (if available)",
@@ -409,7 +409,7 @@
             "has_access": true
         },
         {
-            "id": "144",
+            "id": "178",
             "name": "show_subtitle",
             "level": 25,
             "description": "Show Album subtitle on links (if available)",
@@ -420,18 +420,18 @@
             "has_access": true
         },
         {
-            "id": "38",
+            "id": "149",
             "name": "browse_filter",
             "level": 25,
             "description": "Show filter box on browse",
-            "value": "1",
+            "value": "0",
             "type": "boolean",
             "category": "interface",
             "subcategory": "browse",
             "has_access": true
         },
         {
-            "id": "136",
+            "id": "160",
             "name": "show_license",
             "level": 25,
             "description": "Show License",
@@ -442,7 +442,7 @@
             "has_access": true
         },
         {
-            "id": "142",
+            "id": "169",
             "name": "show_playlist_username",
             "level": 25,
             "description": "Show playlist owner username in titles",
@@ -453,51 +453,7 @@
             "has_access": true
         },
         {
-            "id": "204",
-            "name": "catalogfav_gridview",
-            "level": 25,
-            "description": "Catalog favorites grid view display",
-            "value": "0",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "catalog favorites",
-            "has_access": true
-        },
-        {
-            "id": "203",
-            "name": "catalogfav_max_items",
-            "level": 25,
-            "description": "Catalog favorites max items",
-            "value": "5",
-            "type": "integer",
-            "category": "plugins",
-            "subcategory": "catalog favorites",
-            "has_access": true
-        },
-        {
-            "id": "206",
-            "name": "catalogfav_compact",
-            "level": 25,
-            "description": "Catalog favorites media row display",
-            "value": "1",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "catalog favorites",
-            "has_access": true
-        },
-        {
-            "id": "205",
-            "name": "catalogfav_order",
-            "level": 25,
-            "description": "Plugin CSS order",
-            "value": "5",
-            "type": "integer",
-            "category": "plugins",
-            "subcategory": "catalog favorites",
-            "has_access": true
-        },
-        {
-            "id": "36",
+            "id": "214",
             "name": "browse_album_grid_view",
             "level": 25,
             "description": "Force Grid View on Album browse",
@@ -508,7 +464,7 @@
             "has_access": true
         },
         {
-            "id": "35",
+            "id": "215",
             "name": "browse_album_disk_grid_view",
             "level": 25,
             "description": "Force Grid View on Album Disk browse",
@@ -519,7 +475,7 @@
             "has_access": true
         },
         {
-            "id": "37",
+            "id": "216",
             "name": "browse_artist_grid_view",
             "level": 25,
             "description": "Force Grid View on Artist browse",
@@ -530,7 +486,7 @@
             "has_access": true
         },
         {
-            "id": "40",
+            "id": "218",
             "name": "browse_playlist_grid_view",
             "level": 25,
             "description": "Force Grid View on Playlist browse",
@@ -541,7 +497,7 @@
             "has_access": true
         },
         {
-            "id": "42",
+            "id": "220",
             "name": "browse_podcast_grid_view",
             "level": 25,
             "description": "Force Grid View on Podcast browse",
@@ -552,7 +508,7 @@
             "has_access": true
         },
         {
-            "id": "41",
+            "id": "221",
             "name": "browse_podcast_episode_grid_view",
             "level": 25,
             "description": "Force Grid View on Podcast Episode browse",
@@ -563,7 +519,7 @@
             "has_access": true
         },
         {
-            "id": "39",
+            "id": "217",
             "name": "browse_live_stream_grid_view",
             "level": 25,
             "description": "Force Grid View on Radio Station browse",
@@ -574,7 +530,7 @@
             "has_access": true
         },
         {
-            "id": "43",
+            "id": "213",
             "name": "browse_song_grid_view",
             "level": 25,
             "description": "Force Grid View on Song browse",
@@ -585,7 +541,7 @@
             "has_access": true
         },
         {
-            "id": "44",
+            "id": "219",
             "name": "browse_video_grid_view",
             "level": 25,
             "description": "Force Grid View on Video browse",
@@ -596,7 +552,7 @@
             "has_access": true
         },
         {
-            "id": "50",
+            "id": "151",
             "name": "custom_blankalbum",
             "level": 75,
             "description": "Custom blank album default image",
@@ -607,7 +563,7 @@
             "has_access": true
         },
         {
-            "id": "51",
+            "id": "155",
             "name": "custom_datetime",
             "level": 25,
             "description": "Custom datetime",
@@ -618,7 +574,7 @@
             "has_access": true
         },
         {
-            "id": "60",
+            "id": "182",
             "name": "custom_timezone",
             "level": 25,
             "description": "Custom timezone (Override PHP date.timezone)",
@@ -629,7 +585,7 @@
             "has_access": true
         },
         {
-            "id": "58",
+            "id": "129",
             "name": "custom_logo",
             "level": 25,
             "description": "Custom URL - Logo",
@@ -640,7 +596,7 @@
             "has_access": true
         },
         {
-            "id": "57",
+            "id": "196",
             "name": "custom_logo_user",
             "level": 25,
             "description": "Custom URL - Use your avatar for header logo",
@@ -651,7 +607,7 @@
             "has_access": true
         },
         {
-            "id": "69",
+            "id": "253",
             "name": "embed_player",
             "level": 100,
             "description": "Allow an embedded player when a link to this server is posted on another site",
@@ -662,18 +618,18 @@
             "has_access": true
         },
         {
-            "id": "11",
+            "id": "45",
             "name": "allow_democratic_playback",
             "level": 100,
             "description": "Allow Democratic Play",
-            "value": "0",
+            "value": "1",
             "type": "boolean",
             "category": "options",
             "subcategory": "feature",
             "has_access": true
         },
         {
-            "id": "68",
+            "id": "1",
             "name": "download",
             "level": 100,
             "description": "Allow Downloads",
@@ -684,7 +640,7 @@
             "has_access": true
         },
         {
-            "id": "128",
+            "id": "102",
             "name": "share",
             "level": 100,
             "description": "Allow Share",
@@ -695,7 +651,7 @@
             "has_access": true
         },
         {
-            "id": "16",
+            "id": "44",
             "name": "allow_stream_playback",
             "level": 100,
             "description": "Allow Streaming",
@@ -706,7 +662,7 @@
             "has_access": true
         },
         {
-            "id": "18",
+            "id": "121",
             "name": "allow_video",
             "level": 75,
             "description": "Allow Video Features",
@@ -717,7 +673,7 @@
             "has_access": true
         },
         {
-            "id": "111",
+            "id": "82",
             "name": "now_playing_per_user",
             "level": 50,
             "description": "Now Playing filtered per user",
@@ -728,32 +684,21 @@
             "has_access": true
         },
         {
-            "id": "114",
+            "id": "158",
             "name": "of_the_moment",
             "level": 25,
             "description": "Set the amount of items Album\/Video of the Moment will display",
-            "value": "6",
+            "value": "",
             "type": "integer",
             "category": "interface",
             "subcategory": "home",
             "has_access": true
         },
         {
-            "id": "87",
+            "id": "125",
             "name": "home_moment_albums",
             "level": 25,
             "description": "Show Albums of the Moment",
-            "value": "0",
-            "type": "boolean",
-            "category": "interface",
-            "subcategory": "home",
-            "has_access": true
-        },
-        {
-            "id": "90",
-            "name": "home_recently_played_all",
-            "level": 25,
-            "description": "Show all media types in Recently Played",
             "value": "1",
             "type": "boolean",
             "category": "interface",
@@ -761,7 +706,18 @@
             "has_access": true
         },
         {
-            "id": "89",
+            "id": "186",
+            "name": "home_recently_played_all",
+            "level": 25,
+            "description": "Show all media types in Recently Played",
+            "value": "0",
+            "type": "boolean",
+            "category": "interface",
+            "subcategory": "home",
+            "has_access": true
+        },
+        {
+            "id": "128",
             "name": "home_now_playing",
             "level": 25,
             "description": "Show Now Playing",
@@ -772,7 +728,7 @@
             "has_access": true
         },
         {
-            "id": "91",
+            "id": "127",
             "name": "home_recently_played",
             "level": 25,
             "description": "Show Recently Played",
@@ -783,18 +739,18 @@
             "has_access": true
         },
         {
-            "id": "88",
+            "id": "126",
             "name": "home_moment_videos",
             "level": 25,
             "description": "Show Videos of the Moment",
-            "value": "0",
+            "value": "1",
             "type": "boolean",
             "category": "interface",
             "subcategory": "home",
             "has_access": true
         },
         {
-            "id": "93",
+            "id": "197",
             "name": "index_dashboard_form",
             "level": 25,
             "description": "Use Dashboard links for the index page header",
@@ -805,95 +761,18 @@
             "has_access": true
         },
         {
-            "id": "196",
-            "name": "homedash_max_items",
-            "level": 25,
-            "description": "Home Dashboard max items",
-            "value": "6",
-            "type": "integer",
-            "category": "plugins",
-            "subcategory": "home dashboard",
-            "has_access": true
-        },
-        {
-            "id": "198",
-            "name": "homedash_newest",
-            "level": 25,
-            "description": "Newest",
-            "value": "1",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "home dashboard",
-            "has_access": true
-        },
-        {
-            "id": "202",
-            "name": "homedash_order",
-            "level": 25,
-            "description": "Plugin CSS order",
-            "value": "0",
-            "type": "integer",
-            "category": "plugins",
-            "subcategory": "home dashboard",
-            "has_access": true
-        },
-        {
-            "id": "201",
-            "name": "homedash_popular",
-            "level": 25,
-            "description": "Popular",
-            "value": "0",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "home dashboard",
-            "has_access": true
-        },
-        {
-            "id": "197",
-            "name": "homedash_random",
-            "level": 25,
-            "description": "Random",
-            "value": "1",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "home dashboard",
-            "has_access": true
-        },
-        {
-            "id": "199",
-            "name": "homedash_recent",
-            "level": 25,
-            "description": "Recent",
-            "value": "0",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "home dashboard",
-            "has_access": true
-        },
-        {
-            "id": "200",
-            "name": "homedash_trending",
-            "level": 25,
-            "description": "Trending",
-            "value": "0",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "home dashboard",
-            "has_access": true
-        },
-        {
-            "id": "10",
+            "id": "83",
             "name": "album_sort",
             "level": 25,
             "description": "Album - Default sort",
-            "value": "default",
+            "value": "0",
             "type": "string",
             "category": "interface",
             "subcategory": "library",
             "has_access": true
         },
         {
-            "id": "7",
+            "id": "108",
             "name": "album_group",
             "level": 25,
             "description": "Album - Group multiple disks",
@@ -904,7 +783,7 @@
             "has_access": true
         },
         {
-            "id": "9",
+            "id": "122",
             "name": "album_release_type",
             "level": 25,
             "description": "Album - Group per release type",
@@ -915,7 +794,7 @@
             "has_access": true
         },
         {
-            "id": "8",
+            "id": "130",
             "name": "album_release_type_sort",
             "level": 25,
             "description": "Album - Group per release type sort",
@@ -926,7 +805,7 @@
             "has_access": true
         },
         {
-            "id": "5",
+            "id": "259",
             "name": "rating_browse_minimum_stars",
             "level": 25,
             "description": "Hide albums and artists rated this many stars or fewer",
@@ -937,7 +816,7 @@
             "has_access": true
         },
         {
-            "id": "4",
+            "id": "258",
             "name": "rating_browse_filter",
             "level": 25,
             "description": "Hide low rated albums and artists from browse, random picks and stats",
@@ -948,7 +827,7 @@
             "has_access": true
         },
         {
-            "id": "100",
+            "id": "146",
             "name": "libitem_contextmenu",
             "level": 0,
             "description": "Library item context menu",
@@ -959,7 +838,7 @@
             "has_access": true
         },
         {
-            "id": "75",
+            "id": "209",
             "name": "external_links_bandcamp",
             "level": 25,
             "description": "Show Bandcamp search icon on library items",
@@ -970,7 +849,7 @@
             "has_access": true
         },
         {
-            "id": "76",
+            "id": "212",
             "name": "external_links_discogs",
             "level": 25,
             "description": "Show Discogs search icon on library items",
@@ -981,7 +860,7 @@
             "has_access": true
         },
         {
-            "id": "77",
+            "id": "206",
             "name": "external_links_duckduckgo",
             "level": 25,
             "description": "Show DuckDuckGo search icon on library items",
@@ -992,7 +871,7 @@
             "has_access": true
         },
         {
-            "id": "78",
+            "id": "205",
             "name": "external_links_google",
             "level": 25,
             "description": "Show Google search icon on library items",
@@ -1003,7 +882,7 @@
             "has_access": true
         },
         {
-            "id": "79",
+            "id": "208",
             "name": "external_links_lastfm",
             "level": 25,
             "description": "Show Last.fm search icon on library items",
@@ -1014,7 +893,7 @@
             "has_access": true
         },
         {
-            "id": "80",
+            "id": "210",
             "name": "external_links_musicbrainz",
             "level": 25,
             "description": "Show MusicBrainz search icon on library items",
@@ -1025,7 +904,7 @@
             "has_access": true
         },
         {
-            "id": "81",
+            "id": "207",
             "name": "external_links_wikipedia",
             "level": 25,
             "description": "Show Wikipedia search icon on library items",
@@ -1036,22 +915,22 @@
             "has_access": true
         },
         {
-            "id": "12",
+            "id": "46",
             "name": "allow_localplay_playback",
             "level": 100,
             "description": "Allow Localplay Play",
-            "value": "0",
+            "value": "1",
             "type": "boolean",
             "category": "options",
             "subcategory": "localplay",
             "has_access": true
         },
         {
-            "id": "102",
+            "id": "40",
             "name": "localplay_level",
             "level": 100,
             "description": "Localplay Access",
-            "value": "0",
+            "value": "100",
             "type": "special",
             "category": "options",
             "subcategory": "localplay",
@@ -1066,7 +945,7 @@
             ]
         },
         {
-            "id": "101",
+            "id": "41",
             "name": "localplay_controller",
             "level": 100,
             "description": "Localplay Type",
@@ -1084,7 +963,7 @@
             ]
         },
         {
-            "id": "109",
+            "id": "250",
             "name": "musicbrainz_throttle",
             "level": 100,
             "description": "Hundredths of a second to wait between MusicBrainz calls, 0 to disable for your own mirror",
@@ -1095,7 +974,7 @@
             "has_access": true
         },
         {
-            "id": "108",
+            "id": "249",
             "name": "musicbrainz_server",
             "level": 100,
             "description": "MusicBrainz server URL, empty for musicbrainz.org",
@@ -1106,7 +985,7 @@
             "has_access": true
         },
         {
-            "id": "46",
+            "id": "131",
             "name": "browser_notify",
             "level": 25,
             "description": "Web Player browser notifications",
@@ -1117,7 +996,7 @@
             "has_access": true
         },
         {
-            "id": "45",
+            "id": "132",
             "name": "browser_notify_timeout",
             "level": 25,
             "description": "Web Player browser notifications timeout (seconds)",
@@ -1128,29 +1007,7 @@
             "has_access": true
         },
         {
-            "id": "207",
-            "name": "personalfav_display",
-            "level": 25,
-            "description": "Personal favorites on the homepage",
-            "value": "0",
-            "type": "boolean",
-            "category": "plugins",
-            "subcategory": "personal favorites",
-            "has_access": true
-        },
-        {
-            "id": "210",
-            "name": "personalfav_order",
-            "level": 25,
-            "description": "Plugin CSS order",
-            "value": "0",
-            "type": "integer",
-            "category": "plugins",
-            "subcategory": "personal favorites",
-            "has_access": true
-        },
-        {
-            "id": "161",
+            "id": "104",
             "name": "slideshow_time",
             "level": 25,
             "description": "Artist slideshow inactivity time",
@@ -1161,7 +1018,7 @@
             "has_access": true
         },
         {
-            "id": "193",
+            "id": "100",
             "name": "webplayer_pausetabs",
             "level": 25,
             "description": "Auto-pause between tabs",
@@ -1172,7 +1029,7 @@
             "has_access": true
         },
         {
-            "id": "33",
+            "id": "105",
             "name": "broadcast_by_default",
             "level": 25,
             "description": "Broadcast web player by default",
@@ -1183,7 +1040,7 @@
             "has_access": true
         },
         {
-            "id": "192",
+            "id": "99",
             "name": "webplayer_confirmclose",
             "level": 25,
             "description": "Confirmation when closing current playing window",
@@ -1194,7 +1051,7 @@
             "has_access": true
         },
         {
-            "id": "65",
+            "id": "124",
             "name": "direct_play_limit",
             "level": 25,
             "description": "Limit direct play to maximum media count",
@@ -1205,7 +1062,7 @@
             "has_access": true
         },
         {
-            "id": "194",
+            "id": "175",
             "name": "webplayer_removeplayed",
             "level": 25,
             "description": "Remove tracks before the current playlist item in the webplayer when played",
@@ -1225,7 +1082,7 @@
             ]
         },
         {
-            "id": "34",
+            "id": "239",
             "name": "broadcast_private",
             "level": 25,
             "description": "Require a session to listen to my broadcasts",
@@ -1236,10 +1093,10 @@
             "has_access": true
         },
         {
-            "id": "162",
+            "id": "85",
             "name": "song_page_title",
             "level": 25,
-            "description": "Show current song in Web player page title",
+            "description": "Show current song in Web Player page title",
             "value": "1",
             "type": "boolean",
             "category": "interface",
@@ -1247,29 +1104,29 @@
             "has_access": true
         },
         {
-            "id": "137",
+            "id": "69",
             "name": "show_lyrics",
             "level": 0,
             "description": "Show lyrics",
-            "value": "1",
+            "value": "0",
             "type": "boolean",
             "category": "interface",
             "subcategory": "player",
             "has_access": true
         },
         {
-            "id": "145",
+            "id": "187",
             "name": "show_wrapped",
             "level": 25,
             "description": "Enable access to your personal \"Spotify Wrapped\" from your user page",
-            "value": "1",
+            "value": "0",
             "type": "boolean",
             "category": "interface",
             "subcategory": "privacy",
             "has_access": true
         },
         {
-            "id": "13",
+            "id": "90",
             "name": "allow_personal_info_now",
             "level": 25,
             "description": "Share Now Playing information",
@@ -1280,7 +1137,7 @@
             "has_access": true
         },
         {
-            "id": "14",
+            "id": "91",
             "name": "allow_personal_info_recent",
             "level": 25,
             "description": "Share Recently Played information",
@@ -1291,7 +1148,7 @@
             "has_access": true
         },
         {
-            "id": "15",
+            "id": "92",
             "name": "allow_personal_info_time",
             "level": 25,
             "description": "Share Recently Played information - Allow access to streaming date\/time",
@@ -1302,9 +1159,9 @@
             "has_access": true
         },
         {
-            "id": "116",
+            "id": "51",
             "name": "offset_limit",
-            "level": 0,
+            "level": 5,
             "description": "Offset Limit",
             "value": "50",
             "type": "integer",
@@ -1313,7 +1170,7 @@
             "has_access": true
         },
         {
-            "id": "123",
+            "id": "4",
             "name": "popular_threshold",
             "level": 25,
             "description": "Popular Threshold",
@@ -1324,9 +1181,9 @@
             "has_access": true
         },
         {
-            "id": "163",
+            "id": "47",
             "name": "stats_threshold",
-            "level": 25,
+            "level": 75,
             "description": "Statistics Day Threshold",
             "value": "7",
             "type": "integer",
@@ -1335,7 +1192,7 @@
             "has_access": true
         },
         {
-            "id": "126",
+            "id": "254",
             "name": "rightbar_always_show",
             "level": 25,
             "description": "Always show the rightbar",
@@ -1346,7 +1203,7 @@
             "has_access": true
         },
         {
-            "id": "154",
+            "id": "198",
             "name": "sidebar_order_browse",
             "level": 25,
             "description": "Custom CSS Order - Browse",
@@ -1357,7 +1214,7 @@
             "has_access": true
         },
         {
-            "id": "155",
+            "id": "199",
             "name": "sidebar_order_dashboard",
             "level": 25,
             "description": "Custom CSS Order - Dashboard",
@@ -1368,7 +1225,7 @@
             "has_access": true
         },
         {
-            "id": "156",
+            "id": "203",
             "name": "sidebar_order_information",
             "level": 25,
             "description": "Custom CSS Order - Information",
@@ -1379,7 +1236,7 @@
             "has_access": true
         },
         {
-            "id": "157",
+            "id": "201",
             "name": "sidebar_order_playlist",
             "level": 25,
             "description": "Custom CSS Order - Playlist",
@@ -1390,7 +1247,7 @@
             "has_access": true
         },
         {
-            "id": "158",
+            "id": "202",
             "name": "sidebar_order_search",
             "level": 25,
             "description": "Custom CSS Order - Search",
@@ -1401,7 +1258,7 @@
             "has_access": true
         },
         {
-            "id": "151",
+            "id": "188",
             "name": "sidebar_hide_switcher",
             "level": 25,
             "description": "Hide sidebar switcher arrows",
@@ -1412,7 +1269,7 @@
             "has_access": true
         },
         {
-            "id": "146",
+            "id": "189",
             "name": "sidebar_hide_browse",
             "level": 25,
             "description": "Hide the Browse menu in the sidebar",
@@ -1423,7 +1280,7 @@
             "has_access": true
         },
         {
-            "id": "147",
+            "id": "190",
             "name": "sidebar_hide_dashboard",
             "level": 25,
             "description": "Hide the Dashboard menu in the sidebar",
@@ -1434,7 +1291,7 @@
             "has_access": true
         },
         {
-            "id": "148",
+            "id": "194",
             "name": "sidebar_hide_information",
             "level": 25,
             "description": "Hide the Information menu in the sidebar",
@@ -1445,7 +1302,7 @@
             "has_access": true
         },
         {
-            "id": "149",
+            "id": "193",
             "name": "sidebar_hide_playlist",
             "level": 25,
             "description": "Hide the Playlist menu in the sidebar",
@@ -1456,7 +1313,7 @@
             "has_access": true
         },
         {
-            "id": "150",
+            "id": "192",
             "name": "sidebar_hide_search",
             "level": 25,
             "description": "Hide the Search menu in the sidebar",
@@ -1467,7 +1324,7 @@
             "has_access": true
         },
         {
-            "id": "152",
+            "id": "191",
             "name": "sidebar_hide_video",
             "level": 25,
             "description": "Hide the Video menu in the sidebar",
@@ -1478,7 +1335,7 @@
             "has_access": true
         },
         {
-            "id": "153",
+            "id": "150",
             "name": "sidebar_light",
             "level": 25,
             "description": "Light sidebar by default",
@@ -1489,7 +1346,7 @@
             "has_access": true
         },
         {
-            "id": "129",
+            "id": "172",
             "name": "show_album_artist",
             "level": 25,
             "description": "Show 'Album Artists' link in the main sidebar",
@@ -1500,7 +1357,7 @@
             "has_access": true
         },
         {
-            "id": "130",
+            "id": "173",
             "name": "show_artist",
             "level": 25,
             "description": "Show 'Artists' link in the main sidebar",
@@ -1511,7 +1368,7 @@
             "has_access": true
         },
         {
-            "id": "131",
+            "id": "238",
             "name": "show_collection",
             "level": 25,
             "description": "Show 'Collections' link in the main sidebar",
@@ -1522,7 +1379,7 @@
             "has_access": true
         },
         {
-            "id": "134",
+            "id": "227",
             "name": "show_folder",
             "level": 25,
             "description": "Show 'Folders' link in the main sidebar",
@@ -1533,7 +1390,7 @@
             "has_access": true
         },
         {
-            "id": "138",
+            "id": "240",
             "name": "show_mood",
             "level": 25,
             "description": "Show 'Moods' link in the main sidebar",
@@ -1544,7 +1401,7 @@
             "has_access": true
         },
         {
-            "id": "112",
+            "id": "244",
             "name": "generated_art",
             "level": 25,
             "description": "Draw artwork for items that have no cover",
@@ -1555,7 +1412,7 @@
             "has_access": true
         },
         {
-            "id": "113",
+            "id": "245",
             "name": "generated_art_template",
             "level": 25,
             "description": "Drawn artwork template",
@@ -1566,7 +1423,7 @@
             "has_access": true
         },
         {
-            "id": "177",
+            "id": "94",
             "name": "ui_fixed",
             "level": 25,
             "description": "Fix header position on compatible themes",
@@ -1577,7 +1434,7 @@
             "has_access": true
         },
         {
-            "id": "106",
+            "id": "234",
             "name": "mini_player",
             "level": 100,
             "description": "Lock this user into the mini player interface",
@@ -1588,7 +1445,7 @@
             "has_access": true
         },
         {
-            "id": "115",
+            "id": "243",
             "name": "page_title_icons",
             "level": 25,
             "description": "Show an icon for the page type in the browser tab title",
@@ -1599,7 +1456,7 @@
             "has_access": true
         },
         {
-            "id": "172",
+            "id": "109",
             "name": "topmenu",
             "level": 25,
             "description": "Top menu",
@@ -1610,7 +1467,7 @@
             "has_access": true
         },
         {
-            "id": "176",
+            "id": "55",
             "name": "transcode",
             "level": 25,
             "description": "Allow Transcoding",
@@ -1621,7 +1478,7 @@
             "has_access": true
         },
         {
-            "id": "125",
+            "id": "52",
             "name": "rate_limit",
             "level": 100,
             "description": "Download Rate Limit",
@@ -1632,7 +1489,7 @@
             "has_access": true
         },
         {
-            "id": "104",
+            "id": "232",
             "name": "max_bit_rate",
             "level": 25,
             "description": "Maximum transcode bitrate for dynamic downsampling in bps (0 = disabled)",
@@ -1643,7 +1500,7 @@
             "has_access": true
         },
         {
-            "id": "105",
+            "id": "233",
             "name": "min_bit_rate",
             "level": 25,
             "description": "Minimum transcode bitrate for dynamic downsampling in bps",
@@ -1654,7 +1511,7 @@
             "has_access": true
         },
         {
-            "id": "173",
+            "id": "237",
             "name": "transcode_bitrate_api",
             "level": 25,
             "description": "Transcode bitrate - API (overrides default)",
@@ -1665,18 +1522,18 @@
             "has_access": true
         },
         {
-            "id": "175",
+            "id": "19",
             "name": "transcode_bitrate",
             "level": 25,
             "description": "Transcode bitrate - Default",
-            "value": "128000",
+            "value": "32000",
             "type": "integer",
             "category": "streaming",
             "subcategory": "transcoding",
             "has_access": true
         },
         {
-            "id": "174",
+            "id": "236",
             "name": "transcode_bitrate_webplayer",
             "level": 25,
             "description": "Transcode bitrate - Web Player (overrides default)",
@@ -1687,7 +1544,7 @@
             "has_access": true
         },
         {
-            "id": "70",
+            "id": "231",
             "name": "encode_player_api_target",
             "level": 25,
             "description": "Transcode output format - API (overrides default)",
@@ -1710,11 +1567,11 @@
             ]
         },
         {
-            "id": "72",
+            "id": "228",
             "name": "encode_target",
             "level": 25,
             "description": "Transcode output format - Audio Default",
-            "value": "",
+            "value": "mp3",
             "type": "transcoding",
             "category": "streaming",
             "subcategory": "transcoding",
@@ -1733,11 +1590,11 @@
             ]
         },
         {
-            "id": "73",
+            "id": "229",
             "name": "encode_video_target",
             "level": 25,
             "description": "Transcode output format - Video Default",
-            "value": "",
+            "value": "webm",
             "type": "transcoding",
             "category": "streaming",
             "subcategory": "transcoding",
@@ -1751,7 +1608,7 @@
             ]
         },
         {
-            "id": "71",
+            "id": "230",
             "name": "encode_player_webplayer_target",
             "level": 25,
             "description": "Transcode output format - Web Player (overrides default)",

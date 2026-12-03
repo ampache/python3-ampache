@@ -1,40 +1,40 @@
 {
     "total_count": 9,
-    "md5": "8cf208f9100ce98bd6930aa7527243c3",
+    "md5": "22757af1f2182a8f64a32ac7a9a77732",
     "song": [
         {
-            "id": "36",
+            "id": "110",
             "title": "I wanna walk through the fire",
             "name": "I wanna walk through the fire",
             "artist": {
-                "id": "12",
+                "id": "23",
                 "name": "Manic Notion",
                 "prefix": "",
                 "basename": "Manic Notion"
             },
             "artists": [
                 {
-                    "id": "12",
+                    "id": "23",
                     "name": "Manic Notion",
                     "prefix": "",
                     "basename": "Manic Notion"
                 }
             ],
             "album": {
-                "id": "6",
+                "id": "12",
                 "name": "Buried in Nausea",
                 "prefix": null,
                 "basename": "Buried in Nausea"
             },
             "albumartist": {
-                "id": "6",
+                "id": "19",
                 "name": "Various Artists",
                 "prefix": "",
                 "basename": "Various Artists"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 69,
+            "bpm": null,
             "track": 1,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/01ManicNotion-IWannaWalkThroughTheFire.m4a",
             "genre": [],
@@ -43,23 +43,23 @@
             "time": 197,
             "year": 2012,
             "format": "m4a",
-            "stream_format": "m4a",
-            "bitrate": 256000,
-            "stream_bitrate": 128000,
+            "stream_format": "mp3",
+            "bitrate": 267320,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "vbr",
             "mime": "audio\/mp4",
-            "stream_mime": "audio\/mp4",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=36&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=Manic%20Notion%20-%20I%20wanna%20walk%20through%20the%20fire.m4a",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=110&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Manic%20Notion%20-%20I%20wanna%20walk%20through%20the%20fire.mp3",
             "size": 6651911,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 1,
+            "last_played": "2025-07-01T04:01:04+00:00",
             "catalog": "1",
             "composer": null,
             "channels": 2,
@@ -76,38 +76,38 @@
             "r128_track_gain": null
         },
         {
-            "id": "33",
+            "id": "114",
             "title": "He is the Master of War",
             "name": "He is the Master of War",
             "artist": {
-                "id": "9",
+                "id": "26",
                 "name": "Stress Builds Character",
                 "prefix": "",
                 "basename": "Stress Builds Character"
             },
             "artists": [
                 {
-                    "id": "9",
+                    "id": "26",
                     "name": "Stress Builds Character",
                     "prefix": "",
                     "basename": "Stress Builds Character"
                 }
             ],
             "album": {
-                "id": "6",
+                "id": "12",
                 "name": "Buried in Nausea",
                 "prefix": null,
                 "basename": "Buried in Nausea"
             },
             "albumartist": {
-                "id": "6",
+                "id": "19",
                 "name": "Various Artists",
                 "prefix": "",
                 "basename": "Various Artists"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 104,
+            "bpm": null,
             "track": 2,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/02StressBuildsCharacter-HeIsTheMasterOfWar.m4a",
             "genre": [],
@@ -116,17 +116,17 @@
             "time": 233,
             "year": 2012,
             "format": "m4a",
-            "stream_format": "m4a",
-            "bitrate": 256000,
-            "stream_bitrate": 128000,
+            "stream_format": "mp3",
+            "bitrate": 256245,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "vbr",
             "mime": "audio\/mp4",
-            "stream_mime": "audio\/mp4",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=33&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.m4a",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=114&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.mp3",
             "size": 7535126,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -149,31 +149,31 @@
             "r128_track_gain": null
         },
         {
-            "id": "32",
+            "id": "109",
             "title": "Dance with the Devil",
             "name": "Dance with the Devil",
             "artist": {
-                "id": "8",
+                "id": "34",
                 "name": "Comedown Kid",
                 "prefix": "",
                 "basename": "Comedown Kid"
             },
             "artists": [
                 {
-                    "id": "8",
+                    "id": "34",
                     "name": "Comedown Kid",
                     "prefix": "",
                     "basename": "Comedown Kid"
                 }
             ],
             "album": {
-                "id": "6",
+                "id": "12",
                 "name": "Buried in Nausea",
                 "prefix": null,
                 "basename": "Buried in Nausea"
             },
             "albumartist": {
-                "id": "6",
+                "id": "19",
                 "name": "Various Artists",
                 "prefix": "",
                 "basename": "Various Artists"
@@ -189,17 +189,17 @@
             "time": 116,
             "year": 2012,
             "format": "wma",
-            "stream_format": "wma",
+            "stream_format": "mp3",
             "bitrate": 32582,
-            "stream_bitrate": 32582,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/x-ms-wma",
-            "stream_mime": "audio\/x-ms-wma",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=32&uid=1&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.wma",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=109&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.mp3",
             "size": 483444,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -222,38 +222,38 @@
             "r128_track_gain": null
         },
         {
-            "id": "31",
+            "id": "113",
             "title": "Representin",
             "name": "Representin",
             "artist": {
-                "id": "7",
+                "id": "32",
                 "name": "Shorty Mac",
                 "prefix": "",
                 "basename": "Shorty Mac"
             },
             "artists": [
                 {
-                    "id": "7",
+                    "id": "32",
                     "name": "Shorty Mac",
                     "prefix": "",
                     "basename": "Shorty Mac"
                 }
             ],
             "album": {
-                "id": "6",
+                "id": "12",
                 "name": "Buried in Nausea",
                 "prefix": null,
                 "basename": "Buried in Nausea"
             },
             "albumartist": {
-                "id": "6",
+                "id": "19",
                 "name": "Various Artists",
                 "prefix": "",
                 "basename": "Various Artists"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 109,
+            "bpm": null,
             "track": 4,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/04ShortyMac-Representin.mp3",
             "genre": [],
@@ -264,15 +264,15 @@
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 123814,
-            "stream_bitrate": 123814,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "vbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=31&uid=1&player=api&name=Shorty%20Mac%20-%20Representin.mp3",
-            "size": 3628199,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=113&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Shorty%20Mac%20-%20Representin.mp3",
+            "size": 3628327,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=6&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -282,7 +282,7 @@
             "catalog": "1",
             "composer": null,
             "channels": 2,
-            "comment": "http:\/\/archive.org\/details\/gt",
+            "comment": "http:\/\/archive.org\/details\/gt477BuriedInNausea",
             "license": null,
             "publisher": "archive.org",
             "language": null,

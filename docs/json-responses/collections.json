@@ -1,14 +1,23 @@
 {
-    "total_count": 1,
-    "md5": "d4745e82aecb406b29b31e88c9ff0e4a",
+    "total_count": 2,
+    "md5": "f38ab72b38199dbf109e03bda4539578",
     "collection": [
         {
-            "id": "1",
+            "id": "6",
             "name": "collection_json",
-            "owner": "admin",
+            "owner": "user",
             "type": "private",
             "object_type": null,
             "items": 0,
+            "has_art": false
+        },
+        {
+            "id": "1",
+            "name": "Example Collection",
+            "owner": "user",
+            "type": "public",
+            "object_type": null,
+            "items": 2,
             "has_art": false
         }
     ]

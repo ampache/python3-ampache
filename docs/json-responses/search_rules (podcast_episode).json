@@ -179,10 +179,18 @@
             "widget": [
                 "select",
                 {
-                    "1": "admin",
-                    "2": "demo",
-                    "3": "generic",
-                    "5": "user"
+                    "2": "admin",
+                    "3": "demo",
+                    "4": "user",
+                    "10": "generic",
+                    "110": "probe",
+                    "111": "vguest",
+                    "112": "vuser",
+                    "113": "vcm",
+                    "114": "vmanager",
+                    "115": "guest",
+                    "116": "content",
+                    "117": "catmanager"
                 }
             ],
             "title": "Ratings"

@@ -1,14 +1,35 @@
 {
-    "total_count": 1,
-    "md5": "8cf9541baba01905782ca5c43f17a887",
+    "total_count": 2,
+    "md5": "6450374d52c500cbb95fd4e52691ebce",
     "playlist": [
         {
-            "id": "smart_8",
-            "name": "Album 3*",
-            "owner": "System",
+            "id": "smart_22",
+            "name": "user - 07\/18\/2024 11:54:12",
+            "owner": "user",
             "user": {
-                "id": "1",
-                "username": "System"
+                "id": "4",
+                "username": "user"
+            },
+            "items": 26,
+            "type": "public",
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_access": true,
+            "has_collaborate": true,
+            "has_art": false,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "md5": null,
+            "last_update": 0,
+            "time": 8711
+        },
+        {
+            "id": "smart_101",
+            "name": "ZZZ_DELETE_ME_TEST_SMARTLIST_xml",
+            "owner": "user",
+            "user": {
+                "id": "4",
+                "username": "user"
             },
             "items": 0,
             "type": "public",

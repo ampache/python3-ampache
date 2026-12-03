@@ -1,51 +1,47 @@
 {
-    "id": "5",
-    "name": "Nofi Devices",
+    "id": "2",
+    "name": "Colorsmoke EP",
     "prefix": null,
-    "basename": "Nofi Devices",
+    "basename": "Colorsmoke EP",
     "artist": {
-        "id": "5",
-        "name": "Nofi\/found.",
+        "id": "2",
+        "name": "Synthetic",
         "prefix": "",
-        "basename": "Nofi\/found."
+        "basename": "Synthetic"
     },
     "artists": [
         {
-            "id": "5",
-            "name": "Nofi\/found.",
+            "id": "2",
+            "name": "Synthetic",
             "prefix": "",
-            "basename": "Nofi\/found."
+            "basename": "Synthetic"
         }
     ],
     "songartists": [
         {
-            "id": "5",
-            "name": "Nofi\/found.",
+            "id": "2",
+            "name": "Synthetic",
             "prefix": "",
-            "basename": "Nofi\/found."
+            "basename": "Synthetic"
         }
     ],
-    "time": 4423,
-    "year": 1999,
+    "time": 4568,
+    "year": 2007,
     "tracks": [],
-    "songcount": 11,
+    "songcount": 12,
     "diskcount": 1,
     "type": null,
     "genre": [
         {
-            "id": "4",
-            "name": "Electronica"
-        },
-        {
-            "id": "5",
-            "name": "Dance"
+            "id": "1",
+            "name": "Electronic"
         }
     ],
-    "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+    "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
     "has_art": true,
-    "flag": false,
-    "rating": null,
-    "averagerating": null,
+    "flag": true,
+    "rating": 5,
+    "averagerating": 3,
     "mbid": null,
     "mbid_group": null,
     "catalog": "1"

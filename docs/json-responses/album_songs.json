@@ -1,68 +1,64 @@
 {
-    "total_count": 11,
-    "md5": "faa23375fbfb79ffd760df85f0f47781",
+    "total_count": 14,
+    "md5": "d7eb6ba116a54911340f5b9e73824e10",
     "song": [
         {
-            "id": "23",
-            "title": "Invo",
-            "name": "Invo",
+            "id": "64",
+            "title": "Black&BlueSmoke",
+            "name": "Black&BlueSmoke",
             "artist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "artists": [
                 {
-                    "id": "5",
-                    "name": "Nofi\/found.",
+                    "id": "2",
+                    "name": "Synthetic",
                     "prefix": "",
-                    "basename": "Nofi\/found."
+                    "basename": "Synthetic"
                 }
             ],
             "album": {
-                "id": "5",
-                "name": "Nofi Devices",
+                "id": "2",
+                "name": "Colorsmoke EP",
                 "prefix": null,
-                "basename": "Nofi Devices"
+                "basename": "Colorsmoke EP"
             },
             "albumartist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 72,
+            "bpm": null,
             "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/01_Invo.mp3",
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/01-Synthetic_-_BlackBlueSmokeDM20k22kh.wma",
             "genre": [
                 {
-                    "id": "4",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "5",
-                    "name": "Dance"
+                    "id": "1",
+                    "name": "Electronic"
                 }
             ],
             "mood": [],
             "playlisttrack": 1,
-            "time": 47,
-            "year": 1999,
-            "format": "mp3",
+            "time": 500,
+            "year": 2007,
+            "format": "wma",
             "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 128000,
-            "rate": 44100,
+            "bitrate": 20627,
+            "stream_bitrate": 32000,
+            "rate": 22050,
             "mode": "cbr",
-            "mime": "audio\/mpeg",
+            "mime": "audio\/x-ms-wma",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=23&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Invo.mp3",
-            "size": 1140687,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=64&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Black-BlueSmoke.mp3",
+            "size": 1298295,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -70,263 +66,251 @@
             "playcount": 0,
             "last_played": null,
             "catalog": "1",
-            "composer": "Jeffrey Melton",
+            "composer": null,
             "channels": 2,
-            "comment": "1",
+            "comment": "Made with Sony ACID 5",
             "license": null,
-            "publisher": "archive.org",
+            "publisher": "20kbps rec.",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -3.05,
-            "replaygain_track_peak": 0.933,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
             "r128_album_gain": null,
             "r128_track_gain": null
         },
         {
-            "id": "21",
-            "title": "Spirus Falls",
-            "name": "Spirus Falls",
+            "id": "56",
+            "title": "Black&BlueSmoke",
+            "name": "Black&BlueSmoke",
             "artist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "artists": [
                 {
-                    "id": "5",
-                    "name": "Nofi\/found.",
+                    "id": "2",
+                    "name": "Synthetic",
                     "prefix": "",
-                    "basename": "Nofi\/found."
+                    "basename": "Synthetic"
                 }
             ],
             "album": {
-                "id": "5",
-                "name": "Nofi Devices",
+                "id": "2",
+                "name": "Colorsmoke EP",
                 "prefix": null,
-                "basename": "Nofi Devices"
+                "basename": "Colorsmoke EP"
             },
             "albumartist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 59,
-            "track": 2,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/02_Spirus_Falls.mp3",
+            "bpm": null,
+            "track": 1,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007(1)\/01-Synthetic_-_BlackBlueSmokeDM20k22kh_64kb.mp3",
             "genre": [
                 {
-                    "id": "4",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "5",
-                    "name": "Dance"
+                    "id": "1",
+                    "name": "Electronic"
                 }
             ],
             "mood": [],
             "playlisttrack": 2,
-            "time": 327,
-            "year": 1999,
+            "time": 500,
+            "year": 2007,
             "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 128000,
-            "rate": 44100,
+            "bitrate": 64000,
+            "stream_bitrate": 32000,
+            "rate": 22050,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=21&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Spirus%20Falls.mp3",
-            "size": 7875647,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=56&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Black-BlueSmoke.mp3",
+            "size": 4010069,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 2,
+            "last_played": "2025-07-01T04:23:46+00:00",
             "catalog": "1",
-            "composer": "Jeffrey Melton",
+            "composer": null,
             "channels": 2,
-            "comment": "2",
+            "comment": null,
             "license": null,
-            "publisher": "archive.org",
+            "publisher": "20kbps rec.",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -1.53,
+            "replaygain_track_gain": -5.11,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
             "r128_track_gain": null
         },
         {
-            "id": "28",
-            "title": "Scribnus 3",
-            "name": "Scribnus 3",
+            "id": "59",
+            "title": "YellowSmoke",
+            "name": "YellowSmoke",
             "artist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "artists": [
                 {
-                    "id": "5",
-                    "name": "Nofi\/found.",
+                    "id": "2",
+                    "name": "Synthetic",
                     "prefix": "",
-                    "basename": "Nofi\/found."
+                    "basename": "Synthetic"
                 }
             ],
             "album": {
-                "id": "5",
-                "name": "Nofi Devices",
+                "id": "2",
+                "name": "Colorsmoke EP",
                 "prefix": null,
-                "basename": "Nofi Devices"
+                "basename": "Colorsmoke EP"
             },
             "albumartist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 119,
-            "track": 3,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/03_Scribnus_3.mp3",
+            "bpm": null,
+            "track": 2,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007(1)\/02-Synthetic_-_YellowSmoke20k22hS_64kb.mp3",
             "genre": [
                 {
-                    "id": "4",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "5",
-                    "name": "Dance"
+                    "id": "1",
+                    "name": "Electronic"
                 }
             ],
             "mood": [],
             "playlisttrack": 3,
-            "time": 641,
-            "year": 1999,
+            "time": 290,
+            "year": 2007,
             "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 128000,
-            "rate": 44100,
+            "bitrate": 64000,
+            "stream_bitrate": 32000,
+            "rate": 22050,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=28&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Scribnus%203.mp3",
-            "size": 15399874,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=59&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20YellowSmoke.mp3",
+            "size": 2325568,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
             "playcount": 0,
             "last_played": null,
             "catalog": "1",
-            "composer": "Jeffrey Melton",
+            "composer": null,
             "channels": 2,
-            "comment": "3",
+            "comment": null,
             "license": null,
-            "publisher": "archive.org",
+            "publisher": "20kbps rec.",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": 1.53,
-            "replaygain_track_peak": 0.989,
+            "replaygain_track_gain": 2.75,
+            "replaygain_track_peak": 0.716,
             "r128_album_gain": null,
             "r128_track_gain": null
         },
         {
-            "id": "26",
-            "title": "Beq Ultra Fat",
-            "name": "Beq Ultra Fat",
+            "id": "65",
+            "title": "YellowSmoke",
+            "name": "YellowSmoke",
             "artist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "artists": [
                 {
-                    "id": "5",
-                    "name": "Nofi\/found.",
+                    "id": "2",
+                    "name": "Synthetic",
                     "prefix": "",
-                    "basename": "Nofi\/found."
+                    "basename": "Synthetic"
                 }
             ],
             "album": {
-                "id": "5",
-                "name": "Nofi Devices",
+                "id": "2",
+                "name": "Colorsmoke EP",
                 "prefix": null,
-                "basename": "Nofi Devices"
+                "basename": "Colorsmoke EP"
             },
             "albumartist": {
-                "id": "5",
-                "name": "Nofi\/found.",
+                "id": "2",
+                "name": "Synthetic",
                 "prefix": "",
-                "basename": "Nofi\/found."
+                "basename": "Synthetic"
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 139,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/04_Beq_Ultra_Fat.mp3",
+            "bpm": null,
+            "track": 2,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/02-Synthetic_-_YellowSmoke20k22hS.wma",
             "genre": [
                 {
-                    "id": "4",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "5",
-                    "name": "Dance"
+                    "id": "1",
+                    "name": "Electronic"
                 }
             ],
             "mood": [],
             "playlisttrack": 4,
-            "time": 413,
-            "year": 1999,
-            "format": "mp3",
+            "time": 290,
+            "year": 2007,
+            "format": "wma",
             "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 128000,
-            "rate": 44100,
+            "bitrate": 20627,
+            "stream_bitrate": 32000,
+            "rate": 22050,
             "mode": "cbr",
-            "mime": "audio\/mpeg",
+            "mime": "audio\/x-ms-wma",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=26&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
-            "size": 9935768,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=65&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20YellowSmoke.mp3",
+            "size": 754935,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 2,
+            "last_played": "2025-07-01T03:22:02+00:00",
             "catalog": "1",
-            "composer": "Jeffrey Melton",
+            "composer": null,
             "channels": 2,
-            "comment": "4",
+            "comment": "Made with Sony ACID 5",
             "license": null,
-            "publisher": "archive.org",
+            "publisher": "20kbps rec.",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": 0.94,
-            "replaygain_track_peak": 0.989,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
             "r128_album_gain": null,
             "r128_track_gain": null
         }

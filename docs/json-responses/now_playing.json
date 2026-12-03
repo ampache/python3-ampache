@@ -1,3 +1,24 @@
 {
-    "now_playing": []
+    "now_playing": [
+        {
+            "id": "54",
+            "type": "song",
+            "client": "",
+            "expire": 1796195906,
+            "user": {
+                "id": "-1",
+                "username": "System"
+            }
+        },
+        {
+            "id": "56",
+            "type": "song",
+            "client": "",
+            "expire": 1751344352,
+            "user": {
+                "id": "4",
+                "username": "user"
+            }
+        }
+    ]
 }

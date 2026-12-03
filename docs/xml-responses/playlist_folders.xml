@@ -1,18 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>2</total_count>
-  <md5>d141f96d71e7bc5f5bdfc9aa488d9a2f</md5>
-  <playlist_folder id="3">
-    <name><![CDATA[folder_xml]]></name>
+  <total_count>3</total_count>
+  <md5>0da8ac9962c2dfbf4519f3d42529416b</md5>
+  <playlist_folder id="1">
+    <name><![CDATA[Example Folder]]></name>
     <parent>0</parent>
     <sort_order>1</sort_order>
     <type>private</type>
     <hidden>0</hidden>
     <items>0</items>
   </playlist_folder>
-  <playlist_folder id="4">
+  <playlist_folder id="14">
+    <name><![CDATA[folder_xml]]></name>
+    <parent>0</parent>
+    <sort_order>2</sort_order>
+    <type>private</type>
+    <hidden>0</hidden>
+    <items>0</items>
+  </playlist_folder>
+  <playlist_folder id="15">
     <name><![CDATA[child_xml]]></name>
-    <parent>3</parent>
+    <parent>14</parent>
     <sort_order>1</sort_order>
     <type>private</type>
     <hidden>0</hidden>

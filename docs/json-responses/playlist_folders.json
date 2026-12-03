@@ -1,10 +1,10 @@
 {
-    "total_count": 2,
-    "md5": "89fefb193877ee62e29d1da5975dcc47",
+    "total_count": 3,
+    "md5": "bbcbad8129a99c7e4263293f5aaeadee",
     "playlist_folder": [
         {
             "id": "1",
-            "name": "folder_json",
+            "name": "Example Folder",
             "parent": "0",
             "sort_order": 1,
             "type": "private",
@@ -12,9 +12,18 @@
             "items": 0
         },
         {
-            "id": "2",
+            "id": "12",
+            "name": "folder_json",
+            "parent": "0",
+            "sort_order": 2,
+            "type": "private",
+            "hidden": false,
+            "items": 0
+        },
+        {
+            "id": "13",
             "name": "child_json",
-            "parent": "1",
+            "parent": "12",
             "sort_order": 1,
             "type": "private",
             "hidden": false,

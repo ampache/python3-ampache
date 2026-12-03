@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>49</total_count>
-  <md5>8cf208f9100ce98bd6930aa7527243c3</md5>
-  <song id="36">
+  <total_count>9</total_count>
+  <md5>22757af1f2182a8f64a32ac7a9a77732</md5>
+  <song id="110">
     <name><![CDATA[I wanna walk through the fire]]></name>
     <title><![CDATA[I wanna walk through the fire]]></title>
-    <artist id="12">
+    <artist id="23">
       <name><![CDATA[Manic Notion]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Manic Notion]]></basename>
     </artist>
-    <album id="6">
+    <album id="12">
       <name><![CDATA[Buried in Nausea]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Buried in Nausea]]></basename>
     </album>
-    <albumartist id="6">
+    <albumartist id="19">
       <name><![CDATA[Various Artists]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Various Artists]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <bpm>69</bpm>
+    <bpm/>
     <track>1</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/01ManicNotion-IWannaWalkThroughTheFire.m4a]]></filename>
     <playlisttrack>1</playlisttrack>
     <time>197</time>
     <year>2012</year>
     <format>m4a</format>
-    <stream_format>m4a</stream_format>
-    <bitrate>256000</bitrate>
-    <stream_bitrate>128000</stream_bitrate>
+    <stream_format>mp3</stream_format>
+    <bitrate>267320</bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[audio/mp4]]></mime>
-    <stream_mime><![CDATA[audio/mp4]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=36&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=Manic%20Notion%20-%20I%20wanna%20walk%20through%20the%20fire.m4a]]></url>
+    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=110&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Manic%20Notion%20-%20I%20wanna%20walk%20through%20the%20fire.mp3]]></url>
     <size>6651911</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=12&object_type=album&id=66&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
-    <rating/>
+    <rating>5</rating>
     <averagerating/>
-    <playcount>0</playcount>
-    <last_played><![CDATA[]]></last_played>
+    <playcount>3</playcount>
+    <last_played><![CDATA[2025-07-01T04:01:04+00:00]]></last_played>
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>
@@ -61,44 +61,44 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="33">
+  <song id="114">
     <name><![CDATA[He is the Master of War]]></name>
     <title><![CDATA[He is the Master of War]]></title>
-    <artist id="9">
+    <artist id="26">
       <name><![CDATA[Stress Builds Character]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Stress Builds Character]]></basename>
     </artist>
-    <album id="6">
+    <album id="12">
       <name><![CDATA[Buried in Nausea]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Buried in Nausea]]></basename>
     </album>
-    <albumartist id="6">
+    <albumartist id="19">
       <name><![CDATA[Various Artists]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Various Artists]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <bpm>104</bpm>
+    <bpm/>
     <track>2</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/02StressBuildsCharacter-HeIsTheMasterOfWar.m4a]]></filename>
     <playlisttrack>2</playlisttrack>
     <time>233</time>
     <year>2012</year>
     <format>m4a</format>
-    <stream_format>m4a</stream_format>
-    <bitrate>256000</bitrate>
-    <stream_bitrate>128000</stream_bitrate>
+    <stream_format>mp3</stream_format>
+    <bitrate>256245</bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[audio/mp4]]></mime>
-    <stream_mime><![CDATA[audio/mp4]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=33&uid=1&transcode_to=m4a&bitrate=128000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.m4a]]></url>
+    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=114&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.mp3]]></url>
     <size>7535126</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=12&object_type=album&id=66&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -120,20 +120,20 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="32">
+  <song id="109">
     <name><![CDATA[Dance with the Devil]]></name>
     <title><![CDATA[Dance with the Devil]]></title>
-    <artist id="8">
+    <artist id="34">
       <name><![CDATA[Comedown Kid]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Comedown Kid]]></basename>
     </artist>
-    <album id="6">
+    <album id="12">
       <name><![CDATA[Buried in Nausea]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Buried in Nausea]]></basename>
     </album>
-    <albumartist id="6">
+    <albumartist id="19">
       <name><![CDATA[Various Artists]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Various Artists]]></basename>
@@ -147,17 +147,17 @@
     <time>116</time>
     <year>2012</year>
     <format>wma</format>
-    <stream_format>wma</stream_format>
+    <stream_format>mp3</stream_format>
     <bitrate>32582</bitrate>
-    <stream_bitrate>32582</stream_bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[cbr]]></mode>
     <mime><![CDATA[audio/x-ms-wma]]></mime>
-    <stream_mime><![CDATA[audio/x-ms-wma]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=32&uid=1&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.wma]]></url>
+    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=109&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.mp3]]></url>
     <size>483444</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=12&object_type=album&id=66&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -179,27 +179,27 @@
     <r128_album_gain/>
     <r128_track_gain/>
   </song>
-  <song id="31">
+  <song id="113">
     <name><![CDATA[Representin]]></name>
     <title><![CDATA[Representin]]></title>
-    <artist id="7">
+    <artist id="32">
       <name><![CDATA[Shorty Mac]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Shorty Mac]]></basename>
     </artist>
-    <album id="6">
+    <album id="12">
       <name><![CDATA[Buried in Nausea]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Buried in Nausea]]></basename>
     </album>
-    <albumartist id="6">
+    <albumartist id="19">
       <name><![CDATA[Various Artists]]></name>
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Various Artists]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <bpm>109</bpm>
+    <bpm/>
     <track>4</track>
     <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/04ShortyMac-Representin.mp3]]></filename>
     <playlisttrack>4</playlisttrack>
@@ -208,15 +208,15 @@
     <format>mp3</format>
     <stream_format>mp3</stream_format>
     <bitrate>123814</bitrate>
-    <stream_bitrate>123814</stream_bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
     <mime><![CDATA[audio/mpeg]]></mime>
     <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=31&uid=1&player=api&name=Shorty%20Mac%20-%20Representin.mp3]]></url>
-    <size>3628199</size>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=113&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Shorty%20Mac%20-%20Representin.mp3]]></url>
+    <size>3628327</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=6&object_type=album&id=6&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=12&object_type=album&id=66&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -226,7 +226,7 @@
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>
-    <comment><![CDATA[http://archive.org/details/gt]]></comment>
+    <comment><![CDATA[http://archive.org/details/gt477BuriedInNausea]]></comment>
     <license><![CDATA[]]></license>
     <publisher><![CDATA[archive.org]]></publisher>
     <language/>

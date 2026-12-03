@@ -1,26 +1,86 @@
 {
-    "total_count": 2,
-    "md5": "89fefb193877ee62e29d1da5975dcc47",
+    "total_count": 8,
+    "md5": "747a586ba428c879b8b9157188da2702",
     "bookmark": [
         {
             "id": "1",
-            "owner": "admin",
-            "object_type": "song",
-            "object_id": "5",
+            "owner": "user",
+            "object_type": "podcast_episode",
+            "object_id": "2",
             "position": 0,
-            "client": "python3-ampache",
+            "client": "AmpacheAPI",
             "creation_date": 1670202706,
-            "update_date": 1796163749
+            "update_date": 1698974919
         },
         {
             "id": "2",
-            "owner": "admin",
-            "object_type": "song",
-            "object_id": "15",
+            "owner": "user",
+            "object_type": "podcast_episode",
+            "object_id": "2",
             "position": 0,
-            "client": "python3-ampache",
+            "client": "AmpacheAPI",
             "creation_date": 1670202706,
-            "update_date": 1796163749
+            "update_date": 1698974919
+        },
+        {
+            "id": "3",
+            "owner": "user",
+            "object_type": "song",
+            "object_id": "115",
+            "position": 0,
+            "client": "client1",
+            "creation_date": 1670202706,
+            "update_date": 1698974919
+        },
+        {
+            "id": "4",
+            "owner": "user",
+            "object_type": "song",
+            "object_id": "64",
+            "position": 10,
+            "client": "client",
+            "creation_date": 1670202706,
+            "update_date": 1698974919
+        },
+        {
+            "id": "5",
+            "owner": "user",
+            "object_type": "song",
+            "object_id": "115",
+            "position": 0,
+            "client": "client1",
+            "creation_date": 1670202706,
+            "update_date": 1698974919
+        },
+        {
+            "id": "6",
+            "owner": "user",
+            "object_type": "song",
+            "object_id": "64",
+            "position": 10,
+            "client": "client",
+            "creation_date": 1670202706,
+            "update_date": 1698974919
+        },
+        {
+            "id": "7",
+            "owner": "user",
+            "object_type": "song",
+            "object_id": "115",
+            "position": 0,
+            "client": "client1",
+            "creation_date": 1670202706,
+            "update_date": 1698974919
+        },
+        {
+            "id": "8",
+            "owner": "user",
+            "object_type": "song",
+            "object_id": "64",
+            "position": 10,
+            "client": "client",
+            "creation_date": 1670202706,
+            "update_date": 1698974919
         }
     ]
 }

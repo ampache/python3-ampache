@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>1</total_count>
-  <md5>a5f5d7a5fc80600513c623db108873af</md5>
-  <collection id="2">
+  <total_count>2</total_count>
+  <md5>96c2b4bbec1df318d386ee20b645f6a4</md5>
+  <collection id="7">
     <name><![CDATA[collection_xml]]></name>
-    <owner><![CDATA[admin]]></owner>
+    <owner><![CDATA[user]]></owner>
     <type>private</type>
     <object_type/>
     <items>0</items>
+    <has_art>0</has_art>
+  </collection>
+  <collection id="1">
+    <name><![CDATA[Example Collection]]></name>
+    <owner><![CDATA[user]]></owner>
+    <type>public</type>
+    <object_type/>
+    <items>2</items>
     <has_art>0</has_art>
   </collection>
 </root>
