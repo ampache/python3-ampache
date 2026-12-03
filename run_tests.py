@@ -73,7 +73,7 @@ def run_tests(ampache_url, ampache_api, ampache_user, api_format):
     def handshake(user = False, timestamp = False, version = '6.0.0', api_format = 'xml'):
     """
     # processed details
-    ampache_api = ampacheConnection.handshake(ampache_url, encrypted_key, '', 0, '8.5.0')
+    ampache_api = ampacheConnection.handshake(ampache_url, encrypted_key, '', 0, '8.6.0')
     if ampache_api:
         print(f"ampacheConnection.handshake: {OKGREEN}PASS{ENDC}")
         #print("\nreturned:\n" + ampache_api)

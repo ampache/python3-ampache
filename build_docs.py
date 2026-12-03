@@ -15,7 +15,7 @@ api = 'demo'
 user = 'demodemo'
 limit = 4
 offset = 0
-api_version = '8.5.0'
+api_version = '8.6.0'
 song_url = 'https://music.com.au/play/index.php?ssid=eeb9f1b6056246a7d563f479f518bb34&type=song&oid=60&uid=4&player=api&name=Synthetic%20-%20BrownSmoke.wma'
 try:
     if sys.argv[1]:

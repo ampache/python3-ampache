@@ -2416,7 +2416,7 @@ class API(object):
 
     def smartlist_create(self, name: str, rules: dict, playlist_type='private', operator='and', random=0, limit=0):
         """ smartlist_create
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             Save song search rules as a smartlist and return it. The rules are the same as advanced_search.
 
@@ -2444,7 +2444,7 @@ class API(object):
 
     def smartlist_edit(self, filter_id, name=False, playlist_type=False, operator=False, random=None, limit=None, rules=None):
         """ smartlist_edit
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             Change a smartlist and return it. Sending any rule replaces every rule, so send the whole set.
 
@@ -2512,6 +2512,8 @@ class API(object):
             NOTE a folder that isn't yours reports 'not found' rather than 'access denied', so a
             tree can't be probed from outside
 
+            NOTE the response is the item itself, a flat object, not a list of one
+
             INPUTS
             * filter_str = (string) UID of the folder, or a name path (e.g. '/Rock/Live')
         """
@@ -2551,6 +2553,8 @@ class API(object):
 
             Create a folder in your tree.
 
+            NOTE the response is the item itself, a flat object, not a list of one
+
             INPUTS
             * folder_name = (string) folder name; may not contain a '/' and must be unique among its siblings
             * parent      = (string) parent folder as a UID or a name path (Default: the root) //optional
@@ -2585,6 +2589,8 @@ class API(object):
 
             NOTE a rename onto a name a sibling already holds, or a move into the folder's own
             subtree, is refused
+
+            NOTE the response is the item itself, a flat object, not a list of one
 
             INPUTS
             * filter_str  = (string) UID of the folder, or a name path (e.g. '/Rock/Live')
@@ -2720,6 +2726,8 @@ class API(object):
 
             A collection you can't see reports 'not found' rather than 'access denied'
 
+            NOTE the response is the item itself, a flat object, not a list of one
+
             INPUTS
             * filter_id = (integer) UID of Collection
         """
@@ -2766,6 +2774,8 @@ class API(object):
             Leave object_type out for a mixed collection, or set it to pin the collection to a
             single type so collection_add refuses anything else.
 
+            NOTE the response is the item itself, a flat object, not a list of one
+
             INPUTS
             * collection_name = (string) Collection name
             * collection_type = (string) 'public'|'private' (Default: 'private') //optional
@@ -2799,6 +2809,8 @@ class API(object):
             are paired in order and each pair puts one member at one position. Because a
             collection is heterogeneous each entry in items carries its type as
             'object_type:object_id' (e.g. 'album:21,song:60,album:44' with tracks '1,2,3')
+
+            NOTE the response is the item itself, a flat object, not a list of one
 
             INPUTS
             * filter_id       = (integer) UID of Collection
@@ -3540,7 +3552,7 @@ class API(object):
                 'filter': filter_id}
         return self.get_request(ampache_url, data, api_method)
 
-    def update_podcast(self, filter_id: int):
+    def update_podcast(self, filter_id: int, download=None):
         """ update_podcast
             MINIMUM_API_VERSION=420000
 
@@ -3548,9 +3560,33 @@ class API(object):
 
             INPUTS
             * filter_id   = (integer) UID of Podcast
+            * download    = (integer) 0,1 (API8+) 0 refreshes the feed only, 1 also downloads every pending episode, None keeps the configured limit
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'update_podcast'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_id,
+                'download': download}
+        # 0 is a real value, so only an unset download is dropped
+        if download is None or download is False:
+            data.pop('download')
+        else:
+            data['download'] = str(int(download))
+        return self.get_request(ampache_url, data, api_method)
+
+    def podcast_episode_update(self, filter_id: int):
+        """ podcast_episode_update
+            MINIMUM_API_VERSION=860000
+
+            Download the file of a pending or skipped podcast_episode, ignoring the configured download limit.
+            An episode that already has its file is returned unchanged
+
+            INPUTS
+            * filter_id   = (integer) UID of podcast_episode
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'podcast_episode_update'
         data = {'action': api_method,
                 'auth': self.AMPACHE_SESSION,
                 'filter': filter_id}
@@ -5155,7 +5191,7 @@ class API(object):
             data.pop('all')
         return self.get_request(ampache_url, data, api_method)
 
-    def bookmarks(self, client=False, include=False):
+    def bookmarks(self, client=False, include=False, offset=0, limit=0):
         """ bookmarks
             MINIMUM_API_VERSION=5.0.0
 
@@ -5164,13 +5200,17 @@ class API(object):
             INPUTS
             * client  = (string) filter by bookmark_id //optional
             * include = (integer) 0,1, if true include the object in the bookmark //optional
+            * offset  = (integer) //optional (API8)
+            * limit   = (integer) //optional (API8)
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'bookmarks'
         data = {'action': api_method,
                 'auth': self.AMPACHE_SESSION,
                 'client': client,
-                'include': include}
+                'include': include,
+                'offset': str(offset),
+                'limit': str(limit)}
         if not client:
             data.pop('client')
         if not include:
@@ -5812,7 +5852,11 @@ class API(object):
             case 'bookmarks':
                 if not "client" in params or not "include" in params:
                     return False
-                return self.bookmarks(params["client"], params["include"])
+                if not "offset" in params:
+                    params["offset"] = 0
+                if not "limit" in params:
+                    params["limit"] = 0
+                return self.bookmarks(params["client"], params["include"], params["offset"], params["limit"])
             case 'browse':
                 if not "filter_str" in params:
                     params["filter_str"] = False
@@ -6814,10 +6858,14 @@ class API(object):
                 if not "object_type" in params or not "object_id" in params:
                     return False
                 return self.update_from_tags(params["object_type"], params["object_id"], )
+            case 'podcast_episode_update':
+                if not "filter_id" in params:
+                    return False
+                return self.podcast_episode_update(params["filter_id"])
             case 'update_podcast':
                 if not "filter_id" in params:
                     return False
-                return self.update_podcast(params["filter_id"])
+                return self.update_podcast(params["filter_id"], params.get("download"))
             case 'upload':
                 if not "file_path" in params:
                     return False

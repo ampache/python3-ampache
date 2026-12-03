@@ -747,6 +747,39 @@ This deletes a smartlist
 
 * filter_id = (integer) $smartlist_id
 
+### smartlist_create
+
+smartlist_create(name: str, rules: dict, playlist_type='private', operator='and', random=0, limit=0)
+
+MINIMUM_API_VERSION=8.6.0
+
+Save song search rules as a smartlist and return it. The rules are the same as advanced_search.
+
+A name you already use, or any invalid rule, is an error and nothing is saved.
+
+* name          = (string) smartlist name
+* rules         = (dict) rule_1, rule_1_operator, rule_1_input, rule_2... (and rule_N_group, group_N_operator)
+* playlist_type = (string) 'private', 'public' //optional
+* operator      = (string) 'and', 'or' //optional
+* random        = (integer) 0, 1 //optional
+* limit         = (integer) maximum number of songs, 0 for all //optional
+
+### smartlist_edit
+
+smartlist_edit(filter_id, name=False, playlist_type=False, operator=False, random=None, limit=None, rules=None)
+
+MINIMUM_API_VERSION=8.6.0
+
+Change a smartlist and return it. Sending any rule replaces every rule, so send the whole set.
+
+* filter_id     = (string) $smartlist_id, with or without the smart_ prefix
+* name          = (string) //optional
+* playlist_type = (string) 'private', 'public' //optional
+* operator      = (string) 'and', 'or' //optional
+* random        = (integer) 0, 1 //optional
+* limit         = (integer) maximum number of songs, 0 for all //optional
+* rules         = (dict) rule_1, rule_1_operator, rule_1_input... //optional
+
 ### user_playlists
 
 user_playlists(filter_str=False, exact=False, offset=0, limit=0, sort=False, cond=False, include=False, add=False, update=False)
@@ -1227,13 +1260,26 @@ Delete an existing podcast_episode.
 
 * filter_id = (integer) UID of podcast_episode to delete
 
+### podcast_episode_update
+
+podcast_episode_update(filter_id: int)
+
+MINIMUM_API_VERSION=8.6.0
+
+Download the file of a pending or skipped podcast_episode, ignoring the configured download limit.
+
+An episode that already has its file is returned unchanged.
+
+* filter_id = (integer) UID of podcast_episode
+
 ### update_podcast
 
-update_podcast(filter_id: int)
+update_podcast(filter_id: int, download=None)
 
 Sync and download new podcast episodes
 
 * filter_id = (integer) UID of Podcast
+* download  = (integer) 0, 1 //optional, API8 only. 0 refreshes the feed only, 1 also downloads every pending episode. Omitted keeps the configured download limit
 
 ### search_songs
 
