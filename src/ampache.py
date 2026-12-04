@@ -2927,6 +2927,149 @@ class API(object):
             data.pop('track')
         return self.get_request(ampache_url, data, api_method)
 
+    def play_queues(self, offset=0, limit=0):
+        """ play_queues
+            MINIMUM_API_VERSION=8.0.0
+
+            The play queues the user has saved, newest first, without their contents
+
+            INPUTS
+            * offset = (integer) //optional
+            * limit  = (integer) //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queues'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'offset': offset,
+                'limit': limit}
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue(self, filter_str=False):
+        """ play_queue
+            MINIMUM_API_VERSION=8.0.0
+
+            One saved queue in play order, with the item (current_track, 1-based) and the
+            second (current_time) to resume from
+
+            INPUTS
+            * filter_str = (string) name of the queue, the most recently saved queue when omitted //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str}
+        if not filter_str:
+            data.pop('filter')
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_save(self, items, object_type='song', client=False, name=None, current=None, position=None):
+        """ play_queue_save
+            MINIMUM_API_VERSION=8.0.0
+
+            Save the queue a client is playing so it can be restored later, by any client.
+            Saving again with the same client replaces that queue and an empty items list clears it.
+
+            NOTE a queue keeps its name unless name is sent
+            NOTE a mixed queue is written as object_type:object_id pairs, e.g. ['song:12', 'video:3']
+
+            INPUTS
+            * items       = (string|list) comma-separated object ids, or a list of ids
+            * object_type = (string) type of ids written without one: song, podcast_episode, video, live_stream //optional, default song
+            * client      = (string) name of the queue, normally the client //optional, default 'Ampache'
+            * name        = (string) display name of the queue //optional
+            * current     = (integer) 1-based position of the item being played //optional
+            * position    = (integer) seconds played of the current item, 65535 at most //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_save'
+        if isinstance(items, (list, tuple)):
+            items = ','.join(str(item) for item in items)
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'id': items,
+                'type': object_type,
+                'client': client,
+                'name': name,
+                'current': current,
+                'position': position}
+        if not client:
+            data.pop('client')
+        # an empty name removes the name and 0 is a real position, so only an unset value is dropped
+        if name is None:
+            data.pop('name')
+        if current is None:
+            data.pop('current')
+        if position is None:
+            data.pop('position')
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_edit(self, filter_str, name=None, current=None, position=None):
+        """ play_queue_edit
+            MINIMUM_API_VERSION=8.0.0
+
+            Rename a saved queue, or change the item and the second it resumes from.
+            An empty name removes the name
+
+            INPUTS
+            * filter_str = (string) name of the queue
+            * name       = (string) display name of the queue //optional
+            * current    = (integer) 1-based position of the item to resume //optional
+            * position   = (integer) seconds played of the current item, 65535 at most //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_edit'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str,
+                'name': name,
+                'current': current,
+                'position': position}
+        # an empty name removes the name and 0 is a real position, so only an unset value is dropped
+        if name is None:
+            data.pop('name')
+        if current is None:
+            data.pop('current')
+        if position is None:
+            data.pop('position')
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_remove(self, filter_str, track: int):
+        """ play_queue_remove
+            MINIMUM_API_VERSION=8.0.0
+
+            Remove the item at a position. The items after it move up by one, and removing the
+            last item deletes the queue
+
+            INPUTS
+            * filter_str = (string) name of the queue
+            * track      = (integer) 1-based position of the item to remove
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_remove'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str,
+                'track': track}
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_delete(self, filter_str):
+        """ play_queue_delete
+            MINIMUM_API_VERSION=8.0.0
+
+            Delete a saved queue. The objects in it are untouched
+
+            INPUTS
+            * filter_str = (string) name of the queue
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_delete'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str}
+        return self.get_request(ampache_url, data, api_method)
+
     def shares(self, filter_str=False,
                exact=False, add=False, update=False, offset=0, limit=0, sort=False, cond=False):
         """ shares
