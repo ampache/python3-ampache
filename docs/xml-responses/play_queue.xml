@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <play_queue id="ZZZ_DELETE_ME_TEST_QUEUE_xml">
+    <client><![CDATA[ZZZ_DELETE_ME_TEST_QUEUE_xml]]></client>
+    <name><![CDATA[queue_xml]]></name>
+    <time>1796371481</time>
+    <items>3</items>
+    <current_track>2</current_track>
+    <current_time>75</current_time>
+    <contents track="1">
+      <object_type>song</object_type>
+      <id>106</id>
+      <current>0</current>
+    </contents>
+    <contents track="2">
+      <object_type>song</object_type>
+      <id>106</id>
+      <current>1</current>
+    </contents>
+    <contents track="3">
+      <object_type>song</object_type>
+      <id>106</id>
+      <current>0</current>
+    </contents>
+  </play_queue>
+</root>
