@@ -14,6 +14,7 @@ Synced with the Ampache 8.6.0 server API (860000).
 - `podcast_episode_update()` (API8) downloads one podcast episode
 - `update_podcast()` (API8) takes `download` to refresh the feed only or download every pending episode
 - `smartlist_create()` and `smartlist_edit()` (API8) save and change a smartlist from song search rules
+- `play_queue_save()`, `play_queue()`, `play_queues()`, `play_queue_edit()`, `play_queue_remove()` and `play_queue_delete()` (API8) store, restore and edit a saved play queue
 
 ---
 

@@ -2929,7 +2929,7 @@ class API(object):
 
     def play_queues(self, offset=0, limit=0):
         """ play_queues
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             The play queues the user has saved, newest first, without their contents
 
@@ -2947,7 +2947,7 @@ class API(object):
 
     def play_queue(self, filter_str=False):
         """ play_queue
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             One saved queue in play order, with the item (current_track, 1-based) and the
             second (current_time) to resume from
@@ -2966,7 +2966,7 @@ class API(object):
 
     def play_queue_save(self, items, object_type='song', client=False, name=None, current=None, position=None):
         """ play_queue_save
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             Save the queue a client is playing so it can be restored later, by any client.
             Saving again with the same client replaces that queue and an empty items list clears it.
@@ -3007,7 +3007,7 @@ class API(object):
 
     def play_queue_edit(self, filter_str, name=None, current=None, position=None):
         """ play_queue_edit
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             Rename a saved queue, or change the item and the second it resumes from.
             An empty name removes the name
@@ -3037,7 +3037,7 @@ class API(object):
 
     def play_queue_remove(self, filter_str, track: int):
         """ play_queue_remove
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             Remove the item at a position. The items after it move up by one, and removing the
             last item deletes the queue
@@ -3056,7 +3056,7 @@ class API(object):
 
     def play_queue_delete(self, filter_str):
         """ play_queue_delete
-            MINIMUM_API_VERSION=8.0.0
+            MINIMUM_API_VERSION=8.6.0
 
             Delete a saved queue. The objects in it are untouched
 
@@ -6467,6 +6467,32 @@ class API(object):
                 return self.localplay_songs()
             case 'now_playing':
                 return self.now_playing(offset=params.get("offset", 0), limit=params.get("limit", 0))
+            case 'play_queues':
+                for key, value in {"offset": 0, "limit": 0}.items():
+                    if key not in params:
+                        params[key] = value
+                return self.play_queues(params["offset"], params["limit"])
+            case 'play_queue':
+                return self.play_queue(params.get("filter_str", False))
+            case 'play_queue_save':
+                if not "items" in params:
+                    return False
+                return self.play_queue_save(params["items"], params.get("object_type", 'song'),
+                                            params.get("client", False), params.get("name"),
+                                            params.get("current"), params.get("position"))
+            case 'play_queue_edit':
+                if not "filter_str" in params:
+                    return False
+                return self.play_queue_edit(params["filter_str"], params.get("name"),
+                                            params.get("current"), params.get("position"))
+            case 'play_queue_remove':
+                if not "filter_str" in params or not "track" in params:
+                    return False
+                return self.play_queue_remove(params["filter_str"], params["track"])
+            case 'play_queue_delete':
+                if not "filter_str" in params:
+                    return False
+                return self.play_queue_delete(params["filter_str"])
             case 'player':
                 if not "object_type" in params:
                     params["object_type"] = 'song'

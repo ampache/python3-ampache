@@ -1045,6 +1045,83 @@ The remaining positions close up, so anything you read before the call is stale.
 * object_type = (string) type of the object to remove //optional
 * track       = (integer) position of the member to remove //optional
 
+### play_queues
+
+play_queues(offset=0, limit=0)
+
+MINIMUM_API_VERSION=8.6.0
+
+The play queues the user has saved, newest first, without their contents
+
+* offset = (integer) //optional
+* limit  = (integer) //optional
+
+### play_queue
+
+play_queue(filter_str=False)
+
+MINIMUM_API_VERSION=8.6.0
+
+One saved queue in play order, with the item (current_track, 1-based) and the
+second (current_time) to resume from
+
+* filter_str = (string) name of the queue, the most recently saved queue when omitted //optional
+
+### play_queue_save
+
+play_queue_save(items, object_type='song', client=False, name=None, current=None, position=None)
+
+MINIMUM_API_VERSION=8.6.0
+
+Save the queue a client is playing so it can be restored later, by any client.
+Saving again with the same client replaces that queue and an empty items list clears it.
+
+NOTE a queue keeps its name unless name is sent
+NOTE a mixed queue is written as object_type:object_id pairs, e.g. ['song:12', 'video:3']
+
+* items       = (string|list) comma-separated object ids, or a list of ids
+* object_type = (string) type of ids written without one: song, podcast_episode, video, live_stream //optional, default song
+* client      = (string) name of the queue, normally the client //optional, default 'Ampache'
+* name        = (string) display name of the queue //optional
+* current     = (integer) 1-based position of the item being played //optional
+* position    = (integer) seconds played of the current item, 65535 at most //optional
+
+### play_queue_edit
+
+play_queue_edit(filter_str, name=None, current=None, position=None)
+
+MINIMUM_API_VERSION=8.6.0
+
+Rename a saved queue, or change the item and the second it resumes from.
+An empty name removes the name
+
+* filter_str = (string) name of the queue
+* name       = (string) display name of the queue //optional
+* current    = (integer) 1-based position of the item to resume //optional
+* position   = (integer) seconds played of the current item, 65535 at most //optional
+
+### play_queue_remove
+
+play_queue_remove(filter_str, track: int)
+
+MINIMUM_API_VERSION=8.6.0
+
+Remove the item at a position. The items after it move up by one, and removing the
+last item deletes the queue
+
+* filter_str = (string) name of the queue
+* track      = (integer) 1-based position of the item to remove
+
+### play_queue_delete
+
+play_queue_delete(filter_str)
+
+MINIMUM_API_VERSION=8.6.0
+
+Delete a saved queue. The objects in it are untouched
+
+* filter_str = (string) name of the queue
+
 ### shares
 
 shares(filter_str: str = False,  exact: int = False, offset=0, limit=0)
