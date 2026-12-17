@@ -3494,6 +3494,48 @@ class API(object):
             return self.post_request(ampache_url, data, api_method,
                                      files={'upl': (filename, media_file, content_type)})
 
+    def upload_art(self, object_type, object_id, file_path, raw_body=False, content_type=False):
+        """ upload_art
+            MINIMUM_API_VERSION=8.0.0
+
+            Replace the art of an object with an image you send.
+
+            The image is sent as a multipart form field named 'upl' or, with raw_body, as the raw
+            request body.
+
+            ACCESS REQUIRED: content manager, or the owner of the object
+
+            INPUTS
+            * object_type  = (string) 'song', 'artist', 'album', 'album_disk', 'label', 'live_stream',
+                             'playlist', 'podcast', 'smartlist', 'video'
+            * object_id    = (string) $object_id (a smartlist id may carry the 'smart_' prefix)
+            * file_path    = (string) full path to the local image being sent
+            * raw_body     = (boolean) 0,1, send the image as the raw request body //optional
+            * content_type = (string) media type of the image (Default: guessed from the name) //optional
+        """
+        if not os.path.isfile(file_path):
+            return False
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'upload_art'
+        filename = os.path.basename(file_path)
+        # a form encoded content type makes PHP parse the file as request variables, so always
+        # send a real media type with the file
+        if not content_type:
+            content_type = mimetypes.guess_type(filename)[0]
+        if not content_type:
+            content_type = 'application/octet-stream'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'type': object_type,
+                'filter': object_id}
+        if raw_body:
+            with open(file_path, 'rb') as image_file:
+                return self.post_request(ampache_url, data, api_method,
+                                         body=image_file.read(), content_type=content_type)
+        with open(file_path, 'rb') as image_file:
+            return self.post_request(ampache_url, data, api_method,
+                                     files={'upl': (filename, image_file, content_type)})
+
     def podcasts(self, filter_str=False, include=False, exact=False, add=False, update=False,
                  offset=0, limit=0, sort=False, cond=False):
         """ podcasts
