@@ -764,6 +764,7 @@ class API(object):
             INPUTS
             * ampache_url = (string) Full Ampache URL e.g. 'https://music.com.au'
             * ampache_api = (string) encrypted apikey //optional
+            * version     = (string) the API version to ping with //optional
         """
         ampache_url = ampache_url + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'ping'
@@ -809,7 +810,7 @@ class API(object):
             return ampache_api
 
     def quickconnect_initiate(self, ampache_url: str, device_id=False, device_name=False,
-                               client=False, version=False):
+                               client=False, app_version=False):
         """ quickconnect_initiate
             MINIMUM_API_VERSION=800000
 
@@ -823,7 +824,7 @@ class API(object):
             * device_id   = (string) an id the caller makes up and keeps //optional
             * device_name = (string) shown to the approving user alongside the code //optional
             * client      = (string) the app name, shown to the approving user //optional
-            * version     = (string) the app version, shown to the approving user //optional
+            * app_version = (string) the app version, shown to the approving user //optional
         """
         ampache_url = ampache_url + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'quickconnect_initiate'
@@ -831,15 +832,15 @@ class API(object):
                 'device_id': device_id,
                 'device_name': device_name,
                 'client': client,
-                'version': version}
+                'app_version': app_version}
         if not device_id:
             data.pop('device_id')
         if not device_name:
             data.pop('device_name')
         if not client:
             data.pop('client')
-        if not version:
-            data.pop('version')
+        if not app_version:
+            data.pop('app_version')
         return self.get_request(ampache_url, data, api_method)
 
     def quickconnect_status(self, ampache_url: str, secret: str):
@@ -2953,7 +2954,7 @@ class API(object):
             second (current_time) to resume from
 
             INPUTS
-            * filter_str = (string) name of the queue, the most recently saved queue when omitted //optional
+            * filter_str = (string) id of the queue, or the name of the client that saved it, the most recently saved queue when omitted //optional
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'play_queue'
@@ -3013,7 +3014,7 @@ class API(object):
             An empty name removes the name
 
             INPUTS
-            * filter_str = (string) name of the queue
+            * filter_str = (string) id of the queue, or the name of the client that saved it
             * name       = (string) display name of the queue //optional
             * current    = (integer) 1-based position of the item to resume //optional
             * position   = (integer) seconds played of the current item, 65535 at most //optional
@@ -3043,7 +3044,7 @@ class API(object):
             last item deletes the queue
 
             INPUTS
-            * filter_str = (string) name of the queue
+            * filter_str = (string) id of the queue, or the name of the client that saved it
             * track      = (integer) 1-based position of the item to remove
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
@@ -3061,7 +3062,7 @@ class API(object):
             Delete a saved queue. The objects in it are untouched
 
             INPUTS
-            * filter_str = (string) name of the queue
+            * filter_str = (string) id of the queue, or the name of the client that saved it
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'play_queue_delete'
@@ -4111,20 +4112,32 @@ class API(object):
             data.pop('cond')
         return self.get_request(ampache_url, data, api_method)
 
-    def following(self, username: str):
+    def following(self, username: str, offset=0, limit=0, sort=False, cond=False):
         """ following
             MINIMUM_API_VERSION=380001
 
             This get the user list followed by an user
 
             INPUTS
-            * username    =
+            * username    = (string) a user name, which may be all digits
+            * offset      = (integer) //optional
+            * limit       = (integer) //optional
+            * cond        = (string) Filter the browse using ';' separated comma string pairs (e.g. 'filter1,value1;filter2,value2') //optional
+            * sort        = (string) sort name / comma separated key pair. Default 'follow_date,DESC' //optional
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'following'
         data = {'action': api_method,
                 'auth': self.AMPACHE_SESSION,
-                'username': username}
+                'username': username,
+                'offset': offset,
+                'limit': limit,
+                'sort': sort,
+                'cond': cond}
+        if not sort:
+            data.pop('sort')
+        if not cond:
+            data.pop('cond')
         return self.get_request(ampache_url, data, api_method)
 
     def toggle_follow(self, username: str):
@@ -5771,7 +5784,7 @@ class API(object):
                     params["ampache_url"] = self.AMPACHE_URL
                 if not "ampache_api" in params:
                     params["ampache_api"] = self.AMPACHE_SESSION
-                return self.ping(params["ampache_url"], params["ampache_api"])
+                return self.ping(params["ampache_url"], params["ampache_api"], params.get("version", self.AMPACHE_VERSION))
             case 'quickconnect_initiate':
                 if not "ampache_url" in params:
                     params["ampache_url"] = self.AMPACHE_URL
@@ -5781,8 +5794,8 @@ class API(object):
                     params["device_name"] = False
                 if not "client" in params:
                     params["client"] = False
-                if not "version" in params:
-                    params["version"] = False
+                if not "app_version" in params:
+                    params["app_version"] = False
                 return self.quickconnect_initiate(params["ampache_url"], params["device_id"],
                                                   params["device_name"], params["client"], params["version"])
             case 'quickconnect_status':
@@ -6200,7 +6213,8 @@ class API(object):
             case 'following':
                 if not "username" in params:
                     return False
-                return self.following(params["username"])
+                return self.following(params["username"], offset=params.get("offset", 0), limit=params.get("limit", 0),
+                                      sort=params.get("sort", False), cond=params.get("cond", False))
             case 'friends_timeline':
                 if not "limit" in params:
                     params["limit"] = 0
@@ -6757,7 +6771,8 @@ class API(object):
             case 'preference_edit':
                 if not "apply_all" in params:
                     params["apply_all"] = 0
-                return self.preference_edit(params["filter_str"], params["value"], params["apply_all"])
+                return self.preference_edit(params["filter_str"], params["value"], params["apply_all"],
+                                            params.get("default", 0))
             case 'random':
                 if not "destination" in params:
                     return False
@@ -6847,6 +6862,18 @@ class API(object):
                                    add=params.get("add", False), update=params.get("update", False),
                                    offset=params["offset"], limit=params["limit"],
                                    sort=params["sort"], cond=params["cond"])
+            case 'smartlist_create':
+                if not "name" in params or not "rules" in params:
+                    return False
+                return self.smartlist_create(params["name"], params["rules"], params.get("playlist_type", 'private'),
+                                             params.get("operator", 'and'), params.get("random", 0),
+                                             params.get("limit", 0))
+            case 'smartlist_edit':
+                if not "filter_id" in params:
+                    return False
+                return self.smartlist_edit(params["filter_id"], params.get("name", False),
+                                           params.get("playlist_type", False), params.get("operator", False),
+                                           params.get("random"), params.get("limit"), params.get("rules"))
             case 'smartlists':
                 if not "filter_str" in params:
                     params["filter_str"] = False
