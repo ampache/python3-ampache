@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <root>
 <timeline>
-	<activity id="344">
-		<date>1797838765</date>
-		<object_type><![CDATA[song]]></object_type>
-		<object_id>98</object_id>
-		<action><![CDATA[rating]]></action>
-		<username><![CDATA[user]]></username>
-	</activity>
 	<activity id="341">
 		<date>1751343852</date>
 		<object_type><![CDATA[song]]></object_type>
@@ -69,6 +62,13 @@
 		<object_type><![CDATA[song]]></object_type>
 		<object_id>99</object_id>
 		<action><![CDATA[rating]]></action>
+		<username><![CDATA[user]]></username>
+	</activity>
+	<activity id="333">
+		<date>1751343784</date>
+		<object_type><![CDATA[song]]></object_type>
+		<object_id>99</object_id>
+		<action><![CDATA[play]]></action>
 		<username><![CDATA[user]]></username>
 	</activity>
 </timeline>
