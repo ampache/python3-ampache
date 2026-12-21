@@ -1,59 +1,63 @@
 {
-    "id": "77",
-    "title": "inominavel p02",
-    "name": "inominavel p02",
+    "id": "85",
+    "title": "Beq Ultra Fat",
+    "name": "Beq Ultra Fat",
     "artist": {
-        "id": "11",
-        "name": "structura"
+        "id": "14",
+        "name": "Nofi\/found."
     },
     "album": {
-        "id": "18",
-        "name": "Inominavel (live.v.01)"
+        "id": "8",
+        "name": "Nofi Devices"
     },
     "albumartist": {
-        "id": "11",
-        "name": "structura"
+        "id": "",
+        "name": "Nofi\/found."
     },
     "disk": 1,
-    "track": 2,
-    "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/02_structura_-_inominavel_p02.mp3",
+    "track": 4,
+    "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/04_Beq_Ultra_Fat.mp3",
     "genre": [
         {
-            "id": "3",
-            "name": "Noise"
+            "id": "5",
+            "name": "Electronica"
+        },
+        {
+            "id": "6",
+            "name": "Dance"
         }
     ],
     "playlisttrack": 1,
-    "time": 237,
-    "year": 2007,
+    "time": 413,
+    "year": 0,
     "bitrate": 192000,
     "rate": 44100,
     "mode": "cbr",
     "mime": "audio\/mpeg",
-    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=77&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p02.mp3",
-    "size": 5723290,
+    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=85&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
+    "size": 9935896,
     "mbid": null,
     "album_mbid": null,
     "artist_mbid": null,
     "albumartist_mbid": null,
-    "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
+    "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
     "flag": 1,
     "preciserating": 5,
     "rating": 5,
-    "averagerating": 4.5,
+    "averagerating": null,
     "playcount": 0,
     "catalog": 1,
-    "composer": null,
+    "composer": "Jeffrey Melton",
     "channels": 2,
-    "comment": "http:\/\/enoughrecords.scene.org",
+    "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
     "license": null,
     "publisher": "archive.org",
     "language": null,
     "lyrics": null,
     "replaygain_album_gain": null,
     "replaygain_album_peak": null,
-    "replaygain_track_gain": 0,
-    "replaygain_track_peak": 0,
+    "replaygain_track_gain": 0.94,
+    "replaygain_track_peak": 0.989,
     "r128_album_gain": null,
     "r128_track_gain": null
 }

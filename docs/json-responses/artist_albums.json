@@ -1,34 +1,30 @@
 {
     "album": [
         {
-            "id": "8",
-            "name": "Nofi Devices",
+            "id": "21",
+            "name": "Forget and Remember",
             "artist": {
-                "id": "14",
-                "name": "Nofi\/found."
+                "id": "36",
+                "name": "Comfort Fit"
             },
-            "time": 4423,
-            "year": 0,
+            "time": 4248,
+            "year": 2005,
             "tracks": [],
-            "songcount": 11,
-            "diskcount": 1,
-            "type": null,
+            "songcount": 20,
+            "diskcount": 2,
+            "type": "album",
             "genre": [
                 {
-                    "id": "5",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "6",
-                    "name": "Dance"
+                    "id": "8",
+                    "name": "Hip-Hop"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "flag": 0,
-            "preciserating": 2,
-            "rating": 2,
+            "preciserating": null,
+            "rating": null,
             "averagerating": null,
-            "mbid": null
+            "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2"
         }
     ]
 }

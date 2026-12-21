@@ -1,3 +1,8 @@
 {
-    "success": "successfully started: clean for \/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/02_structura_-_inominavel_p02.mp3"
+    "error": {
+        "errorCode": "4704",
+        "errorAction": "catalog_file",
+        "errorType": "file",
+        "errorMessage": "Not Found: \/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/04_Beq_Ultra_Fat.mp3"
+    }
 }

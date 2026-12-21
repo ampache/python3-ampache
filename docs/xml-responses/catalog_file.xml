@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <success code="1"><![CDATA[successfully started: clean for /media/music/Structura/Inominavel (live.v.01)/02_structura_-_inominavel_p02.mp3]]></success>
+  <error errorCode="4704">
+    <errorAction><![CDATA[catalog_file]]></errorAction>
+    <errorType><![CDATA[file]]></errorType>
+    <errorMessage><![CDATA[Not Found: /media/music/Nofi_found/Nofi Devices LP/04_Beq_Ultra_Fat.mp3]]></errorMessage>
+  </error>
 </root>

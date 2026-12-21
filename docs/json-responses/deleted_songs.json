@@ -1,3 +1,43 @@
 {
-    "deleted_songs": []
+    "deleted_song": [
+        {
+            "id": "1",
+            "addition_time": 1675665915,
+            "delete_time": 1670202698,
+            "title": "Removed Song One",
+            "file": "\/mnt\/files-music\/ampache-test\/music\/Removed\/removed-one.mp3",
+            "catalog": 1,
+            "total_count": 4,
+            "total_skip": 1,
+            "update_time": 1700000000,
+            "album": "2",
+            "artist": "2"
+        },
+        {
+            "id": "2",
+            "addition_time": 1675665915,
+            "delete_time": 1670202698,
+            "title": "Removed Song Two",
+            "file": "\/mnt\/files-music\/ampache-test\/music\/Removed\/removed-two.flac",
+            "catalog": 1,
+            "total_count": 0,
+            "total_skip": 0,
+            "update_time": 1700000000,
+            "album": "18",
+            "artist": "2"
+        },
+        {
+            "id": "3",
+            "addition_time": 1675665915,
+            "delete_time": 1670202698,
+            "title": "Removed Song Three",
+            "file": "\/mnt\/files-music\/ampache-test\/upload\/Removed\/removed-three.ogg",
+            "catalog": 4,
+            "total_count": 2,
+            "total_skip": 0,
+            "update_time": 1700000000,
+            "album": "21",
+            "artist": "2"
+        }
+    ]
 }

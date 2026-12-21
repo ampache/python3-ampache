@@ -1,3 +1,24 @@
 {
-    "deleted_videos": []
+    "deleted_video": [
+        {
+            "id": "1",
+            "addition_time": 1675665915,
+            "delete_time": 1670202698,
+            "title": "Removed Video One",
+            "file": "\/mnt\/files-music\/ampache-test\/video\/Removed\/removed-one.mp4",
+            "catalog": 2,
+            "total_count": 1,
+            "total_skip": 0
+        },
+        {
+            "id": "2",
+            "addition_time": 1675665915,
+            "delete_time": 1670202698,
+            "title": "Removed Video Two",
+            "file": "\/mnt\/files-music\/ampache-test\/video\/Removed\/removed-two.mkv",
+            "catalog": 2,
+            "total_count": 0,
+            "total_skip": 0
+        }
+    ]
 }

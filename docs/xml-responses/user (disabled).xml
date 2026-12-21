@@ -1,8 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <error errorCode="4704">
-    <errorAction><![CDATA[user]]></errorAction>
-    <errorType><![CDATA[username]]></errorType>
-    <errorMessage><![CDATA[Not Found: otheruser]]></errorMessage>
-  </error>
+  <user id="61">
+    <username><![CDATA[otheruser]]></username>
+    <auth><![CDATA[]]></auth>
+    <email><![CDATA[otheruser@ampache.dev]]></email>
+    <access>25</access>
+    <fullname_public>0</fullname_public>
+    <validation><![CDATA[]]></validation>
+    <disabled>1</disabled>
+    <create_date>1670202701</create_date>
+    <last_seen>1751326136</last_seen>
+    <link><![CDATA[https://music.com.au/stats.php?action=show_user&user_id=61]]></link>
+    <website><![CDATA[]]></website>
+    <state><![CDATA[]]></state>
+    <city><![CDATA[]]></city>
+    <fullname><![CDATA[otheruser]]></fullname>
+  </user>
 </root>

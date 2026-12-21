@@ -1,8 +1,15 @@
 {
-    "error": {
-        "errorCode": "4704",
-        "errorAction": "user",
-        "errorType": "username",
-        "errorMessage": "Not Found: otheruser"
-    }
+    "id": "61",
+    "username": "otheruser",
+    "auth": null,
+    "email": "otheruser@ampache.dev",
+    "access": 25,
+    "fullname_public": 0,
+    "validation": null,
+    "disabled": 1,
+    "create_date": 1670202701,
+    "last_seen": 1751326136,
+    "website": null,
+    "state": null,
+    "city": null
 }
