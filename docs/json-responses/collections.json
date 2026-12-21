@@ -9,7 +9,10 @@
             "type": "private",
             "object_type": null,
             "items": 0,
-            "has_art": false
+            "art": "https://music.com.au/images/blankalbum.png",
+            "has_art": false,
+            "creation_date": 1670202706,
+            "last_update": 1797834691
         },
         {
             "id": "1",
@@ -17,8 +20,13 @@
             "owner": "user",
             "type": "public",
             "object_type": null,
-            "items": 2,
-            "has_art": false
+            "items": 12,
+            "art": "https://music.com.au/images/blankalbum.png",
+            "has_art": false,
+            "creation_date": 1670202706,
+            "last_update": 1700000000,
+            "playlist_folder_id": "1",
+            "playlist_folder_sort_order": 3
         }
     ]
 }

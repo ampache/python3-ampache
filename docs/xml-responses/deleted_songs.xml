@@ -1,7 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>1</total_count>
-  <md5>c42ee286dab4c1d16c8e8f8e076e467e</md5>
+  <total_count>4</total_count>
+  <md5>e1f3ee11783403851abd029a2e75bb29</md5>
+  <deleted_song id="1">
+    <addition_time>1675665915</addition_time>
+    <delete_time>1670202698</delete_time>
+    <title><![CDATA[Removed Song One]]></title>
+    <file><![CDATA[/mnt/files-music/ampache-test/music/Removed/removed-one.mp3]]></file>
+    <catalog>1</catalog>
+    <total_count>4</total_count>
+    <total_skip>1</total_skip>
+    <update_time>1700000000</update_time>
+    <album>2</album>
+    <artist>2</artist>
+  </deleted_song>
+  <deleted_song id="2">
+    <addition_time>1675665915</addition_time>
+    <delete_time>1670202698</delete_time>
+    <title><![CDATA[Removed Song Two]]></title>
+    <file><![CDATA[/mnt/files-music/ampache-test/music/Removed/removed-two.flac]]></file>
+    <catalog>1</catalog>
+    <total_count>0</total_count>
+    <total_skip>0</total_skip>
+    <update_time>1700000000</update_time>
+    <album>18</album>
+    <artist>2</artist>
+  </deleted_song>
+  <deleted_song id="3">
+    <addition_time>1675665915</addition_time>
+    <delete_time>1670202698</delete_time>
+    <title><![CDATA[Removed Song Three]]></title>
+    <file><![CDATA[/mnt/files-music/ampache-test/upload/Removed/removed-three.ogg]]></file>
+    <catalog>4</catalog>
+    <total_count>2</total_count>
+    <total_skip>0</total_skip>
+    <update_time>1700000000</update_time>
+    <album>21</album>
+    <artist>2</artist>
+  </deleted_song>
   <deleted_song id="200">
     <addition_time>1675665915</addition_time>
     <delete_time>1670202698</delete_time>

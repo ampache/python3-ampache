@@ -1,5 +1,23 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <root>
-<total_count>0</total_count>
-<md5>40cd750bba9870f18aada2478b24840a</md5>
+  <total_count>2</total_count>
+  <md5>9790e19c2ff129fe7daa544d90c1650b</md5>
+  <deleted_video id="1">
+    <addition_time>1675665915</addition_time>
+    <delete_time>1670202698</delete_time>
+    <title><![CDATA[Removed Video One]]></title>
+    <file><![CDATA[/mnt/files-music/ampache-test/video/Removed/removed-one.mp4]]></file>
+    <catalog>2</catalog>
+    <total_count>1</total_count>
+    <total_skip>0</total_skip>
+  </deleted_video>
+  <deleted_video id="2">
+    <addition_time>1675665915</addition_time>
+    <delete_time>1670202698</delete_time>
+    <title><![CDATA[Removed Video Two]]></title>
+    <file><![CDATA[/mnt/files-music/ampache-test/video/Removed/removed-two.mkv]]></file>
+    <catalog>2</catalog>
+    <total_count>0</total_count>
+    <total_skip>0</total_skip>
+  </deleted_video>
 </root>

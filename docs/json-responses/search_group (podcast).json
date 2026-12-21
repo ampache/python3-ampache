@@ -19,10 +19,55 @@
                 "rating": null,
                 "averagerating": null,
                 "catalog": "3",
+                "episodecount": 10,
+                "playcount": 0,
+                "skipcount": 0,
                 "podcast_episode": []
             }
         ],
         "podcast_episode": [
+            {
+                "id": "82731",
+                "title": "Pending Episode Example",
+                "name": "Pending Episode Example",
+                "podcast": {
+                    "id": "2",
+                    "name": "Plays Well with Others"
+                },
+                "description": "Generated from: generate_sine_tones() { local base_freq=$1 local duration=$2 local output_path=${3:-output.mp3} local overtone1=$(( base_freq * 2 )) local overtone2=$(( base_freq * 3 )) ffmpeg -f lavfi -i &quot;sine=frequency=$base_freq:duration=$duration&quot; \\ -f lavfi -i &quot;sine=frequency=$overtone1:duration=$duration&quot; \\ -f lavfi -i &quot;sine=frequency=$overtone2:duration=$duration&quot; \\ -filter_complex &quot;amix=inputs=3:duration=longest&quot; \\ -c:a libmp3lame -b:a 64k &quot;$output_path&quot; } generate_sine_tones 440 5...",
+                "category": "Science",
+                "author": "Scientific American",
+                "author_full": "Scientific American",
+                "website": "http:\/\/rss.sciam.com\/sciam\/60secsciencepodcast",
+                "pubdate": "2026-12-21T04:13:48+00:00",
+                "state": "pending",
+                "filelength": "00:00:00",
+                "filesize": "",
+                "filename": "Plays Well with Others - Pending Episode Example.",
+                "mime": null,
+                "time": 0,
+                "size": 0,
+                "bitrate": 0,
+                "stream_bitrate": 0,
+                "rate": 0,
+                "mode": null,
+                "channels": null,
+                "public_url": "https:\/\/music.com.au\/podcast_episode.php?action=show&podcast_episode=82731",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=82731&uid=4&format=raw&player=api&name=Plays%20Well%20with%20Others%20-%20Pending%20Episode%20Example.",
+                "catalog": "3",
+                "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=podcast&id=45&name=art.jpg",
+                "has_art": true,
+                "flag": false,
+                "rating": null,
+                "averagerating": null,
+                "playcount": 0,
+                "last_played": null,
+                "played": "",
+                "addition_time": 1675665915,
+                "update_time": 0,
+                "guid": "pending-episode-example-guid",
+                "skipcount": 0
+            },
             {
                 "id": "3715",
                 "title": "Talking to the Host of Drilled about the Legal Battles around Standing Rock",
@@ -59,7 +104,11 @@
                 "averagerating": null,
                 "playcount": 0,
                 "last_played": null,
-                "played": ""
+                "played": "",
+                "addition_time": 1675665915,
+                "update_time": 1751339904,
+                "guid": "d34a99e8-5383-11f0-b7a9-b7c70686a088",
+                "skipcount": 0
             },
             {
                 "id": "127",
@@ -97,7 +146,11 @@
                 "averagerating": null,
                 "playcount": 0,
                 "last_played": null,
-                "played": ""
+                "played": "",
+                "addition_time": 1675665915,
+                "update_time": 1751279399,
+                "guid": "043fc85e-52d8-11f0-b0ce-13f027b1dfdf",
+                "skipcount": 0
             },
             {
                 "id": "128",
@@ -135,45 +188,11 @@
                 "averagerating": null,
                 "playcount": 0,
                 "last_played": null,
-                "played": ""
-            },
-            {
-                "id": "129",
-                "title": "How Bird Flu Went from an Isolated Avian Illness to a Human Pandemic Threat (Part 1)",
-                "name": "How Bird Flu Went from an Isolated Avian Illness to a Human Pandemic Threat (Part 1)",
-                "podcast": {
-                    "id": "1",
-                    "name": "60-Second Science"
-                },
-                "description": "Bird flu outbreaks in poultry and cattle have caused concern for public health officials. There have been few reported cases of human transmission, but the growing risks of H5N1 avian influenza have virologists on alert.\n\n\n\nResearchers at the St. Jude Center of Excellence for Influenza Research and Response take an annual visit to Delaware Bay to collect samples of bird poop for analysis. These samples give the researchers a look at emerging avian illnesses. While spillover of H5N1 into domestic birds has been known for a while, the first case of spillover into humans was only identified during a 1997 outbreak in Hong Kong. Since then H5N1 has gone global and moved from transmitting from bird to bird to spreading from bird to mammal and from mammal to mammal.\n\n\n\nAssociate health and medicine editor Lauren Young takes a sample collection walk on the beach and speaks with virus detectives about how H5N1 evolved in episode one of our three-part series about bird flu.\n\nJoin us on Wednesday to learn how bird flu jumped from poultry to cattle.\n\n\n\nRecommended reading:\n\nRFK, Jr., Wants to Let Bird Flu Spread on Poultry Farms. Why Experts Are Concerned https:\/\/www.scientificamerican.com\/article\/rfk-jr-wants-to-let-bird-flu-spread-on-poultry-farms-why-experts-are\/&nbsp;\n\nBird Flu Detected in Humans in the U.S.: What We Know So Far https:\/\/www.scientificamerican.com\/article\/bird-flu-detected-in-a-person-in-texas-what-we-know-so-far\/&nbsp;\n\n\n\nE-mail us at sciencequickly@sciam.com if you have any questions, comments or ideas for stories we should cover!\n\nDiscover something new every day: subscribe to Scientific American and sign up for Today in Science, our daily newsletter.&nbsp;\n\n\n\nScience Quickly is produced by Rachel Feltman, Fonda Mwangi, Kelso Harper, Naeem Amarsy and Jeff DelViscio. This episode was hosted by Rachel Feltman with guest Lauren Young. This series was reported and produced by Lauren Young, Meghan Bartels, Naeem Amarsy, Fonda Mwangi and Jeff DelViscio. And special thanks to Kimberly Lau and Dean Visser at Scientific American for making it possible and to Michael Sheffield at St. Jude for assistance in the field. Our show is edited by Alex Sugiura with fact-checking by Shayna Posses and Aaron Shattuck. The theme music was composed by Dominic Smith.\nLearn more about your ad choices. Visit megaphone.fm\/adchoices",
-                "category": "",
-                "author": "",
-                "author_full": "",
-                "website": "",
-                "pubdate": "2025-06-23T09:50:00+00:00",
-                "state": "completed",
-                "filelength": "00:30:17",
-                "filesize": "41.98 MB",
-                "filename": "60-Second Science - How Bird Flu Went from an Isolated Avian Illness to a Human Pandemic Threat (Part 1).mp3",
-                "mime": "audio\/mpeg",
-                "time": 1817,
-                "size": 44015861,
-                "bitrate": 192000,
-                "stream_bitrate": 192000,
-                "rate": 44100,
-                "mode": "cbr",
-                "channels": 2,
-                "public_url": "https:\/\/music.com.au\/podcast_episode.php?action=show&podcast_episode=129",
-                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=129&uid=4&format=raw&player=api&name=60-Second%20Science%20-%20How%20Bird%20Flu%20Went%20from%20an%20Isolated%20Avian%20Illness%20to%20a%20Human%20Pandemic%20Threat%20-Part%201-.mp3",
-                "catalog": "3",
-                "art": "https:\/\/music.com.au\/image.php?object_id=1&object_type=podcast&id=42&name=art.jpg",
-                "has_art": true,
-                "flag": false,
-                "rating": null,
-                "averagerating": null,
-                "playcount": 0,
-                "last_played": null,
-                "played": ""
+                "played": "",
+                "addition_time": 1675665915,
+                "update_time": 1751279408,
+                "guid": "9800bf06-5073-11f0-b901-87ffba4f8f78",
+                "skipcount": 0
             }
         ]
     }

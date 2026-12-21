@@ -1,6 +1,6 @@
 {
-    "total_count": 24,
-    "md5": "1c63faba66e439a243657f961bd43057",
+    "total_count": 22,
+    "md5": "83829730633db730a22aa4950f10092c",
     "playlist_folder": {
         "id": "0",
         "name": "",
@@ -10,19 +10,6 @@
         "hidden": false,
         "items": 4,
         "contents": [
-            {
-                "sort_order": 0,
-                "object_type": "collection",
-                "collection": {
-                    "id": "1",
-                    "name": "Example Collection",
-                    "owner": "user",
-                    "type": "public",
-                    "object_type": null,
-                    "items": 2,
-                    "has_art": false
-                }
-            },
             {
                 "sort_order": 0,
                 "object_type": "playlist",
@@ -44,6 +31,7 @@
                     "rating": null,
                     "averagerating": null,
                     "md5": null,
+                    "creation_date": 1670202706,
                     "last_update": 1614054896,
                     "time": 17786
                 }
@@ -69,22 +57,23 @@
                     "rating": null,
                     "averagerating": null,
                     "md5": null,
+                    "creation_date": 1670202706,
                     "last_update": 1614054938,
                     "time": 17875
                 }
             },
             {
                 "sort_order": 0,
-                "object_type": "playlist",
-                "playlist": {
-                    "id": "65",
-                    "name": "Nofi",
-                    "owner": "user",
+                "object_type": "smartlist",
+                "smartlist": {
+                    "id": "smart_5",
+                    "name": "Artist 5* (System)",
+                    "owner": "System",
                     "user": {
-                        "id": "4",
-                        "username": "user"
+                        "id": "-1",
+                        "username": "System"
                     },
-                    "items": 11,
+                    "items": 0,
                     "type": "public",
                     "art": "https://music.com.au/images/blankalbum.png",
                     "has_access": true,
@@ -94,8 +83,35 @@
                     "rating": null,
                     "averagerating": null,
                     "md5": null,
-                    "last_update": 1751265759,
-                    "time": 4423
+                    "creation_date": 1670202706,
+                    "last_update": 0,
+                    "time": 0
+                }
+            },
+            {
+                "sort_order": 0,
+                "object_type": "smartlist",
+                "smartlist": {
+                    "id": "smart_6",
+                    "name": "Artist 4* (System)",
+                    "owner": "System",
+                    "user": {
+                        "id": "-1",
+                        "username": "System"
+                    },
+                    "items": 0,
+                    "type": "public",
+                    "art": "https://music.com.au/images/blankalbum.png",
+                    "has_access": true,
+                    "has_collaborate": true,
+                    "has_art": false,
+                    "flag": false,
+                    "rating": null,
+                    "averagerating": null,
+                    "md5": null,
+                    "creation_date": 1670202706,
+                    "last_update": 0,
+                    "time": 0
                 }
             }
         ]

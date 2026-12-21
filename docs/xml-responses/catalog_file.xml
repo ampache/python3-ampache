@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <success code="1">
-    <message><![CDATA[successfully started: clean for /media/music/Nofi_found/Nofi Devices LP/08_Stance.mp3]]></message>
-  </success>
+  <error errorCode="4704">
+    <errorAction><![CDATA[catalog_file]]></errorAction>
+    <errorType><![CDATA[file]]></errorType>
+    <errorMessage><![CDATA[Not Found: /media/upload/user/Comfort Fit/Forget And Remember/14 - Emotional Draft.mp3]]></errorMessage>
+  </error>
 </root>

@@ -1,4 +1,6 @@
 {
+    "total_count": 139,
+    "md5": "636bd06cea971312583b7ef2ffc5cf81",
     "preference": [
         {
             "id": "140",
@@ -246,6 +248,7 @@
             "subcategory": "api",
             "has_access": true,
             "values": [
+                -1,
                 0,
                 3,
                 4,
@@ -673,6 +676,17 @@
             "has_access": true
         },
         {
+            "id": "265",
+            "name": "notify_method",
+            "level": 25,
+            "description": "Notification Method",
+            "value": "message",
+            "type": "string",
+            "category": "options",
+            "subcategory": "feature",
+            "has_access": true
+        },
+        {
             "id": "82",
             "name": "now_playing_per_user",
             "level": 50,
@@ -1089,6 +1103,17 @@
             "value": "1",
             "type": "boolean",
             "category": "streaming",
+            "subcategory": "player",
+            "has_access": true
+        },
+        {
+            "id": "264",
+            "name": "webplayer_save_queue",
+            "level": 25,
+            "description": "Save the play queue so it can be resumed later",
+            "value": "1",
+            "type": "boolean",
+            "category": "interface",
             "subcategory": "player",
             "has_access": true
         },
@@ -1559,11 +1584,7 @@
                 "ogg",
                 "opus",
                 "m4a",
-                "wav",
-                "mp3_rg",
-                "mp3_car",
-                "opus_rg",
-                "opus_car"
+                "wav"
             ]
         },
         {
@@ -1582,11 +1603,7 @@
                 "ogg",
                 "opus",
                 "m4a",
-                "wav",
-                "mp3_rg",
-                "mp3_car",
-                "opus_rg",
-                "opus_car"
+                "wav"
             ]
         },
         {
@@ -1623,11 +1640,7 @@
                 "ogg",
                 "opus",
                 "m4a",
-                "wav",
-                "mp3_rg",
-                "mp3_car",
-                "opus_rg",
-                "opus_car"
+                "wav"
             ]
         }
     ]

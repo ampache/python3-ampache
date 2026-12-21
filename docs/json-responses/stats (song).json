@@ -32,7 +32,7 @@
                 "prefix": "",
                 "basename": "Comfort Fit"
             },
-            "disk": 1,
+            "disk": 2,
             "disksubtitle": null,
             "bpm": null,
             "track": 14,
@@ -60,7 +60,7 @@
             "mbid": "ab598f5a-4cbb-4ce0-a3ac-9de17026f528",
             "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
-            "flag": false,
+            "flag": true,
             "rating": 5,
             "averagerating": null,
             "playcount": 0,
@@ -78,7 +78,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920259,
+            "skipcount": 0
         },
         {
             "id": "134",
@@ -110,7 +113,7 @@
                 "prefix": "",
                 "basename": "Comfort Fit"
             },
-            "disk": 1,
+            "disk": 2,
             "disksubtitle": null,
             "bpm": null,
             "track": 19,
@@ -156,7 +159,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920259,
+            "skipcount": 0
         }
     ]
 }

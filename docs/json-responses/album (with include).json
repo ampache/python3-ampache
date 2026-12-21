@@ -1,158 +1,171 @@
 {
-    "id": "9",
-    "name": "Creeping Lawler 2",
+    "id": "7",
+    "name": "Sensorisk Deprivation",
     "prefix": null,
-    "basename": "Creeping Lawler 2",
+    "basename": "Sensorisk Deprivation",
     "artist": {
-        "id": "15",
-        "name": "Warfare 3.0",
+        "id": "13",
+        "name": "IOK-1",
         "prefix": "",
-        "basename": "Warfare 3.0"
+        "basename": "IOK-1"
     },
     "artists": [
         {
-            "id": "15",
-            "name": "Warfare 3.0",
+            "id": "13",
+            "name": "IOK-1",
             "prefix": "",
-            "basename": "Warfare 3.0"
+            "basename": "IOK-1"
         }
     ],
     "songartists": [
         {
-            "id": "15",
-            "name": "Warfare 3.0",
+            "id": "13",
+            "name": "IOK-1",
             "prefix": "",
-            "basename": "Warfare 3.0"
+            "basename": "IOK-1"
         }
     ],
-    "time": 592,
-    "year": 0,
+    "time": 3428,
+    "year": 2011,
     "tracks": [
         {
-            "id": "96",
-            "title": "Creeping Lawler 2",
-            "name": "Creeping Lawler 2",
+            "id": "83",
+            "title": "Sensorisk Deprivation",
+            "name": "Sensorisk Deprivation",
             "artist": {
-                "id": "15",
-                "name": "Warfare 3.0",
+                "id": "13",
+                "name": "IOK-1",
                 "prefix": "",
-                "basename": "Warfare 3.0"
+                "basename": "IOK-1"
             },
             "artists": [
                 {
-                    "id": "15",
-                    "name": "Warfare 3.0",
+                    "id": "13",
+                    "name": "IOK-1",
                     "prefix": "",
-                    "basename": "Warfare 3.0"
+                    "basename": "IOK-1"
                 }
             ],
             "album": {
-                "id": "9",
-                "name": "Creeping Lawler 2",
+                "id": "7",
+                "name": "Sensorisk Deprivation",
                 "prefix": null,
-                "basename": "Creeping Lawler 2"
+                "basename": "Sensorisk Deprivation"
             },
             "albumartist": {
-                "id": "15",
-                "name": "Warfare 3.0",
+                "id": "13",
+                "name": "IOK-1",
                 "prefix": "",
-                "basename": "Warfare 3.0"
+                "basename": "IOK-1"
             },
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
             "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Warfare 3.0\/Creeping Lawler 2\/01 - Creeping Lawler 2.wav",
-            "genre": [],
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/01_-_IOK-1_-_Sensorisk_Deprivation.flac",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Dark Ambient"
+                }
+            ],
             "mood": [],
             "playlisttrack": 1,
-            "time": 296,
-            "year": 0,
-            "format": "wav",
+            "time": 818,
+            "year": 2011,
+            "format": "flac",
             "stream_format": "mp3",
-            "bitrate": 1411200,
+            "bitrate": 385823,
             "stream_bitrate": 32000,
             "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/wav",
+            "mode": "vbr",
+            "mime": "audio\/flac",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=96&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Warfare%203.0%20-%20Creeping%20Lawler%202.mp3",
-            "size": 52345628,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=83&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Sensorisk%20Deprivation.mp3",
+            "size": 39473388,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=23&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": 5,
+            "rating": null,
             "averagerating": null,
-            "playcount": 4,
-            "last_played": "2025-07-01T04:16:22+00:00",
+            "playcount": 13,
+            "last_played": "2021-02-24T05:31:26+00:00",
             "catalog": "1",
             "composer": null,
             "channels": 2,
-            "comment": null,
+            "comment": "DNA Production release\r\nCatalogue # DNA 119",
             "license": null,
             "publisher": "archive.org",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -4.31,
-            "replaygain_track_peak": 0.989,
+            "replaygain_track_gain": 1.11,
+            "replaygain_track_peak": 0.977,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
+            "skipcount": 5
         },
         {
-            "id": "97",
-            "title": "Creeping Lawler 2",
-            "name": "Creeping Lawler 2",
+            "id": "82",
+            "title": "Vanvett",
+            "name": "Vanvett",
             "artist": {
-                "id": "15",
-                "name": "Warfare 3.0",
+                "id": "13",
+                "name": "IOK-1",
                 "prefix": "",
-                "basename": "Warfare 3.0"
+                "basename": "IOK-1"
             },
             "artists": [
                 {
-                    "id": "15",
-                    "name": "Warfare 3.0",
+                    "id": "13",
+                    "name": "IOK-1",
                     "prefix": "",
-                    "basename": "Warfare 3.0"
+                    "basename": "IOK-1"
                 }
             ],
             "album": {
-                "id": "9",
-                "name": "Creeping Lawler 2",
+                "id": "7",
+                "name": "Sensorisk Deprivation",
                 "prefix": null,
-                "basename": "Creeping Lawler 2"
+                "basename": "Sensorisk Deprivation"
             },
             "albumartist": {
-                "id": "15",
-                "name": "Warfare 3.0",
+                "id": "13",
+                "name": "IOK-1",
                 "prefix": "",
-                "basename": "Warfare 3.0"
+                "basename": "IOK-1"
             },
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
-            "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Warfare 3.0\/Creeping Lawler 2\/01 - Creeping Lawler 2.mp3",
-            "genre": [],
+            "track": 2,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/02_-_IOK-1_-_Vanvett.flac",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Dark Ambient"
+                }
+            ],
             "mood": [],
             "playlisttrack": 2,
-            "time": 296,
-            "year": 0,
-            "format": "mp3",
+            "time": 825,
+            "year": 2011,
+            "format": "flac",
             "stream_format": "mp3",
-            "bitrate": 177349,
+            "bitrate": 371855,
             "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "vbr",
-            "mime": "audio\/mpeg",
+            "mime": "audio\/flac",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=97&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Warfare%203.0%20-%20Creeping%20Lawler%202.mp3",
-            "size": 6652448,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=82&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Vanvett.mp3",
+            "size": 38389422,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=23&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -162,29 +175,208 @@
             "catalog": "1",
             "composer": null,
             "channels": 2,
-            "comment": "https:\/\/archive.org\/details\/Creeping_Lawler_2",
+            "comment": "DNA Production release\r\nCatalogue # DNA 119",
             "license": null,
             "publisher": "archive.org",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -4.32,
+            "replaygain_track_gain": -2.57,
             "replaygain_track_peak": 0.977,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
+            "skipcount": 0
+        },
+        {
+            "id": "81",
+            "title": "Galenskap",
+            "name": "Galenskap",
+            "artist": {
+                "id": "13",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "artists": [
+                {
+                    "id": "13",
+                    "name": "IOK-1",
+                    "prefix": "",
+                    "basename": "IOK-1"
+                }
+            ],
+            "album": {
+                "id": "7",
+                "name": "Sensorisk Deprivation",
+                "prefix": null,
+                "basename": "Sensorisk Deprivation"
+            },
+            "albumartist": {
+                "id": "13",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 3,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/03_-_IOK-1_-_Galenskap.flac",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Dark Ambient"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 3,
+            "time": 998,
+            "year": 2011,
+            "format": "flac",
+            "stream_format": "mp3",
+            "bitrate": 389683,
+            "stream_bitrate": 32000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/flac",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=81&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Galenskap.mp3",
+            "size": 48633049,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": "DNA Production release\r\nCatalogue # DNA 119",
+            "license": null,
+            "publisher": "archive.org",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -5.33,
+            "replaygain_track_peak": 0.977,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
+            "skipcount": 0
+        },
+        {
+            "id": "84",
+            "title": "Vansinne",
+            "name": "Vansinne",
+            "artist": {
+                "id": "13",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "artists": [
+                {
+                    "id": "13",
+                    "name": "IOK-1",
+                    "prefix": "",
+                    "basename": "IOK-1"
+                }
+            ],
+            "album": {
+                "id": "7",
+                "name": "Sensorisk Deprivation",
+                "prefix": null,
+                "basename": "Sensorisk Deprivation"
+            },
+            "albumartist": {
+                "id": "13",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 4,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/04_-_IOK-1_-_Vansinne.flac",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Dark Ambient"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 4,
+            "time": 787,
+            "year": 2011,
+            "format": "flac",
+            "stream_format": "mp3",
+            "bitrate": 713176,
+            "stream_bitrate": 32000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/flac",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=84&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Vansinne.mp3",
+            "size": 70182824,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": "DNA Production release\r\nCatalogue # DNA 119",
+            "license": null,
+            "publisher": "archive.org",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -5.35,
+            "replaygain_track_peak": 0.7,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
+            "skipcount": 0
         }
     ],
-    "songcount": 2,
+    "songcount": 4,
     "diskcount": 1,
     "type": null,
-    "genre": [],
-    "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=23&name=art.jpg",
+    "genre": [
+        {
+            "id": "4",
+            "name": "Dark Ambient"
+        }
+    ],
+    "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
     "has_art": true,
     "flag": false,
-    "rating": 3,
+    "rating": null,
     "averagerating": null,
     "mbid": null,
     "mbid_group": null,
-    "catalog": "1"
+    "catalog": "1",
+    "addition_time": 1675665915,
+    "last_played": "2021-02-24T05:31:26+00:00",
+    "playcount": 13,
+    "skipcount": 5,
+    "original_year": 0,
+    "release_status": null,
+    "barcode": null,
+    "catalog_number": null,
+    "version": null
 }

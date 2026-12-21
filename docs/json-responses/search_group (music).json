@@ -95,7 +95,16 @@
                 "averagerating": null,
                 "mbid": null,
                 "mbid_group": null,
-                "catalog": "1"
+                "catalog": "1",
+                "addition_time": 1675665915,
+                "last_played": "2025-07-01T04:01:04+00:00",
+                "playcount": 3,
+                "skipcount": 4,
+                "original_year": 0,
+                "release_status": null,
+                "barcode": null,
+                "catalog_number": null,
+                "version": null
             },
             {
                 "id": "10",
@@ -138,7 +147,16 @@
                 "averagerating": null,
                 "mbid": null,
                 "mbid_group": null,
-                "catalog": "1"
+                "catalog": "1",
+                "addition_time": 1675665915,
+                "last_played": "2025-07-01T04:23:04+00:00",
+                "playcount": 6,
+                "skipcount": 0,
+                "original_year": 0,
+                "release_status": null,
+                "barcode": null,
+                "catalog_number": null,
+                "version": null
             },
             {
                 "id": "21",
@@ -171,7 +189,7 @@
                 "year": 2005,
                 "tracks": [],
                 "songcount": 20,
-                "diskcount": 1,
+                "diskcount": 2,
                 "type": "album",
                 "genre": [
                     {
@@ -186,7 +204,16 @@
                 "averagerating": null,
                 "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
                 "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a",
-                "catalog": "4"
+                "catalog": "4",
+                "addition_time": 1675665915,
+                "last_played": "2025-07-01T04:07:43+00:00",
+                "playcount": 3,
+                "skipcount": 0,
+                "original_year": 2005,
+                "release_status": "official",
+                "barcode": null,
+                "catalog_number": "TDRLP02",
+                "version": null
             },
             {
                 "id": "8",
@@ -238,7 +265,16 @@
                 "averagerating": null,
                 "mbid": null,
                 "mbid_group": null,
-                "catalog": "1"
+                "catalog": "1",
+                "addition_time": 1675665915,
+                "last_played": "2025-07-01T04:07:00+00:00",
+                "playcount": 9,
+                "skipcount": 1,
+                "original_year": 0,
+                "release_status": null,
+                "barcode": null,
+                "catalog_number": null,
+                "version": null
             }
         ],
         "artist": [
@@ -261,7 +297,11 @@
                 "summary": null,
                 "time": 116,
                 "yearformed": 0,
-                "placeformed": null
+                "placeformed": null,
+                "addition_time": 1675665915,
+                "last_update": 1617260634,
+                "playcount": 0,
+                "skipcount": 4
             },
             {
                 "id": "14",
@@ -291,7 +331,11 @@
                 "summary": "Nofi\/found. is the work of Jeffrey Melton released prior to 2005. From the website:\nNofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. \u2019stateless\u2019). ",
                 "time": 4423,
                 "yearformed": 0,
-                "placeformed": null
+                "placeformed": null,
+                "addition_time": 1675665915,
+                "last_update": 1751340122,
+                "playcount": 9,
+                "skipcount": 1
             },
             {
                 "id": "26",
@@ -312,7 +356,11 @@
                 "summary": "There are 2 artists with this name:\n1) A crust band\n2) A hardcore band from Toronto\n\n1) Started as \"Hands That Mold\" later changed to \"Stress Builds Character\". We play grindy, sludgy, crusty, melodic, apocalyptic punk with a twist of power violence. We had a few practices, got a new 2nd vocalist (after Teagan left) and recorded our original demo. Joe was one of the lead vocalists for the first 4 shows and original demo until right after the 4th show when he left the band. ",
                 "time": 233,
                 "yearformed": 0,
-                "placeformed": null
+                "placeformed": null,
+                "addition_time": 1675665915,
+                "last_update": 1617260634,
+                "playcount": 0,
+                "skipcount": 0
             }
         ],
         "song": [
@@ -380,7 +428,10 @@
                 "replaygain_track_gain": null,
                 "replaygain_track_peak": null,
                 "r128_album_gain": null,
-                "r128_track_gain": null
+                "r128_track_gain": null,
+                "addition_time": 1675665915,
+                "update_time": 1614054288,
+                "skipcount": 0
             },
             {
                 "id": "200",
@@ -446,7 +497,10 @@
                 "replaygain_track_gain": null,
                 "replaygain_track_peak": null,
                 "r128_album_gain": null,
-                "r128_track_gain": null
+                "r128_track_gain": null,
+                "addition_time": 1675665915,
+                "update_time": 1614054288,
+                "skipcount": 0
             },
             {
                 "id": "100",
@@ -519,7 +573,10 @@
                 "replaygain_track_gain": -10.51,
                 "replaygain_track_peak": 1,
                 "r128_album_gain": null,
-                "r128_track_gain": null
+                "r128_track_gain": null,
+                "addition_time": 1675665915,
+                "update_time": 1623923145,
+                "skipcount": 0
             },
             {
                 "id": "98",
@@ -592,7 +649,10 @@
                 "replaygain_track_gain": -9.7,
                 "replaygain_track_peak": 1,
                 "r128_album_gain": null,
-                "r128_track_gain": null
+                "r128_track_gain": null,
+                "addition_time": 1675665915,
+                "update_time": 1623923145,
+                "skipcount": 0
             }
         ]
     }

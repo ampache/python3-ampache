@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <success code="1">
-    <message><![CDATA[successfully created: temp_user_xml]]></message>
-  </success>
+  <user id="120">
+    <username><![CDATA[temp_user_xml]]></username>
+    <auth><![CDATA[f50281c0252a96f9a1eb714ac830ecba]]></auth>
+    <email><![CDATA[temp_user_xml@gmail.com]]></email>
+    <access>25</access>
+    <streamtoken>e58c0e8461c8b53342f52707108744a399bd0df2</streamtoken>
+    <fullname_public>0</fullname_public>
+    <validation><![CDATA[]]></validation>
+    <disabled>0</disabled>
+    <create_date>1670202701</create_date>
+    <last_seen>0</last_seen>
+    <link><![CDATA[https://music.com.au/stats.php?action=show_user&user_id=120]]></link>
+    <website><![CDATA[]]></website>
+    <state><![CDATA[]]></state>
+    <city><![CDATA[]]></city>
+    <art><![CDATA[https://music.com.au/images/blankalbum.png]]></art>
+    <has_art>0</has_art>
+    <fullname><![CDATA[temp_user_xml]]></fullname>
+  </user>
 </root>

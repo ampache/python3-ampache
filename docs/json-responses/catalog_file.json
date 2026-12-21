@@ -1,3 +1,8 @@
 {
-    "success": "successfully started: clean for \/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/08_Stance.mp3"
+    "error": {
+        "errorCode": "4704",
+        "errorAction": "catalog_file",
+        "errorType": "file",
+        "errorMessage": "Not Found: \/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/14 - Emotional Draft.mp3"
+    }
 }

@@ -33,7 +33,7 @@
             "year": 2005,
             "tracks": [],
             "songcount": 20,
-            "diskcount": 1,
+            "diskcount": 2,
             "type": "album",
             "genre": [
                 {
@@ -48,7 +48,16 @@
             "averagerating": null,
             "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
             "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a",
-            "catalog": "4"
+            "catalog": "4",
+            "addition_time": 1675665915,
+            "last_played": "2025-07-01T04:07:43+00:00",
+            "playcount": 3,
+            "skipcount": 0,
+            "original_year": 2005,
+            "release_status": "official",
+            "barcode": null,
+            "catalog_number": "TDRLP02",
+            "version": null
         },
         {
             "id": "12",
@@ -144,7 +153,16 @@
             "averagerating": null,
             "mbid": null,
             "mbid_group": null,
-            "catalog": "1"
+            "catalog": "1",
+            "addition_time": 1675665915,
+            "last_played": "2025-07-01T04:01:04+00:00",
+            "playcount": 3,
+            "skipcount": 4,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ]
 }

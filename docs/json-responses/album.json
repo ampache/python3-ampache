@@ -1,43 +1,57 @@
 {
-    "id": "9",
-    "name": "Creeping Lawler 2",
+    "id": "7",
+    "name": "Sensorisk Deprivation",
     "prefix": null,
-    "basename": "Creeping Lawler 2",
+    "basename": "Sensorisk Deprivation",
     "artist": {
-        "id": "15",
-        "name": "Warfare 3.0",
+        "id": "13",
+        "name": "IOK-1",
         "prefix": "",
-        "basename": "Warfare 3.0"
+        "basename": "IOK-1"
     },
     "artists": [
         {
-            "id": "15",
-            "name": "Warfare 3.0",
+            "id": "13",
+            "name": "IOK-1",
             "prefix": "",
-            "basename": "Warfare 3.0"
+            "basename": "IOK-1"
         }
     ],
     "songartists": [
         {
-            "id": "15",
-            "name": "Warfare 3.0",
+            "id": "13",
+            "name": "IOK-1",
             "prefix": "",
-            "basename": "Warfare 3.0"
+            "basename": "IOK-1"
         }
     ],
-    "time": 592,
-    "year": 0,
+    "time": 3428,
+    "year": 2011,
     "tracks": [],
-    "songcount": 2,
+    "songcount": 4,
     "diskcount": 1,
     "type": null,
-    "genre": [],
-    "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=23&name=art.jpg",
+    "genre": [
+        {
+            "id": "4",
+            "name": "Dark Ambient"
+        }
+    ],
+    "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
     "has_art": true,
     "flag": false,
-    "rating": 3,
+    "rating": null,
     "averagerating": null,
     "mbid": null,
     "mbid_group": null,
-    "catalog": "1"
+    "catalog": "1",
+    "addition_time": 1675665915,
+    "last_played": "2021-02-24T05:31:26+00:00",
+    "playcount": 13,
+    "skipcount": 5,
+    "original_year": 0,
+    "release_status": null,
+    "barcode": null,
+    "catalog_number": null,
+    "version": null
 }

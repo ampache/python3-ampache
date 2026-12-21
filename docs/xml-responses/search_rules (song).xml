@@ -679,7 +679,7 @@
     <label><![CDATA[Date Added]]></label>
     <type><![CDATA[date]]></type>
     <widget>
-      <input><![CDATA[datetime-local]]></input>
+      <input><![CDATA[date]]></input>
     </widget>
     <title><![CDATA[File Data]]></title>
   </rule>
@@ -688,7 +688,7 @@
     <label><![CDATA[Date Updated]]></label>
     <type><![CDATA[date]]></type>
     <widget>
-      <input><![CDATA[datetime-local]]></input>
+      <input><![CDATA[date]]></input>
     </widget>
     <title><![CDATA[File Data]]></title>
   </rule>

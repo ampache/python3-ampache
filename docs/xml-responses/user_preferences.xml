@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
+  <total_count>139</total_count>
+  <md5>636bd06cea971312583b7ef2ffc5cf81</md5>
   <preference id="140">
     <name><![CDATA[notify_email]]></name>
     <level>25</level>
@@ -228,12 +230,13 @@
     <subcategory><![CDATA[api]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
     <values>
-      <value id="0"><![CDATA[0]]></value>
-      <value id="1"><![CDATA[3]]></value>
-      <value id="2"><![CDATA[4]]></value>
-      <value id="3"><![CDATA[5]]></value>
-      <value id="4"><![CDATA[6]]></value>
-      <value id="5"><![CDATA[8]]></value>
+      <value id="0"><![CDATA[-1]]></value>
+      <value id="1"><![CDATA[0]]></value>
+      <value id="2"><![CDATA[3]]></value>
+      <value id="3"><![CDATA[4]]></value>
+      <value id="4"><![CDATA[5]]></value>
+      <value id="5"><![CDATA[6]]></value>
+      <value id="6"><![CDATA[8]]></value>
     </values>
   </preference>
   <preference id="224">
@@ -612,6 +615,16 @@
     <description><![CDATA[Allow Video Features]]></description>
     <value>1</value>
     <type><![CDATA[boolean]]></type>
+    <category><![CDATA[options]]></category>
+    <subcategory><![CDATA[feature]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="265">
+    <name><![CDATA[notify_method]]></name>
+    <level>25</level>
+    <description><![CDATA[Notification Method]]></description>
+    <value><![CDATA[message]]></value>
+    <type><![CDATA[string]]></type>
     <category><![CDATA[options]]></category>
     <subcategory><![CDATA[feature]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
@@ -997,6 +1010,16 @@
     <value>1</value>
     <type><![CDATA[boolean]]></type>
     <category><![CDATA[streaming]]></category>
+    <subcategory><![CDATA[player]]></subcategory>
+    <has_access><![CDATA[1]]></has_access>
+  </preference>
+  <preference id="264">
+    <name><![CDATA[webplayer_save_queue]]></name>
+    <level>25</level>
+    <description><![CDATA[Save the play queue so it can be resumed later]]></description>
+    <value>1</value>
+    <type><![CDATA[boolean]]></type>
+    <category><![CDATA[interface]]></category>
     <subcategory><![CDATA[player]]></subcategory>
     <has_access><![CDATA[1]]></has_access>
   </preference>
@@ -1426,10 +1449,6 @@
       <value id="3"><![CDATA[opus]]></value>
       <value id="4"><![CDATA[m4a]]></value>
       <value id="5"><![CDATA[wav]]></value>
-      <value id="6"><![CDATA[mp3_rg]]></value>
-      <value id="7"><![CDATA[mp3_car]]></value>
-      <value id="8"><![CDATA[opus_rg]]></value>
-      <value id="9"><![CDATA[opus_car]]></value>
     </values>
   </preference>
   <preference id="228">
@@ -1448,10 +1467,6 @@
       <value id="3"><![CDATA[opus]]></value>
       <value id="4"><![CDATA[m4a]]></value>
       <value id="5"><![CDATA[wav]]></value>
-      <value id="6"><![CDATA[mp3_rg]]></value>
-      <value id="7"><![CDATA[mp3_car]]></value>
-      <value id="8"><![CDATA[opus_rg]]></value>
-      <value id="9"><![CDATA[opus_car]]></value>
     </values>
   </preference>
   <preference id="229">
@@ -1487,10 +1502,6 @@
       <value id="3"><![CDATA[opus]]></value>
       <value id="4"><![CDATA[m4a]]></value>
       <value id="5"><![CDATA[wav]]></value>
-      <value id="6"><![CDATA[mp3_rg]]></value>
-      <value id="7"><![CDATA[mp3_car]]></value>
-      <value id="8"><![CDATA[opus_rg]]></value>
-      <value id="9"><![CDATA[opus_car]]></value>
     </values>
   </preference>
 </root>
