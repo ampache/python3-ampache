@@ -3,7 +3,7 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "internetRadioStations": {
             "internetRadioStation": [
@@ -11,13 +11,13 @@
                     "id": "li-1",
                     "name": "HBR1.com - Dream Factory",
                     "streamUrl": "http://ubuntu.hbr1.com:19800/ambient.aac",
-                    "homepageUrl": "http://www.hbr1.com/"
+                    "homePageUrl": "http://www.hbr1.com/"
                 },
                 {
                     "id": "li-2",
                     "name": "HBR1.com - I.D.M. Tranceponder",
                     "streamUrl": "http://ubuntu.hbr1.com:19800/trance.ogg",
-                    "homepageUrl": "http://www.hbr1.com/"
+                    "homePageUrl": "http://www.hbr1.com/"
                 }
             ]
         }

@@ -181,7 +181,16 @@
                 {
                     "2": "admin",
                     "3": "demo",
-                    "4": "user"
+                    "4": "user",
+                    "10": "generic",
+                    "110": "probe",
+                    "111": "vguest",
+                    "112": "vuser",
+                    "113": "vcm",
+                    "114": "vmanager",
+                    "115": "guest",
+                    "116": "content",
+                    "117": "catmanager"
                 }
             ],
             "title": "Ratings"
@@ -322,7 +331,7 @@
             "type": "date",
             "widget": [
                 "input",
-                "datetime-local"
+                "date"
             ],
             "title": "File Data"
         },
@@ -332,7 +341,7 @@
             "type": "date",
             "widget": [
                 "input",
-                "datetime-local"
+                "date"
             ],
             "title": "File Data"
         },
@@ -342,7 +351,7 @@
             "type": "date",
             "widget": [
                 "input",
-                "datetime-local"
+                "date"
             ],
             "title": "File Data"
         },

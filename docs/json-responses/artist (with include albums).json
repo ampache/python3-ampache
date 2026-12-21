@@ -1,74 +1,86 @@
 {
-    "id": "36",
-    "name": "Comfort Fit",
+    "id": "2",
+    "name": "Synthetic",
     "prefix": null,
-    "basename": "Comfort Fit",
+    "basename": "Synthetic",
     "albums": [
         {
-            "id": "21",
-            "name": "Forget and Remember",
+            "id": "2",
+            "name": "Colorsmoke EP",
             "prefix": null,
-            "basename": "Forget and Remember",
+            "basename": "Colorsmoke EP",
             "artist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": null,
-                "basename": "Comfort Fit"
+                "id": "2",
+                "name": "Synthetic",
+                "prefix": "",
+                "basename": "Synthetic"
             },
             "artists": [
                 {
-                    "id": "36",
-                    "name": "Comfort Fit",
-                    "prefix": null,
-                    "basename": "Comfort Fit"
+                    "id": "2",
+                    "name": "Synthetic",
+                    "prefix": "",
+                    "basename": "Synthetic"
                 }
             ],
             "songartists": [
                 {
-                    "id": "36",
-                    "name": "Comfort Fit",
-                    "prefix": null,
-                    "basename": "Comfort Fit"
+                    "id": "2",
+                    "name": "Synthetic",
+                    "prefix": "",
+                    "basename": "Synthetic"
                 }
             ],
-            "time": 4248,
-            "year": 2005,
+            "time": 4928,
+            "year": 2007,
             "tracks": [],
-            "songcount": 20,
+            "songcount": 14,
             "diskcount": 1,
-            "type": "album",
+            "type": null,
             "genre": [
                 {
-                    "id": "8",
-                    "name": "Hip-Hop"
+                    "id": "1",
+                    "name": "Electronic"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
-            "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a"
+            "flag": true,
+            "rating": 5,
+            "averagerating": 3,
+            "mbid": null,
+            "mbid_group": null,
+            "addition_time": 1675665915,
+            "playcount": 8,
+            "skipcount": 0,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ],
     "albumcount": 1,
     "songs": [],
-    "songcount": 20,
+    "songcount": 12,
     "genre": [
         {
-            "id": "8",
-            "name": "Hip-Hop"
+            "id": "1",
+            "name": "Electronic"
         }
     ],
-    "art": "https:\/\/music.com.au\/image.php?object_id=36&object_type=artist&id=320&name=art.jpg",
+    "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=artist&id=256&name=art.jpg",
     "has_art": true,
-    "flag": false,
-    "rating": null,
-    "averagerating": null,
-    "mbid": "e6e2b787-0b4c-4267-8161-310399b101a5",
-    "summary": "Comfort Fit\u2019s(Boris Mezga) versatile influences range from early detroit techno and minimal electronica to jazz, broken beats and hip-hop. This makes it easy for him to invisibly switch between musical styles within a fingersnap, taking the listener onto long and exciting journies.\n\nWisely using music codes of genres such as hip-hop, dubstep and techno as a mere comic template, Comfort Fit has inspired hip-hop and techno artists around the world with his heavy beat techniques. ",
-    "time": 4248,
+    "flag": true,
+    "rating": 5,
+    "averagerating": 3,
+    "mbid": "1",
+    "summary": "Synthetic was formed in the late 90's by Steve Engler (formerly of Primitive Modern, Twitch Revolt & Domestic Violence), Synthetic is an eclectic act. Influences range from Aphex Twin to Frank Zappa and everything in between. Currently has 3 remixes on Bush-of-ghosts.com under artist names: AAASYNTHETIC and STEVEEDENVER. Has several remixes on RealWorldRemixed.com (Peter Gabriel's Label). Also is he represented on mp3unsigned.com as Synthetic. Synthetic has completed 5 LPs and 8-10 EPs. ",
+    "time": 4568,
     "yearformed": 0,
-    "placeformed": null
+    "placeformed": null,
+    "addition_time": 1675665915,
+    "last_update": 1617174880,
+    "playcount": 8,
+    "skipcount": 0
 }

@@ -1,53 +1,61 @@
 {
     "total_count": 1,
-    "md5": "c4b66550e50f6ae8347c6592ebc1a4d1",
+    "md5": "a5f5d7a5fc80600513c623db108873af",
     "album": [
         {
-            "id": "21",
-            "name": "Forget and Remember",
+            "id": "2",
+            "name": "Colorsmoke EP",
             "prefix": null,
-            "basename": "Forget and Remember",
+            "basename": "Colorsmoke EP",
             "artist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": null,
-                "basename": "Comfort Fit"
+                "id": "2",
+                "name": "Synthetic",
+                "prefix": "",
+                "basename": "Synthetic"
             },
             "artists": [
                 {
-                    "id": "36",
-                    "name": "Comfort Fit",
-                    "prefix": null,
-                    "basename": "Comfort Fit"
+                    "id": "2",
+                    "name": "Synthetic",
+                    "prefix": "",
+                    "basename": "Synthetic"
                 }
             ],
             "songartists": [
                 {
-                    "id": "36",
-                    "name": "Comfort Fit",
-                    "prefix": null,
-                    "basename": "Comfort Fit"
+                    "id": "2",
+                    "name": "Synthetic",
+                    "prefix": "",
+                    "basename": "Synthetic"
                 }
             ],
-            "time": 4248,
-            "year": 2005,
+            "time": 4928,
+            "year": 2007,
             "tracks": [],
-            "songcount": 20,
+            "songcount": 14,
             "diskcount": 1,
-            "type": "album",
+            "type": null,
             "genre": [
                 {
-                    "id": "8",
-                    "name": "Hip-Hop"
+                    "id": "1",
+                    "name": "Electronic"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
-            "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a"
+            "flag": true,
+            "rating": 5,
+            "averagerating": 3,
+            "mbid": null,
+            "mbid_group": null,
+            "addition_time": 1675665915,
+            "playcount": 8,
+            "skipcount": 0,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ]
 }

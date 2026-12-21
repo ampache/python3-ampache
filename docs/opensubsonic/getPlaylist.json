@@ -3,7 +3,7 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "playlist": {
             "id": "pl-65",
@@ -15,7 +15,7 @@
             "created": "2025-06-30T06:42:39+00:00",
             "changed": "2025-06-30T06:42:39+00:00",
             "readonly": true,
-            "validUntil": "2026-07-20T09:39:19+00:00",
+            "validUntil": "2026-12-21T06:38:09+00:00",
             "entry": [
                 {
                     "id": "so-90",
@@ -30,11 +30,9 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 47,
-                    "bitRate": 187,
-                    "userRating": 5,
-                    "playCount": 1,
+                    "bitRate": 192,
+                    "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
-                    "starred": "2026-07-10T00:40:36Z",
                     "track": 1,
                     "genre": "Electronica,Dance",
                     "genres": [
@@ -61,7 +59,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -3.05,
+                        "trackPeak": 0.933
+                    }
                 },
                 {
                     "id": "so-95",
@@ -76,9 +94,10 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 327,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "userRating": 5,
                     "playCount": 1,
+                    "played": "2025-07-01T04:07:00Z",
                     "created": "2021-02-23T04:24:51Z",
                     "track": 2,
                     "genre": "Electronica,Dance",
@@ -106,7 +125,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -1.53,
+                        "trackPeak": 1
+                    }
                 },
                 {
                     "id": "so-93",
@@ -121,8 +160,9 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 641,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "playCount": 4,
+                    "played": "2021-08-02T23:55:23Z",
                     "created": "2021-02-23T04:24:51Z",
                     "track": 3,
                     "genre": "Electronica,Dance",
@@ -150,7 +190,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 1.53,
+                        "trackPeak": 0.989
+                    }
                 },
                 {
                     "id": "so-85",
@@ -165,7 +225,7 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 413,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 4,
@@ -194,7 +254,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0.94,
+                        "trackPeak": 0.989
+                    }
                 },
                 {
                     "id": "so-86",
@@ -209,9 +289,10 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 330,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "userRating": 5,
                     "playCount": 1,
+                    "played": "2025-07-01T03:58:45Z",
                     "created": "2021-02-23T04:24:51Z",
                     "track": 5,
                     "genre": "Electronica,Dance",
@@ -239,7 +320,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -0.35,
+                        "trackPeak": 0.955
+                    }
                 },
                 {
                     "id": "so-87",
@@ -254,9 +355,10 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 319,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "userRating": 5,
                     "playCount": 2,
+                    "played": "2025-07-01T03:39:40Z",
                     "created": "2021-02-23T04:24:51Z",
                     "track": 6,
                     "genre": "Electronica,Dance",
@@ -284,7 +386,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -1.44,
+                        "trackPeak": 1
+                    }
                 },
                 {
                     "id": "so-94",
@@ -299,9 +421,10 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 279,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "userRating": 5,
                     "playCount": 1,
+                    "played": "2025-07-01T04:04:58Z",
                     "created": "2021-02-23T04:24:51Z",
                     "track": 7,
                     "genre": "Electronica,Dance",
@@ -329,7 +452,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -3.8,
+                        "trackPeak": 0.966
+                    }
                 },
                 {
                     "id": "so-92",
@@ -344,7 +487,7 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 544,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 8,
@@ -373,7 +516,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -2.38,
+                        "trackPeak": 0.989
+                    }
                 },
                 {
                     "id": "so-91",
@@ -388,7 +551,7 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 294,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 9,
@@ -417,7 +580,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -2.97,
+                        "trackPeak": 1
+                    }
                 },
                 {
                     "id": "so-88",
@@ -432,11 +615,9 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 601,
-                    "bitRate": 187,
-                    "userRating": 5,
-                    "playCount": 1,
+                    "bitRate": 192,
+                    "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
-                    "starred": "2026-07-10T00:29:14Z",
                     "track": 10,
                     "genre": "Electronica,Dance",
                     "genres": [
@@ -463,7 +644,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -1.28,
+                        "trackPeak": 1
+                    }
                 },
                 {
                     "id": "so-89",
@@ -478,7 +679,7 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 628,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 11,
@@ -507,7 +708,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 2.66,
+                        "trackPeak": 0.989
+                    }
                 }
             ]
         }

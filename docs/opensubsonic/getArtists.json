@@ -3,7 +3,7 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "artists": {
             "ignoredArticles": "The An A Die Das Ein Eine Les Le La",
@@ -15,25 +15,39 @@
                             "id": "ar-16",
                             "name": "CARN\u00daN",
                             "coverArt": "ar-16",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-27",
                             "name": "Chi.Otic",
                             "coverArt": "ar-27",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-34",
                             "name": "Comedown Kid",
                             "coverArt": "ar-34",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-36",
                             "name": "Comfort Fit",
                             "coverArt": "ar-36",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -44,7 +58,11 @@
                             "id": "ar-13",
                             "name": "IOK-1",
                             "coverArt": "ar-13",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -55,13 +73,19 @@
                             "id": "ar-23",
                             "name": "Manic Notion",
                             "coverArt": "ar-23",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-33",
                             "name": "MxBxCx",
                             "coverArt": "ar-33",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -71,7 +95,12 @@
                         {
                             "id": "ar-14",
                             "name": "Nofi/found.",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "userRating": 2,
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -82,7 +111,10 @@
                             "id": "ar-20",
                             "name": "R/B",
                             "coverArt": "ar-20",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -93,26 +125,42 @@
                             "id": "ar-32",
                             "name": "Shorty Mac",
                             "coverArt": "ar-32",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-26",
                             "name": "Stress Builds Character",
                             "coverArt": "ar-26",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-11",
                             "name": "structura",
                             "coverArt": "ar-11",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "userRating": 4,
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-2",
                             "name": "Synthetic",
                             "coverArt": "ar-2",
                             "albumCount": 1,
-                            "starred": "2021-02-22T05:54:18Z"
+                            "userRating": 5,
+                            "starred": "2021-02-22T05:54:18Z",
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -123,13 +171,19 @@
                             "id": "ar-35",
                             "name": "Tip-C",
                             "coverArt": "ar-35",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         },
                         {
                             "id": "ar-21",
                             "name": "Tip-C (featuring Mike Beers)",
                             "coverArt": "ar-21",
-                            "albumCount": 0
+                            "albumCount": 0,
+                            "roles": [
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -140,7 +194,10 @@
                             "id": "ar-19",
                             "name": "Various Artists",
                             "coverArt": "ar-19",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "roles": [
+                                "albumartist"
+                            ]
                         }
                     ]
                 },
@@ -151,7 +208,12 @@
                             "id": "ar-15",
                             "name": "Warfare 3.0",
                             "coverArt": "ar-15",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "userRating": 3,
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         }
                     ]
                 },
@@ -162,7 +224,12 @@
                             "id": "ar-12",
                             "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
                             "coverArt": "ar-12",
-                            "albumCount": 1
+                            "albumCount": 1,
+                            "userRating": 1,
+                            "roles": [
+                                "albumartist",
+                                "artist"
+                            ]
                         }
                     ]
                 }

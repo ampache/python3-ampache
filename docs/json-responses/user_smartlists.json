@@ -1,6 +1,6 @@
 {
-    "total_count": 1,
-    "md5": "288d9a16e898c6eae1a0a155a64dcc9e",
+    "total_count": 3,
+    "md5": "4568b4c071ef53349ad0ddfd0c7e88bc",
     "playlist": [
         {
             "id": "smart_22",
@@ -10,9 +10,9 @@
                 "id": "4",
                 "username": "user"
             },
-            "items": 31,
+            "items": 26,
             "type": "public",
-            "art": "https:\/\/music.com.au\/image.php?object_id=22&object_type=search&name=art.jpg",
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
             "has_access": true,
             "has_collaborate": true,
             "has_art": false,
@@ -20,8 +20,53 @@
             "rating": null,
             "averagerating": null,
             "md5": null,
+            "creation_date": 1670202706,
             "last_update": 0,
-            "time": 11292
+            "time": 8711
+        },
+        {
+            "id": "smart_100",
+            "name": "ZZZ_DELETE_ME_TEST_SMARTLIST_json",
+            "owner": "user",
+            "user": {
+                "id": "4",
+                "username": "user"
+            },
+            "items": 0,
+            "type": "public",
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_access": true,
+            "has_collaborate": true,
+            "has_art": false,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "md5": null,
+            "creation_date": 1670202706,
+            "last_update": 0,
+            "time": 0
+        },
+        {
+            "id": "smart_101",
+            "name": "ZZZ_DELETE_ME_TEST_SMARTLIST_xml",
+            "owner": "user",
+            "user": {
+                "id": "4",
+                "username": "user"
+            },
+            "items": 0,
+            "type": "public",
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_access": true,
+            "has_collaborate": true,
+            "has_art": false,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "md5": null,
+            "creation_date": 1670202706,
+            "last_update": 0,
+            "time": 0
         }
     ]
 }

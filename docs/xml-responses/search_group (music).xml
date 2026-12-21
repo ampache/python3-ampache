@@ -56,6 +56,27 @@
       <prefix><![CDATA[]]></prefix>
       <basename><![CDATA[Stress Builds Character]]></basename>
     </artist>
+    <song id="201">
+      <title><![CDATA[ZZZ_DELETE_ME_TEST_SONG_xml]]></title>
+      <name><![CDATA[ZZZ_DELETE_ME_TEST_SONG_xml]]></name>
+      <artist id="2">
+        <name><![CDATA[Synthetic]]></name>
+        <prefix><![CDATA[]]></prefix>
+        <basename><![CDATA[Synthetic]]></basename>
+      </artist>
+      <album id="2">
+        <name><![CDATA[Colorsmoke EP]]></name>
+        <prefix><![CDATA[]]></prefix>
+        <basename><![CDATA[Colorsmoke EP]]></basename>
+      </album>
+      <albumartist id="2">
+        <name><![CDATA[Synthetic]]></name>
+        <prefix><![CDATA[]]></prefix>
+        <basename><![CDATA[Synthetic]]></basename>
+      </albumartist>
+      <disk><![CDATA[1]]></disk>
+      <track>99</track>
+    </song>
     <song id="100">
       <title><![CDATA[The Prophecies Of The Horned One]]></title>
       <name><![CDATA[The Prophecies Of The Horned One]]></name>
@@ -118,27 +139,6 @@
       </albumartist>
       <disk><![CDATA[1]]></disk>
       <track>6</track>
-    </song>
-    <song id="103">
-      <title><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></title>
-      <name><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></name>
-      <artist id="16">
-        <name><![CDATA[CARNÚN]]></name>
-        <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[CARNÚN]]></basename>
-      </artist>
-      <album id="10">
-        <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
-        <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-      </album>
-      <albumartist id="16">
-        <name><![CDATA[CARNÚN]]></name>
-        <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[CARNÚN]]></basename>
-      </albumartist>
-      <disk><![CDATA[1]]></disk>
-      <track>7</track>
     </song>
   </search>
 </root>

@@ -101,6 +101,16 @@
             "title": "Song Data"
         },
         {
+            "name": "bpm",
+            "label": "BPM",
+            "type": "numeric",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Song Data"
+        },
+        {
             "name": "label",
             "label": "Label",
             "type": "text",
@@ -307,7 +317,16 @@
                 {
                     "2": "admin",
                     "3": "demo",
-                    "4": "user"
+                    "4": "user",
+                    "10": "generic",
+                    "110": "probe",
+                    "111": "vguest",
+                    "112": "vuser",
+                    "113": "vcm",
+                    "114": "vmanager",
+                    "115": "guest",
+                    "116": "content",
+                    "117": "catmanager"
                 }
             ],
             "title": "Ratings"
@@ -321,7 +340,16 @@
                 {
                     "2": "admin",
                     "3": "demo",
-                    "4": "user"
+                    "4": "user",
+                    "10": "generic",
+                    "110": "probe",
+                    "111": "vguest",
+                    "112": "vuser",
+                    "113": "vcm",
+                    "114": "vmanager",
+                    "115": "guest",
+                    "116": "content",
+                    "117": "catmanager"
                 }
             ],
             "title": "Ratings"
@@ -335,7 +363,16 @@
                 {
                     "2": "admin",
                     "3": "demo",
-                    "4": "user"
+                    "4": "user",
+                    "10": "generic",
+                    "110": "probe",
+                    "111": "vguest",
+                    "112": "vuser",
+                    "113": "vcm",
+                    "114": "vmanager",
+                    "115": "guest",
+                    "116": "content",
+                    "117": "catmanager"
                 }
             ],
             "title": "Ratings"
@@ -403,6 +440,66 @@
         {
             "name": "last_play_or_skip",
             "label": "My Last Play or Skip",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_album",
+            "label": "My Last Play (Album)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_skip_album",
+            "label": "My Last Skip (Album)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_or_skip_album",
+            "label": "My Last Play or Skip (Album)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_artist",
+            "label": "My Last Play (Artist)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_skip_artist",
+            "label": "My Last Skip (Artist)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_or_skip_artist",
+            "label": "My Last Play or Skip (Artist)",
             "type": "days",
             "widget": [
                 "input",
@@ -501,6 +598,16 @@
             "title": "Genre"
         },
         {
+            "name": "mood",
+            "label": "Mood",
+            "type": "text",
+            "widget": [
+                "input",
+                "text"
+            ],
+            "title": "Genre"
+        },
+        {
             "name": "album_genre",
             "label": "Album Genre",
             "type": "text",
@@ -532,7 +639,7 @@
         },
         {
             "name": "genre_count_song",
-            "label": "Song Count",
+            "label": "Song Count (Genre)",
             "type": "numeric",
             "widget": [
                 "input",
@@ -542,7 +649,7 @@
         },
         {
             "name": "genre_count_album",
-            "label": "Album Count",
+            "label": "Album Count (Genre)",
             "type": "numeric",
             "widget": [
                 "input",
@@ -552,7 +659,7 @@
         },
         {
             "name": "genre_count_artist",
-            "label": "Artist Count",
+            "label": "Artist Count (Genre)",
             "type": "numeric",
             "widget": [
                 "input",
@@ -599,7 +706,9 @@
                     "16": "Song 4* (System)",
                     "15": "Song 5* (System)",
                     "20": "Unplayed by me (demo)",
-                    "22": "user - 07\/18\/2024 11:54:12"
+                    "22": "user - 07\/18\/2024 11:54:12",
+                    "100": "ZZZ_DELETE_ME_TEST_SMARTLIST_json",
+                    "101": "ZZZ_DELETE_ME_TEST_SMARTLIST_xml"
                 }
             ],
             "title": "Playlists"
@@ -657,7 +766,7 @@
             "type": "date",
             "widget": [
                 "input",
-                "datetime-local"
+                "date"
             ],
             "title": "File Data"
         },
@@ -667,7 +776,17 @@
             "type": "date",
             "widget": [
                 "input",
-                "datetime-local"
+                "date"
+            ],
+            "title": "File Data"
+        },
+        {
+            "name": "enabled",
+            "label": "Enabled",
+            "type": "boolean",
+            "widget": [
+                "input",
+                "hidden"
             ],
             "title": "File Data"
         },
@@ -817,7 +936,7 @@
                 "input",
                 "text"
             ],
-            "title": "Musicbrainz"
+            "title": "MusicBrainz"
         },
         {
             "name": "mbid_album",
@@ -827,7 +946,7 @@
                 "input",
                 "text"
             ],
-            "title": "Musicbrainz"
+            "title": "MusicBrainz"
         },
         {
             "name": "mbid_artist",
@@ -837,7 +956,7 @@
                 "input",
                 "text"
             ],
-            "title": "Musicbrainz"
+            "title": "MusicBrainz"
         }
     ]
 }

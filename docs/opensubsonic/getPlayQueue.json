@@ -3,7 +3,7 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "playQueue": {
             "current": "so-56",
@@ -25,9 +25,10 @@
                     "artist": "Synthetic",
                     "coverArt": "al-2",
                     "duration": 500,
-                    "bitRate": 62,
+                    "bitRate": 64,
                     "userRating": 5,
                     "playCount": 2,
+                    "played": "2025-07-01T04:23:46Z",
                     "created": "2021-02-23T04:24:48Z",
                     "track": 1,
                     "year": 2007,
@@ -53,7 +54,20 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "moods": [
+                        "Energetic"
+                    ],
+                    "replayGain": {
+                        "trackGain": -5.11,
+                        "trackPeak": 1
+                    }
                 }
             ]
         }

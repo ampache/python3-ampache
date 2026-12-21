@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.0.0" openSubsonic="1">
+<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
   <artistInfo>
-    <biography>Comfort Fit’s(Boris Mezga) versatile influences range from early detroit techno and minimal electronica to jazz, broken beats and hip-hop. This makes it easy for him to invisibly switch between musical styles within a fingersnap, taking the listener onto long and exciting journies.
-
-Wisely using music codes of genres such as hip-hop, dubstep and techno as a mere comic template, Comfort Fit has inspired hip-hop and techno artists around the world with his heavy beat techniques.</biography>
-    <musicBrainzId>e6e2b787-0b4c-4267-8161-310399b101a5</musicBrainzId>
-    <smallImageUrl/>
-    <mediumImageUrl/>
-    <largeImageUrl/>
+    <musicBrainzId>1</musicBrainzId>
+    <smallImageUrl>https://music.com.au/image.php?object_id=2&amp;object_type=artist&amp;id=256&amp;name=art.jpg</smallImageUrl>
+    <mediumImageUrl>https://music.com.au/image.php?object_id=2&amp;object_type=artist&amp;id=256&amp;name=art.jpg</mediumImageUrl>
+    <largeImageUrl>https://music.com.au/image.php?object_id=2&amp;object_type=artist&amp;id=256&amp;name=art.jpg</largeImageUrl>
   </artistInfo>
 </subsonic-response>

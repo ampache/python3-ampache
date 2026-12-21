@@ -1,247 +1,121 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>9</total_count>
-  <md5>d63aca0b7e6237c7964320bd7fc95644</md5>
-  <album id="7">
-    <name><![CDATA[Sensorisk Deprivation]]></name>
+  <total_count>1</total_count>
+  <md5>b4b17768ecd6a3369b716a0ce3abb8f6</md5>
+  <album id="9">
+    <name><![CDATA[Creeping Lawler 2]]></name>
     <prefix><![CDATA[]]></prefix>
-    <basename><![CDATA[Sensorisk Deprivation]]></basename>
-    <artist id="13">
-      <name><![CDATA[IOK-1]]></name>
+    <basename><![CDATA[Creeping Lawler 2]]></basename>
+    <artist id="15">
+      <name><![CDATA[Warfare 3.0]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[Warfare 3.0]]></basename>
     </artist>
-    <songartist id="13">
-      <name><![CDATA[IOK-1]]></name>
+    <songartist id="15">
+      <name><![CDATA[Warfare 3.0]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[Warfare 3.0]]></basename>
     </songartist>
-    <time>3428</time>
-    <year>2011</year>
+    <time>592</time>
+    <year>0</year>
     <tracks>
-      <song id="83">
-        <name><![CDATA[Sensorisk Deprivation]]></name>
-        <title><![CDATA[Sensorisk Deprivation]]></title>
-        <artist id="13">
-          <name><![CDATA[IOK-1]]></name>
+      <song id="96">
+        <name><![CDATA[Creeping Lawler 2]]></name>
+        <title><![CDATA[Creeping Lawler 2]]></title>
+        <artist id="15">
+          <name><![CDATA[Warfare 3.0]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
+          <basename><![CDATA[Warfare 3.0]]></basename>
         </artist>
-        <album id="7">
-          <name><![CDATA[Sensorisk Deprivation]]></name>
+        <album id="9">
+          <name><![CDATA[Creeping Lawler 2]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Sensorisk Deprivation]]></basename>
+          <basename><![CDATA[Creeping Lawler 2]]></basename>
         </album>
-        <albumartist id="13">
-          <name><![CDATA[IOK-1]]></name>
+        <albumartist id="15">
+          <name><![CDATA[Warfare 3.0]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
+          <basename><![CDATA[Warfare 3.0]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
         <track>1</track>
-        <genre id="4">
-          <name><![CDATA[Dark Ambient]]></name>
-        </genre>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/01_-_IOK-1_-_Sensorisk_Deprivation.flac]]></filename>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.wav]]></filename>
         <playlisttrack>1</playlisttrack>
-        <time>818</time>
-        <year>2011</year>
-        <format>flac</format>
+        <time>296</time>
+        <year>0</year>
+        <format>wav</format>
         <stream_format>mp3</stream_format>
-        <bitrate>385823</bitrate>
+        <bitrate>1411200</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[audio/flac]]></mime>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/wav]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=83&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Sensorisk%20Deprivation.mp3]]></url>
-        <size>39473388</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=96&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Warfare%203.0%20-%20Creeping%20Lawler%202.mp3]]></url>
+        <size>52345628</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=7&object_type=album&id=431&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=9&object_type=album&id=23&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
-        <rating/>
+        <rating>5</rating>
         <averagerating/>
-        <playcount>13</playcount>
+        <playcount>4</playcount>
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
+        <comment><![CDATA[]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>1.11</replaygain_track_gain>
-        <replaygain_track_peak>0.977</replaygain_track_peak>
+        <replaygain_track_gain>-4.31</replaygain_track_gain>
+        <replaygain_track_peak>0.989</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
+        <addition_time>1675665915</addition_time>
+        <update_time>1617162550</update_time>
+        <skipcount>0</skipcount>
       </song>
-      <song id="82">
-        <name><![CDATA[Vanvett]]></name>
-        <title><![CDATA[Vanvett]]></title>
-        <artist id="13">
-          <name><![CDATA[IOK-1]]></name>
+      <song id="97">
+        <name><![CDATA[Creeping Lawler 2]]></name>
+        <title><![CDATA[Creeping Lawler 2]]></title>
+        <artist id="15">
+          <name><![CDATA[Warfare 3.0]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
+          <basename><![CDATA[Warfare 3.0]]></basename>
         </artist>
-        <album id="7">
-          <name><![CDATA[Sensorisk Deprivation]]></name>
+        <album id="9">
+          <name><![CDATA[Creeping Lawler 2]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Sensorisk Deprivation]]></basename>
+          <basename><![CDATA[Creeping Lawler 2]]></basename>
         </album>
-        <albumartist id="13">
-          <name><![CDATA[IOK-1]]></name>
+        <albumartist id="15">
+          <name><![CDATA[Warfare 3.0]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
+          <basename><![CDATA[Warfare 3.0]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
-        <track>2</track>
-        <genre id="4">
-          <name><![CDATA[Dark Ambient]]></name>
-        </genre>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/02_-_IOK-1_-_Vanvett.flac]]></filename>
+        <track>1</track>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.mp3]]></filename>
         <playlisttrack>2</playlisttrack>
-        <time>825</time>
-        <year>2011</year>
-        <format>flac</format>
+        <time>296</time>
+        <year>0</year>
+        <format>mp3</format>
         <stream_format>mp3</stream_format>
-        <bitrate>371855</bitrate>
+        <bitrate>177349</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
         <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[audio/flac]]></mime>
+        <mime><![CDATA[audio/mpeg]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=82&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Vanvett.mp3]]></url>
-        <size>38389422</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=97&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Warfare%203.0%20-%20Creeping%20Lawler%202.mp3]]></url>
+        <size>6652448</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=7&object_type=album&id=431&name=art.jpg]]></art>
-        <has_art>1</has_art>
-        <flag>1</flag>
-        <rating>5</rating>
-        <averagerating/>
-        <playcount>1</playcount>
-        <catalog>1</catalog>
-        <composer><![CDATA[]]></composer>
-        <channels>2</channels>
-        <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
-        <license><![CDATA[]]></license>
-        <publisher><![CDATA[archive.org]]></publisher>
-        <language/>
-        <lyrics><![CDATA[]]></lyrics>
-        <replaygain_album_gain/>
-        <replaygain_album_peak/>
-        <replaygain_track_gain>-2.57</replaygain_track_gain>
-        <replaygain_track_peak>0.977</replaygain_track_peak>
-        <r128_album_gain/>
-        <r128_track_gain/>
-      </song>
-      <song id="81">
-        <name><![CDATA[Galenskap]]></name>
-        <title><![CDATA[Galenskap]]></title>
-        <artist id="13">
-          <name><![CDATA[IOK-1]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
-        </artist>
-        <album id="7">
-          <name><![CDATA[Sensorisk Deprivation]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Sensorisk Deprivation]]></basename>
-        </album>
-        <albumartist id="13">
-          <name><![CDATA[IOK-1]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
-        </albumartist>
-        <disk><![CDATA[1]]></disk>
-        <disksubtitle><![CDATA[]]></disksubtitle>
-        <track>3</track>
-        <genre id="4">
-          <name><![CDATA[Dark Ambient]]></name>
-        </genre>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/03_-_IOK-1_-_Galenskap.flac]]></filename>
-        <playlisttrack>3</playlisttrack>
-        <time>998</time>
-        <year>2011</year>
-        <format>flac</format>
-        <stream_format>mp3</stream_format>
-        <bitrate>389683</bitrate>
-        <stream_bitrate>32000</stream_bitrate>
-        <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[audio/flac]]></mime>
-        <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=81&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Galenskap.mp3]]></url>
-        <size>48633049</size>
-        <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=7&object_type=album&id=431&name=art.jpg]]></art>
-        <has_art>1</has_art>
-        <flag>1</flag>
-        <rating>5</rating>
-        <averagerating/>
-        <playcount>1</playcount>
-        <catalog>1</catalog>
-        <composer><![CDATA[]]></composer>
-        <channels>2</channels>
-        <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
-        <license><![CDATA[]]></license>
-        <publisher><![CDATA[archive.org]]></publisher>
-        <language/>
-        <lyrics><![CDATA[]]></lyrics>
-        <replaygain_album_gain/>
-        <replaygain_album_peak/>
-        <replaygain_track_gain>-5.33</replaygain_track_gain>
-        <replaygain_track_peak>0.977</replaygain_track_peak>
-        <r128_album_gain/>
-        <r128_track_gain/>
-      </song>
-      <song id="84">
-        <name><![CDATA[Vansinne]]></name>
-        <title><![CDATA[Vansinne]]></title>
-        <artist id="13">
-          <name><![CDATA[IOK-1]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
-        </artist>
-        <album id="7">
-          <name><![CDATA[Sensorisk Deprivation]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Sensorisk Deprivation]]></basename>
-        </album>
-        <albumartist id="13">
-          <name><![CDATA[IOK-1]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[IOK-1]]></basename>
-        </albumartist>
-        <disk><![CDATA[1]]></disk>
-        <disksubtitle><![CDATA[]]></disksubtitle>
-        <track>4</track>
-        <genre id="4">
-          <name><![CDATA[Dark Ambient]]></name>
-        </genre>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/04_-_IOK-1_-_Vansinne.flac]]></filename>
-        <playlisttrack>4</playlisttrack>
-        <time>787</time>
-        <year>2011</year>
-        <format>flac</format>
-        <stream_format>mp3</stream_format>
-        <bitrate>713176</bitrate>
-        <stream_bitrate>32000</stream_bitrate>
-        <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[audio/flac]]></mime>
-        <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=84&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Vansinne.mp3]]></url>
-        <size>70182824</size>
-        <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=7&object_type=album&id=431&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=9&object_type=album&id=23&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating/>
@@ -250,32 +124,39 @@ Catalogue # DNA 119]]></comment>
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
+        <comment><![CDATA[https://archive.org/details/Creeping_Lawler_2]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>-5.35</replaygain_track_gain>
-        <replaygain_track_peak>0.7</replaygain_track_peak>
+        <replaygain_track_gain>-4.32</replaygain_track_gain>
+        <replaygain_track_peak>0.977</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
+        <addition_time>1675665915</addition_time>
+        <update_time>1617162550</update_time>
+        <skipcount>0</skipcount>
       </song>
     </tracks>
-    <songcount>4</songcount>
+    <songcount>2</songcount>
     <diskcount>1</diskcount>
     <type/>
-    <genre id="4">
-      <name><![CDATA[Dark Ambient]]></name>
-    </genre>
-    <art><![CDATA[https://music.com.au/image.php?object_id=7&object_type=album&id=431&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=9&object_type=album&id=23&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
-    <rating/>
+    <rating>3</rating>
     <averagerating/>
     <mbid><![CDATA[]]></mbid>
     <mbid_group><![CDATA[]]></mbid_group>
+    <addition_time>1675665915</addition_time>
+    <playcount>4</playcount>
+    <skipcount>0</skipcount>
+    <original_year>0</original_year>
+    <release_status><![CDATA[]]></release_status>
+    <barcode><![CDATA[]]></barcode>
+    <catalog_number><![CDATA[]]></catalog_number>
+    <version><![CDATA[]]></version>
   </album>
 </root>

@@ -247,7 +247,16 @@
                 {
                     "2": "admin",
                     "3": "demo",
-                    "4": "user"
+                    "4": "user",
+                    "10": "generic",
+                    "110": "probe",
+                    "111": "vguest",
+                    "112": "vuser",
+                    "113": "vcm",
+                    "114": "vmanager",
+                    "115": "guest",
+                    "116": "content",
+                    "117": "catmanager"
                 }
             ],
             "title": "Ratings"
@@ -305,6 +314,66 @@
         {
             "name": "last_play_or_skip",
             "label": "My Last Play or Skip",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_song",
+            "label": "My Last Play (Song)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_skip_song",
+            "label": "My Last Skip (Song)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_or_skip_song",
+            "label": "My Last Play or Skip (Song)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_album",
+            "label": "My Last Play (Album)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_skip_album",
+            "label": "My Last Skip (Album)",
+            "type": "days",
+            "widget": [
+                "input",
+                "number"
+            ],
+            "title": "Play History"
+        },
+        {
+            "name": "last_play_or_skip_album",
+            "label": "My Last Play or Skip (Album)",
             "type": "days",
             "widget": [
                 "input",
@@ -383,6 +452,16 @@
             "title": "Genre"
         },
         {
+            "name": "mood",
+            "label": "Mood",
+            "type": "text",
+            "widget": [
+                "input",
+                "text"
+            ],
+            "title": "Genre"
+        },
+        {
             "name": "song_genre",
             "label": "Song Genre",
             "type": "text",
@@ -404,7 +483,7 @@
         },
         {
             "name": "genre_count_song",
-            "label": "Song Count",
+            "label": "Song Count (Genre)",
             "type": "numeric",
             "widget": [
                 "input",
@@ -414,7 +493,7 @@
         },
         {
             "name": "genre_count_album",
-            "label": "Album Count",
+            "label": "Album Count (Genre)",
             "type": "numeric",
             "widget": [
                 "input",
@@ -424,7 +503,7 @@
         },
         {
             "name": "genre_count_artist",
-            "label": "Artist Count",
+            "label": "Artist Count (Genre)",
             "type": "numeric",
             "widget": [
                 "input",
@@ -470,6 +549,16 @@
         {
             "name": "has_image",
             "label": "Local Image",
+            "type": "boolean",
+            "widget": [
+                "input",
+                "hidden"
+            ],
+            "title": "File Data"
+        },
+        {
+            "name": "enabled",
+            "label": "Enabled",
             "type": "boolean",
             "widget": [
                 "input",
@@ -548,7 +637,7 @@
                 "input",
                 "text"
             ],
-            "title": "Musicbrainz"
+            "title": "MusicBrainz"
         },
         {
             "name": "mbid_album",
@@ -558,7 +647,7 @@
                 "input",
                 "text"
             ],
-            "title": "Musicbrainz"
+            "title": "MusicBrainz"
         },
         {
             "name": "mbid_song",
@@ -568,7 +657,7 @@
                 "input",
                 "text"
             ],
-            "title": "Musicbrainz"
+            "title": "MusicBrainz"
         }
     ]
 }

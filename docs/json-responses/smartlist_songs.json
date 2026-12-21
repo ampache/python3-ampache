@@ -1,6 +1,6 @@
 {
-    "total_count": 31,
-    "md5": "1884e2cec15344c55f61d1f389d366c0",
+    "total_count": 26,
+    "md5": "8a00bb31e976d6af6d11cd85b147e919",
     "song": [
         {
             "id": "104",
@@ -9,14 +9,14 @@
             "artist": {
                 "id": "16",
                 "name": "CARN\u00daN",
-                "prefix": null,
+                "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "artists": [
                 {
                     "id": "16",
                     "name": "CARN\u00daN",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "CARN\u00daN"
                 }
             ],
@@ -29,7 +29,7 @@
             "albumartist": {
                 "id": "16",
                 "name": "CARN\u00daN",
-                "prefix": null,
+                "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "disk": 1,
@@ -70,7 +70,10 @@
             "replaygain_track_gain": -11.26,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
+            "skipcount": 0
         },
         {
             "id": "99",
@@ -79,14 +82,14 @@
             "artist": {
                 "id": "16",
                 "name": "CARN\u00daN",
-                "prefix": null,
+                "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "artists": [
                 {
                     "id": "16",
                     "name": "CARN\u00daN",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "CARN\u00daN"
                 }
             ],
@@ -99,7 +102,7 @@
             "albumartist": {
                 "id": "16",
                 "name": "CARN\u00daN",
-                "prefix": null,
+                "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "disk": 1,
@@ -140,7 +143,10 @@
             "replaygain_track_gain": -12.66,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
+            "skipcount": 0
         },
         {
             "id": "101",
@@ -149,14 +155,14 @@
             "artist": {
                 "id": "16",
                 "name": "CARN\u00daN",
-                "prefix": null,
+                "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "artists": [
                 {
                     "id": "16",
                     "name": "CARN\u00daN",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "CARN\u00daN"
                 }
             ],
@@ -169,7 +175,7 @@
             "albumartist": {
                 "id": "16",
                 "name": "CARN\u00daN",
-                "prefix": null,
+                "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "disk": 1,
@@ -210,236 +216,10 @@
             "replaygain_track_gain": -9.56,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "82",
-            "title": "Vanvett",
-            "name": "Vanvett",
-            "artist": {
-                "id": "13",
-                "name": "IOK-1",
-                "prefix": null,
-                "basename": "IOK-1"
-            },
-            "artists": [
-                {
-                    "id": "13",
-                    "name": "IOK-1",
-                    "prefix": null,
-                    "basename": "IOK-1"
-                }
-            ],
-            "album": {
-                "id": "7",
-                "name": "Sensorisk Deprivation",
-                "prefix": null,
-                "basename": "Sensorisk Deprivation"
-            },
-            "albumartist": {
-                "id": "13",
-                "name": "IOK-1",
-                "prefix": null,
-                "basename": "IOK-1"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 2,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/02_-_IOK-1_-_Vanvett.flac",
-            "genre": [
-                {
-                    "id": "4",
-                    "name": "Dark Ambient"
-                }
-            ],
-            "playlisttrack": 4,
-            "time": 825,
-            "year": 2011,
-            "format": "flac",
-            "stream_format": "mp3",
-            "bitrate": 371855,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=82&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Vanvett.mp3",
-            "size": 38389422,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=431&name=art.jpg",
-            "has_art": true,
-            "flag": true,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 1,
-            "catalog": 1,
-            "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": -2.57,
-            "replaygain_track_peak": 0.977,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "81",
-            "title": "Galenskap",
-            "name": "Galenskap",
-            "artist": {
-                "id": "13",
-                "name": "IOK-1",
-                "prefix": null,
-                "basename": "IOK-1"
-            },
-            "artists": [
-                {
-                    "id": "13",
-                    "name": "IOK-1",
-                    "prefix": null,
-                    "basename": "IOK-1"
-                }
-            ],
-            "album": {
-                "id": "7",
-                "name": "Sensorisk Deprivation",
-                "prefix": null,
-                "basename": "Sensorisk Deprivation"
-            },
-            "albumartist": {
-                "id": "13",
-                "name": "IOK-1",
-                "prefix": null,
-                "basename": "IOK-1"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 3,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/03_-_IOK-1_-_Galenskap.flac",
-            "genre": [
-                {
-                    "id": "4",
-                    "name": "Dark Ambient"
-                }
-            ],
-            "playlisttrack": 5,
-            "time": 998,
-            "year": 2011,
-            "format": "flac",
-            "stream_format": "mp3",
-            "bitrate": 389683,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=81&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Galenskap.mp3",
-            "size": 48633049,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=431&name=art.jpg",
-            "has_art": true,
-            "flag": true,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 1,
-            "catalog": 1,
-            "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": -5.33,
-            "replaygain_track_peak": 0.977,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "90",
-            "title": "Invo",
-            "name": "Invo",
-            "artist": {
-                "id": "14",
-                "name": "Nofi\/found.",
-                "prefix": null,
-                "basename": "Nofi\/found."
-            },
-            "artists": [
-                {
-                    "id": "14",
-                    "name": "Nofi\/found.",
-                    "prefix": null,
-                    "basename": "Nofi\/found."
-                }
-            ],
-            "album": {
-                "id": "8",
-                "name": "Nofi Devices",
-                "prefix": null,
-                "basename": "Nofi Devices"
-            },
-            "albumartist": {
-                "id": "14",
-                "name": "Nofi\/found.",
-                "prefix": null,
-                "basename": "Nofi\/found."
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/01_Invo.mp3",
-            "genre": [
-                {
-                    "id": "5",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "6",
-                    "name": "Dance"
-                }
-            ],
-            "playlisttrack": 6,
-            "time": 47,
-            "year": 0,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=90&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Invo.mp3",
-            "size": 1140815,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
-            "has_art": true,
-            "flag": true,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 1,
-            "catalog": 1,
-            "composer": "Jeffrey Melton",
-            "channels": 2,
-            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": -3.05,
-            "replaygain_track_peak": 0.933,
-            "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
+            "skipcount": 0
         },
         {
             "id": "95",
@@ -448,14 +228,14 @@
             "artist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
                     "id": "14",
                     "name": "Nofi\/found.",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
@@ -468,7 +248,7 @@
             "albumartist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
@@ -485,7 +265,7 @@
                     "name": "Dance"
                 }
             ],
-            "playlisttrack": 7,
+            "playlisttrack": 4,
             "time": 327,
             "year": 0,
             "format": "mp3",
@@ -499,7 +279,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=95&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Spirus%20Falls.mp3",
             "size": 7875775,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -518,7 +298,10 @@
             "replaygain_track_gain": -1.53,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162549,
+            "skipcount": 0
         },
         {
             "id": "86",
@@ -527,14 +310,14 @@
             "artist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
                     "id": "14",
                     "name": "Nofi\/found.",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
@@ -547,7 +330,7 @@
             "albumartist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
@@ -564,7 +347,7 @@
                     "name": "Dance"
                 }
             ],
-            "playlisttrack": 8,
+            "playlisttrack": 5,
             "time": 330,
             "year": 0,
             "format": "mp3",
@@ -578,7 +361,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=86&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Caloonashine.mp3",
             "size": 7929692,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -597,7 +380,10 @@
             "replaygain_track_gain": -0.35,
             "replaygain_track_peak": 0.955,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
             "id": "87",
@@ -606,14 +392,14 @@
             "artist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
                     "id": "14",
                     "name": "Nofi\/found.",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
@@ -626,7 +412,7 @@
             "albumartist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
@@ -643,7 +429,7 @@
                     "name": "Dance"
                 }
             ],
-            "playlisttrack": 9,
+            "playlisttrack": 6,
             "time": 319,
             "year": 0,
             "format": "mp3",
@@ -657,7 +443,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=87&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Wonders%20of%20Nando.mp3",
             "size": 7673901,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -676,7 +462,10 @@
             "replaygain_track_gain": -1.44,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
             "id": "94",
@@ -685,14 +474,14 @@
             "artist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
                     "id": "14",
                     "name": "Nofi\/found.",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
@@ -705,7 +494,7 @@
             "albumartist": {
                 "id": "14",
                 "name": "Nofi\/found.",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
@@ -722,7 +511,7 @@
                     "name": "Dance"
                 }
             ],
-            "playlisttrack": 10,
+            "playlisttrack": 7,
             "time": 279,
             "year": 0,
             "format": "mp3",
@@ -736,7 +525,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=94&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Strangers%20Query.mp3",
             "size": 6719700,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -755,86 +544,10 @@
             "replaygain_track_gain": -3.8,
             "replaygain_track_peak": 0.966,
             "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "88",
-            "title": "Netro",
-            "name": "Netro",
-            "artist": {
-                "id": "14",
-                "name": "Nofi\/found.",
-                "prefix": null,
-                "basename": "Nofi\/found."
-            },
-            "artists": [
-                {
-                    "id": "14",
-                    "name": "Nofi\/found.",
-                    "prefix": null,
-                    "basename": "Nofi\/found."
-                }
-            ],
-            "album": {
-                "id": "8",
-                "name": "Nofi Devices",
-                "prefix": null,
-                "basename": "Nofi Devices"
-            },
-            "albumartist": {
-                "id": "14",
-                "name": "Nofi\/found.",
-                "prefix": null,
-                "basename": "Nofi\/found."
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 10,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/10_Netro.mp3",
-            "genre": [
-                {
-                    "id": "5",
-                    "name": "Electronica"
-                },
-                {
-                    "id": "6",
-                    "name": "Dance"
-                }
-            ],
-            "playlisttrack": 11,
-            "time": 601,
-            "year": 0,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 192000,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=88&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Netro.mp3",
-            "size": 14445467,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
-            "has_art": true,
-            "flag": true,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 1,
-            "catalog": 1,
-            "composer": "Jeffrey Melton",
-            "channels": 2,
-            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": -1.28,
-            "replaygain_track_peak": 1,
-            "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
             "id": "78",
@@ -843,14 +556,14 @@
             "artist": {
                 "id": "11",
                 "name": "structura",
-                "prefix": null,
+                "prefix": "",
                 "basename": "structura"
             },
             "artists": [
                 {
                     "id": "11",
                     "name": "structura",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "structura"
                 }
             ],
@@ -863,7 +576,7 @@
             "albumartist": {
                 "id": "11",
                 "name": "structura",
-                "prefix": null,
+                "prefix": "",
                 "basename": "structura"
             },
             "disk": 1,
@@ -876,7 +589,7 @@
                     "name": "Noise"
                 }
             ],
-            "playlisttrack": 12,
+            "playlisttrack": 8,
             "time": 84,
             "year": 2007,
             "format": "mp3",
@@ -892,10 +605,10 @@
             "mbid": null,
             "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
             "has_art": true,
-            "flag": true,
+            "flag": false,
             "rating": 5,
             "averagerating": null,
-            "playcount": 2,
+            "playcount": 1,
             "catalog": 1,
             "composer": null,
             "channels": 2,
@@ -909,7 +622,10 @@
             "replaygain_track_gain": 0,
             "replaygain_track_peak": 0,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626835895,
+            "skipcount": 0
         },
         {
             "id": "76",
@@ -918,14 +634,14 @@
             "artist": {
                 "id": "11",
                 "name": "structura",
-                "prefix": null,
+                "prefix": "",
                 "basename": "structura"
             },
             "artists": [
                 {
                     "id": "11",
                     "name": "structura",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "structura"
                 }
             ],
@@ -938,7 +654,7 @@
             "albumartist": {
                 "id": "11",
                 "name": "structura",
-                "prefix": null,
+                "prefix": "",
                 "basename": "structura"
             },
             "disk": 1,
@@ -951,7 +667,7 @@
                     "name": "Noise"
                 }
             ],
-            "playlisttrack": 13,
+            "playlisttrack": 9,
             "time": 317,
             "year": 2007,
             "format": "mp3",
@@ -984,7 +700,10 @@
             "replaygain_track_gain": 0,
             "replaygain_track_peak": 0,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626835895,
+            "skipcount": 0
         },
         {
             "id": "75",
@@ -993,14 +712,14 @@
             "artist": {
                 "id": "11",
                 "name": "structura",
-                "prefix": null,
+                "prefix": "",
                 "basename": "structura"
             },
             "artists": [
                 {
                     "id": "11",
                     "name": "structura",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "structura"
                 }
             ],
@@ -1013,7 +732,7 @@
             "albumartist": {
                 "id": "11",
                 "name": "structura",
-                "prefix": null,
+                "prefix": "",
                 "basename": "structura"
             },
             "disk": 1,
@@ -1026,7 +745,7 @@
                     "name": "Noise"
                 }
             ],
-            "playlisttrack": 14,
+            "playlisttrack": 10,
             "time": 248,
             "year": 2007,
             "format": "mp3",
@@ -1059,7 +778,10 @@
             "replaygain_track_gain": 0,
             "replaygain_track_peak": 0,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626835896,
+            "skipcount": 0
         },
         {
             "id": "56",
@@ -1068,14 +790,14 @@
             "artist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "artists": [
                 {
                     "id": "2",
                     "name": "Synthetic",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Synthetic"
                 }
             ],
@@ -1088,7 +810,7 @@
             "albumartist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "disk": 1,
@@ -1101,7 +823,7 @@
                     "name": "Electronic"
                 }
             ],
-            "playlisttrack": 15,
+            "playlisttrack": 11,
             "time": 500,
             "year": 2007,
             "format": "mp3",
@@ -1115,7 +837,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=56&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Black-BlueSmoke.mp3",
             "size": 4010069,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=427&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -1134,7 +856,10 @@
             "replaygain_track_gain": -5.11,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626835895,
+            "skipcount": 0
         },
         {
             "id": "59",
@@ -1143,14 +868,14 @@
             "artist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "artists": [
                 {
                     "id": "2",
                     "name": "Synthetic",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Synthetic"
                 }
             ],
@@ -1163,7 +888,7 @@
             "albumartist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "disk": 1,
@@ -1176,7 +901,7 @@
                     "name": "Electronic"
                 }
             ],
-            "playlisttrack": 16,
+            "playlisttrack": 12,
             "time": 290,
             "year": 2007,
             "format": "mp3",
@@ -1190,7 +915,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=59&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20YellowSmoke.mp3",
             "size": 2325568,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=427&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -1209,7 +934,10 @@
             "replaygain_track_gain": 2.75,
             "replaygain_track_peak": 0.716,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626835895,
+            "skipcount": 0
         },
         {
             "id": "54",
@@ -1218,14 +946,14 @@
             "artist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "artists": [
                 {
                     "id": "2",
                     "name": "Synthetic",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Synthetic"
                 }
             ],
@@ -1238,7 +966,7 @@
             "albumartist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "disk": 1,
@@ -1251,7 +979,7 @@
                     "name": "Electronic"
                 }
             ],
-            "playlisttrack": 17,
+            "playlisttrack": 13,
             "time": 400,
             "year": 2007,
             "format": "mp3",
@@ -1265,12 +993,12 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=54&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Red-GreenSmoke.mp3",
             "size": 3209468,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=427&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
             "rating": 5,
             "averagerating": 3,
-            "playcount": 1,
+            "playcount": 2,
             "catalog": 1,
             "composer": null,
             "channels": 1,
@@ -1284,7 +1012,10 @@
             "replaygain_track_gain": -2.88,
             "replaygain_track_peak": 0.977,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626835895,
+            "skipcount": 0
         },
         {
             "id": "65",
@@ -1293,14 +1024,14 @@
             "artist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "artists": [
                 {
                     "id": "2",
                     "name": "Synthetic",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Synthetic"
                 }
             ],
@@ -1313,7 +1044,7 @@
             "albumartist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "disk": 1,
@@ -1326,7 +1057,7 @@
                     "name": "Electronic"
                 }
             ],
-            "playlisttrack": 18,
+            "playlisttrack": 14,
             "time": 290,
             "year": 2007,
             "format": "wma",
@@ -1340,7 +1071,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=65&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20YellowSmoke.mp3",
             "size": 754935,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=427&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -1359,7 +1090,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617174830,
+            "skipcount": 0
         },
         {
             "id": "62",
@@ -1368,14 +1102,14 @@
             "artist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "artists": [
                 {
                     "id": "2",
                     "name": "Synthetic",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Synthetic"
                 }
             ],
@@ -1388,7 +1122,7 @@
             "albumartist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "disk": 1,
@@ -1401,7 +1135,7 @@
                     "name": "Electronic"
                 }
             ],
-            "playlisttrack": 19,
+            "playlisttrack": 15,
             "time": 390,
             "year": 2007,
             "format": "wma",
@@ -1415,7 +1149,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=62&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20PurpleSmoke.mp3",
             "size": 1014135,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=427&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -1434,7 +1168,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617174830,
+            "skipcount": 0
         },
         {
             "id": "63",
@@ -1443,14 +1180,14 @@
             "artist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "artists": [
                 {
                     "id": "2",
                     "name": "Synthetic",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Synthetic"
                 }
             ],
@@ -1463,7 +1200,7 @@
             "albumartist": {
                 "id": "2",
                 "name": "Synthetic",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Synthetic"
             },
             "disk": 1,
@@ -1476,7 +1213,7 @@
                     "name": "Electronic"
                 }
             ],
-            "playlisttrack": 20,
+            "playlisttrack": 16,
             "time": 400,
             "year": 2007,
             "format": "wma",
@@ -1490,7 +1227,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=63&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Red-GreenSmoke.mp3",
             "size": 1041065,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=427&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -1509,7 +1246,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617174830,
+            "skipcount": 0
         },
         {
             "id": "110",
@@ -1518,14 +1258,14 @@
             "artist": {
                 "id": "23",
                 "name": "Manic Notion",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Manic Notion"
             },
             "artists": [
                 {
                     "id": "23",
                     "name": "Manic Notion",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Manic Notion"
                 }
             ],
@@ -1538,7 +1278,7 @@
             "albumartist": {
                 "id": "19",
                 "name": "Various Artists",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Various Artists"
             },
             "disk": 1,
@@ -1546,7 +1286,7 @@
             "track": 1,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/01ManicNotion-IWannaWalkThroughTheFire.m4a",
             "genre": [],
-            "playlisttrack": 21,
+            "playlisttrack": 17,
             "time": 197,
             "year": 2012,
             "format": "m4a",
@@ -1565,7 +1305,7 @@
             "flag": false,
             "rating": 5,
             "averagerating": null,
-            "playcount": 1,
+            "playcount": 3,
             "catalog": 1,
             "composer": null,
             "channels": 2,
@@ -1579,77 +1319,10 @@
             "replaygain_track_gain": -5.15,
             "replaygain_track_peak": 0.989,
             "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "111",
-            "title": "The art of free expression",
-            "name": "The art of free expression",
-            "artist": {
-                "id": "35",
-                "name": "Tip-C",
-                "prefix": null,
-                "basename": "Tip-C"
-            },
-            "artists": [
-                {
-                    "id": "35",
-                    "name": "Tip-C",
-                    "prefix": null,
-                    "basename": "Tip-C"
-                }
-            ],
-            "album": {
-                "id": "12",
-                "name": "Buried in Nausea",
-                "prefix": null,
-                "basename": "Buried in Nausea"
-            },
-            "albumartist": {
-                "id": "19",
-                "name": "Various Artists",
-                "prefix": null,
-                "basename": "Various Artists"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "track": 5,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/05Tip-c-TheArtOfFreeExpression.wma",
-            "genre": [],
-            "playlisttrack": 22,
-            "time": 110,
-            "year": 2012,
-            "format": "wma",
-            "stream_format": "mp3",
-            "bitrate": 32582,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/x-ms-wma",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=111&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Tip-C%20-%20The%20art%20of%20free%20expression.mp3",
-            "size": 460498,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
-            "has_art": true,
-            "flag": true,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 1,
-            "catalog": 1,
-            "composer": null,
-            "channels": 1,
-            "comment": null,
-            "license": null,
-            "publisher": null,
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
-            "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162547,
+            "skipcount": 0
         },
         {
             "id": "108",
@@ -1658,14 +1331,14 @@
             "artist": {
                 "id": "21",
                 "name": "Tip-C (featuring Mike Beers)",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Tip-C (featuring Mike Beers)"
             },
             "artists": [
                 {
                     "id": "21",
                     "name": "Tip-C (featuring Mike Beers)",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Tip-C (featuring Mike Beers)"
                 }
             ],
@@ -1678,7 +1351,7 @@
             "albumartist": {
                 "id": "19",
                 "name": "Various Artists",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Various Artists"
             },
             "disk": 1,
@@ -1686,7 +1359,7 @@
             "track": 6,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/06Tip-cfeaturingMikeBeers-IveBeenDownThisRoadBefore.wma",
             "genre": [],
-            "playlisttrack": 23,
+            "playlisttrack": 18,
             "time": 252,
             "year": 2012,
             "format": "wma",
@@ -1719,7 +1392,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162548,
+            "skipcount": 0
         },
         {
             "id": "96",
@@ -1728,14 +1404,14 @@
             "artist": {
                 "id": "15",
                 "name": "Warfare 3.0",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Warfare 3.0"
             },
             "artists": [
                 {
                     "id": "15",
                     "name": "Warfare 3.0",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Warfare 3.0"
                 }
             ],
@@ -1748,7 +1424,7 @@
             "albumartist": {
                 "id": "15",
                 "name": "Warfare 3.0",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Warfare 3.0"
             },
             "disk": 1,
@@ -1756,7 +1432,7 @@
             "track": 1,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Warfare 3.0\/Creeping Lawler 2\/01 - Creeping Lawler 2.wav",
             "genre": [],
-            "playlisttrack": 24,
+            "playlisttrack": 19,
             "time": 296,
             "year": 0,
             "format": "wav",
@@ -1770,12 +1446,12 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=96&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Warfare%203.0%20-%20Creeping%20Lawler%202.mp3",
             "size": 52345628,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=455&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=23&name=art.jpg",
             "has_art": true,
-            "flag": true,
+            "flag": false,
             "rating": 5,
             "averagerating": null,
-            "playcount": 5,
+            "playcount": 4,
             "catalog": 1,
             "composer": null,
             "channels": 2,
@@ -1789,7 +1465,10 @@
             "replaygain_track_gain": -4.31,
             "replaygain_track_peak": 0.989,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
             "id": "80",
@@ -1798,14 +1477,14 @@
             "artist": {
                 "id": "12",
                 "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
-                "prefix": null,
+                "prefix": "",
                 "basename": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
             },
             "artists": [
                 {
                     "id": "12",
                     "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
                 }
             ],
@@ -1818,7 +1497,7 @@
             "albumartist": {
                 "id": "12",
                 "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
-                "prefix": null,
+                "prefix": "",
                 "basename": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
             },
             "disk": 1,
@@ -1826,7 +1505,7 @@
             "track": 1,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c\/\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)\/01 - \u0425\u0438\u043a\u043a\u0438 \u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u044e \u0422\u044f\u043d.wav",
             "genre": [],
-            "playlisttrack": 25,
+            "playlisttrack": 20,
             "time": 300,
             "year": 0,
             "format": "wav",
@@ -1840,12 +1519,12 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=80&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=-%20-%20-%20-%20-%20-%20-.mp3",
             "size": 53026998,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=445&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=6&object_type=album&id=22&name=art.jpg",
             "has_art": true,
-            "flag": true,
+            "flag": false,
             "rating": 5,
             "averagerating": 3,
-            "playcount": 2,
+            "playcount": 1,
             "catalog": 1,
             "composer": null,
             "channels": 2,
@@ -1859,7 +1538,10 @@
             "replaygain_track_gain": -21.75,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
             "id": "117",
@@ -1868,14 +1550,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -1888,7 +1570,7 @@
             "albumartist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "disk": 1,
@@ -1901,7 +1583,7 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "playlisttrack": 26,
+            "playlisttrack": 21,
             "time": 163,
             "year": 2005,
             "format": "mp3",
@@ -1915,7 +1597,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=117&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Remember%20Something%20I%20Forgot.mp3",
             "size": 4816734,
             "mbid": "ba784e10-e268-4c44-9c82-091167162c27",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -1934,7 +1616,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920258,
+            "skipcount": 0
         },
         {
             "id": "135",
@@ -1943,14 +1628,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -1963,10 +1648,10 @@
             "albumartist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
-            "disk": 1,
+            "disk": 2,
             "disksubtitle": null,
             "track": 14,
             "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/14 - Emotional Draft.mp3",
@@ -1976,7 +1661,7 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "playlisttrack": 27,
+            "playlisttrack": 22,
             "time": 379,
             "year": 2005,
             "format": "mp3",
@@ -1990,7 +1675,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=135&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Emotional%20Draft.mp3",
             "size": 11216864,
             "mbid": "ab598f5a-4cbb-4ce0-a3ac-9de17026f528",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -2009,7 +1694,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920259,
+            "skipcount": 0
         },
         {
             "id": "130",
@@ -2018,14 +1706,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -2038,10 +1726,10 @@
             "albumartist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
-            "disk": 1,
+            "disk": 2,
             "disksubtitle": null,
             "track": 17,
             "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/17 - Something To Do.mp3",
@@ -2051,7 +1739,7 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "playlisttrack": 28,
+            "playlisttrack": 23,
             "time": 261,
             "year": 2005,
             "format": "mp3",
@@ -2065,7 +1753,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=130&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Something%20to%20Do.mp3",
             "size": 8072761,
             "mbid": "143eca6b-26d6-4b5d-a6b2-7e7cc9e05769",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -2084,7 +1772,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920259,
+            "skipcount": 0
         },
         {
             "id": "121",
@@ -2093,14 +1784,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -2113,7 +1804,7 @@
             "albumartist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "disk": 1,
@@ -2126,7 +1817,7 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "playlisttrack": 29,
+            "playlisttrack": 24,
             "time": 358,
             "year": 2005,
             "format": "mp3",
@@ -2140,7 +1831,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=121&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Planetary%20Picknick.mp3",
             "size": 10715592,
             "mbid": "6defae67-37da-4a85-90f6-80df5c27d88c",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -2159,7 +1850,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920258,
+            "skipcount": 0
         },
         {
             "id": "131",
@@ -2168,14 +1862,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -2188,10 +1882,10 @@
             "albumartist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
-            "disk": 1,
+            "disk": 2,
             "disksubtitle": null,
             "track": 20,
             "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/20 - Miles of Smiles.mp3",
@@ -2201,7 +1895,7 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "playlisttrack": 30,
+            "playlisttrack": 25,
             "time": 290,
             "year": 2005,
             "format": "mp3",
@@ -2215,7 +1909,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=131&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Miles%20of%20Smiles.mp3",
             "size": 9028758,
             "mbid": "ec160787-e0db-4f76-85b5-5a76f59f36f9",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -2234,7 +1928,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920259,
+            "skipcount": 0
         },
         {
             "id": "125",
@@ -2243,14 +1940,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -2263,7 +1960,7 @@
             "albumartist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "disk": 1,
@@ -2276,7 +1973,7 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "playlisttrack": 31,
+            "playlisttrack": 26,
             "time": 230,
             "year": 2005,
             "format": "mp3",
@@ -2290,7 +1987,7 @@
             "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=125&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Take%20a%20Look.mp3",
             "size": 7018987,
             "mbid": "8a3bdac5-f0bd-4197-9deb-d4880d6f3b6d",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
@@ -2309,7 +2006,10 @@
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920258,
+            "skipcount": 0
         }
     ]
 }

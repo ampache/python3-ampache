@@ -1,49 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.0.0" openSubsonic="1">
-  <playlist id="pl-65" name="Nofi" owner="user" public="true" songCount="11" duration="4423" created="2025-06-30T06:42:39+00:00" changed="2025-06-30T06:42:39+00:00" readonly="1" validUntil="2026-07-20T09:39:32+00:00">
-    <entry id="so-90" parent="al-8" title="Invo" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="47" bitRate="187" userRating="5" playCount="1" starred="2026-07-10T00:40:36Z" track="1" genre="Electronica,Dance" size="1140815" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/01_Invo.mp3">
+<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
+  <playlist id="pl-65" name="Nofi" owner="user" public="true" songCount="11" duration="4423" created="2025-06-30T06:42:39+00:00" changed="2025-06-30T06:42:39+00:00" readonly="1" validUntil="2026-12-21T06:38:21+00:00">
+    <entry id="so-90" parent="al-8" title="Invo" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="47" bitRate="192" playCount="0" track="1" genre="Electronica,Dance" size="1140815" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/01_Invo.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-3.05" trackPeak="0.933"/>
     </entry>
-    <entry id="so-95" parent="al-8" title="Spirus Falls" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="327" bitRate="187" userRating="5" playCount="1" track="2" genre="Electronica,Dance" size="7875775" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/02_Spirus_Falls.mp3">
+    <entry id="so-95" parent="al-8" title="Spirus Falls" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="327" bitRate="192" userRating="5" playCount="1" played="2025-07-01T04:07:00Z" track="2" genre="Electronica,Dance" size="7875775" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/02_Spirus_Falls.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-1.53" trackPeak="1"/>
     </entry>
-    <entry id="so-93" parent="al-8" title="Scribnus 3" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="641" bitRate="187" playCount="4" track="3" genre="Electronica,Dance" size="15400002" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/03_Scribnus_3.mp3">
+    <entry id="so-93" parent="al-8" title="Scribnus 3" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="641" bitRate="192" playCount="4" played="2021-08-02T23:55:23Z" track="3" genre="Electronica,Dance" size="15400002" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/03_Scribnus_3.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="1.53" trackPeak="0.989"/>
     </entry>
-    <entry id="so-85" parent="al-8" title="Beq Ultra Fat" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="413" bitRate="187" playCount="0" track="4" genre="Electronica,Dance" size="9935896" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/04_Beq_Ultra_Fat.mp3">
+    <entry id="so-85" parent="al-8" title="Beq Ultra Fat" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="413" bitRate="192" playCount="0" track="4" genre="Electronica,Dance" size="9935896" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/04_Beq_Ultra_Fat.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="0.94" trackPeak="0.989"/>
     </entry>
-    <entry id="so-86" parent="al-8" title="Caloonashine" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="330" bitRate="187" userRating="5" playCount="1" track="5" genre="Electronica,Dance" size="7929692" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/05_Caloonashine.mp3">
+    <entry id="so-86" parent="al-8" title="Caloonashine" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="330" bitRate="192" userRating="5" playCount="1" played="2025-07-01T03:58:45Z" track="5" genre="Electronica,Dance" size="7929692" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/05_Caloonashine.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-0.35" trackPeak="0.955"/>
     </entry>
-    <entry id="so-87" parent="al-8" title="Wonders of Nando" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="319" bitRate="187" userRating="5" playCount="2" track="6" genre="Electronica,Dance" size="7673901" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/06_Wonders_of_Nando.mp3">
+    <entry id="so-87" parent="al-8" title="Wonders of Nando" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="319" bitRate="192" userRating="5" playCount="2" played="2025-07-01T03:39:40Z" track="6" genre="Electronica,Dance" size="7673901" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/06_Wonders_of_Nando.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-1.44" trackPeak="1"/>
     </entry>
-    <entry id="so-94" parent="al-8" title="Strangers Query" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="279" bitRate="187" userRating="5" playCount="1" track="7" genre="Electronica,Dance" size="6719700" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/07_Strangers_Query.mp3">
+    <entry id="so-94" parent="al-8" title="Strangers Query" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="279" bitRate="192" userRating="5" playCount="1" played="2025-07-01T04:04:58Z" track="7" genre="Electronica,Dance" size="6719700" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/07_Strangers_Query.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-3.8" trackPeak="0.966"/>
     </entry>
-    <entry id="so-92" parent="al-8" title="Stance" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="544" bitRate="187" playCount="0" track="8" genre="Electronica,Dance" size="13078740" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/08_Stance.mp3">
+    <entry id="so-92" parent="al-8" title="Stance" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="544" bitRate="192" playCount="0" track="8" genre="Electronica,Dance" size="13078740" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/08_Stance.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-2.38" trackPeak="0.989"/>
     </entry>
-    <entry id="so-91" parent="al-8" title="Home Capsules" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="294" bitRate="187" playCount="0" track="9" genre="Electronica,Dance" size="7076428" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/09_Home_Capsules.mp3">
+    <entry id="so-91" parent="al-8" title="Home Capsules" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="294" bitRate="192" playCount="0" track="9" genre="Electronica,Dance" size="7076428" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/09_Home_Capsules.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-2.97" trackPeak="1"/>
     </entry>
-    <entry id="so-88" parent="al-8" title="Netro" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="601" bitRate="187" userRating="5" playCount="1" starred="2026-07-10T00:29:14Z" track="10" genre="Electronica,Dance" size="14445467" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/10_Netro.mp3">
+    <entry id="so-88" parent="al-8" title="Netro" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="601" bitRate="192" playCount="0" track="10" genre="Electronica,Dance" size="14445467" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/10_Netro.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-1.28" trackPeak="1"/>
     </entry>
-    <entry id="so-89" parent="al-8" title="Stolen" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="628" bitRate="187" playCount="0" track="11" genre="Electronica,Dance" size="15100325" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/11_Stolen.mp3">
+    <entry id="so-89" parent="al-8" title="Stolen" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="628" bitRate="192" playCount="0" track="11" genre="Electronica,Dance" size="15100325" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/11_Stolen.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Electronica"/>
       <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="2.66" trackPeak="0.989"/>
     </entry>
   </playlist>
 </subsonic-response>

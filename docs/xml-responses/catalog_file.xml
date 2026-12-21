@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <success code="1">
-    <message><![CDATA[successfully started: clean for /media/music/К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь/Хикки Найди Свою Тян (Single)/01 - Хикки найди свою Тян.wav]]></message>
-  </success>
+  <error errorCode="4704">
+    <errorAction><![CDATA[catalog_file]]></errorAction>
+    <errorType><![CDATA[file]]></errorType>
+    <errorMessage><![CDATA[Not Found: /media/upload/user/Comfort Fit/Forget And Remember/3 - Sorry.mp3]]></errorMessage>
+  </error>
 </root>

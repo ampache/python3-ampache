@@ -10,14 +10,14 @@
             "artist": {
                 "id": "16",
                 "name": "CARN\u00daN",
-                "prefix": null,
+                "prefix": "",
                 "basename": "CARN\u00daN"
             },
             "artists": [
                 {
                     "id": "16",
                     "name": "CARN\u00daN",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "CARN\u00daN"
                 }
             ],
@@ -25,7 +25,7 @@
                 {
                     "id": "16",
                     "name": "CARN\u00daN",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "CARN\u00daN"
                 }
             ],
@@ -42,7 +42,15 @@
             "rating": null,
             "averagerating": null,
             "mbid": null,
-            "mbid_group": null
+            "mbid_group": null,
+            "addition_time": 1675665915,
+            "playcount": 6,
+            "skipcount": 0,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         },
         {
             "id": "21",
@@ -52,14 +60,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -67,7 +75,7 @@
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -75,7 +83,7 @@
             "year": 2005,
             "tracks": [],
             "songcount": 20,
-            "diskcount": 1,
+            "diskcount": 2,
             "type": "album",
             "genre": [
                 {
@@ -83,13 +91,21 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
             "averagerating": null,
             "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
-            "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a"
+            "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a",
+            "addition_time": 1675665915,
+            "playcount": 3,
+            "skipcount": 0,
+            "original_year": 2005,
+            "release_status": "official",
+            "barcode": null,
+            "catalog_number": "TDRLP02",
+            "version": null
         }
     ]
 }

@@ -10,14 +10,14 @@
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Comfort Fit"
             },
             "artists": [
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -25,7 +25,7 @@
                 {
                     "id": "36",
                     "name": "Comfort Fit",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comfort Fit"
                 }
             ],
@@ -33,7 +33,7 @@
             "year": 2005,
             "tracks": [],
             "songcount": 20,
-            "diskcount": 1,
+            "diskcount": 2,
             "type": "album",
             "genre": [
                 {
@@ -41,13 +41,21 @@
                     "name": "Hip-Hop"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=435&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
             "averagerating": null,
             "mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
-            "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a"
+            "mbid_group": "1501fe8a-f060-3b6f-8cb0-7babfc65192a",
+            "addition_time": 1675665915,
+            "playcount": 3,
+            "skipcount": 0,
+            "original_year": 2005,
+            "release_status": "official",
+            "barcode": null,
+            "catalog_number": "TDRLP02",
+            "version": null
         },
         {
             "id": "12",
@@ -57,14 +65,14 @@
             "artist": {
                 "id": "19",
                 "name": "Various Artists",
-                "prefix": null,
+                "prefix": "",
                 "basename": "Various Artists"
             },
             "artists": [
                 {
                     "id": "19",
                     "name": "Various Artists",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Various Artists"
                 }
             ],
@@ -72,55 +80,55 @@
                 {
                     "id": "20",
                     "name": "R\/B",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "R\/B"
                 },
                 {
                     "id": "21",
                     "name": "Tip-C (featuring Mike Beers)",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Tip-C (featuring Mike Beers)"
                 },
                 {
                     "id": "23",
                     "name": "Manic Notion",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Manic Notion"
                 },
                 {
                     "id": "26",
                     "name": "Stress Builds Character",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Stress Builds Character"
                 },
                 {
                     "id": "27",
                     "name": "Chi.Otic",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Chi.Otic"
                 },
                 {
                     "id": "32",
                     "name": "Shorty Mac",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Shorty Mac"
                 },
                 {
                     "id": "33",
                     "name": "MxBxCx",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "MxBxCx"
                 },
                 {
                     "id": "34",
                     "name": "Comedown Kid",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Comedown Kid"
                 },
                 {
                     "id": "35",
                     "name": "Tip-C",
-                    "prefix": null,
+                    "prefix": "",
                     "basename": "Tip-C"
                 }
             ],
@@ -142,7 +150,15 @@
             "rating": null,
             "averagerating": null,
             "mbid": null,
-            "mbid_group": null
+            "mbid_group": null,
+            "addition_time": 1675665915,
+            "playcount": 3,
+            "skipcount": 4,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ]
 }
