@@ -147,7 +147,7 @@
     <has_art>1</has_art>
     <rating/>
     <averagerating/>
-    <playcount>0</playcount>
+    <playcount>1</playcount>
     <vote>1</vote>
   </song>
   <song id="108">
@@ -273,37 +273,34 @@
     <playcount>0</playcount>
     <vote>1</vote>
   </song>
-  <song id="119">
-    <name><![CDATA[Sorry]]></name>
-    <title><![CDATA[Sorry]]></title>
-    <artist id="36">
-      <name><![CDATA[Comfort Fit]]></name>
+  <song id="104">
+    <name><![CDATA[The Infernal Serpent]]></name>
+    <title><![CDATA[The Infernal Serpent]]></title>
+    <artist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Comfort Fit]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="21">
-      <name><![CDATA[Forget and Remember]]></name>
+    <album id="10">
+      <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Forget and Remember]]></basename>
+      <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <genre id="8">
-      <name><![CDATA[Hip-Hop]]></name>
+    <genre id="">
+      <name><![CDATA[]]></name>
     </genre>
-    <genre id="8">
-      <name><![CDATA[Hip-Hop]]></name>
-    </genre>
-    <track>3</track>
-    <time><![CDATA[200]]></time>
-    <format>mp3</format>
-    <bitrate>239161</bitrate>
-    <mime><![CDATA[audio/mpeg]]></mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=119&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Sorry.mp3]]></url>
-    <size>6018213</size>
-    <art><![CDATA[https://music.com.au/image.php?object_id=21&object_type=album&id=334&name=art.jpg]]></art>
+    <track>4</track>
+    <time><![CDATA[404]]></time>
+    <format>ogg</format>
+    <bitrate>100053</bitrate>
+    <mime><![CDATA[application/ogg]]></mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=104&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Infernal%20Serpent.mp3]]></url>
+    <size>5066698</size>
+    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
     <has_art>1</has_art>
     <rating>5</rating>
-    <averagerating/>
-    <playcount>2</playcount>
+    <averagerating>4.5</averagerating>
+    <playcount>3</playcount>
     <vote>1</vote>
   </song>
 </root>

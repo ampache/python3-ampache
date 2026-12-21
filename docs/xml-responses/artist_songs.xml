@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
   <total_count>76</total_count>
-  <md5>f895dc1f335924ef681df47ba50790a4</md5>
-  <song id="108">
-    <name><![CDATA[I've been down this road before]]></name>
-    <title><![CDATA[I've been down this road before]]></title>
-    <artist id="21">
-      <name><![CDATA[Tip-C (featuring Mike Beers)]]></name>
+  <md5>a9d0d3e9057ea8b2b079ee8ebcc565e2</md5>
+  <song id="111">
+    <name><![CDATA[The art of free expression]]></name>
+    <title><![CDATA[The art of free expression]]></title>
+    <artist id="35">
+      <name><![CDATA[Tip-C]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Tip-C (featuring Mike Beers)]]></basename>
+      <basename><![CDATA[Tip-C]]></basename>
     </artist>
     <album id="12">
       <name><![CDATA[Buried in Nausea]]></name>
@@ -22,10 +22,10 @@
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <track>6</track>
-    <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/06Tip-cfeaturingMikeBeers-IveBeenDownThisRoadBefore.wma]]></filename>
+    <track>5</track>
+    <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/05Tip-c-TheArtOfFreeExpression.wma]]></filename>
     <playlisttrack>1</playlisttrack>
-    <time>252</time>
+    <time>110</time>
     <year>2012</year>
     <format>wma</format>
     <stream_format>mp3</stream_format>
@@ -35,15 +35,15 @@
     <mode><![CDATA[cbr]]></mode>
     <mime><![CDATA[audio/x-ms-wma]]></mime>
     <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=108&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Tip-C%20-featuring%20Mike%20Beers-%20-%20I-ve%20been%20down%20this%20road%20before.mp3]]></url>
-    <size>1035322</size>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=111&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Tip-C%20-%20The%20art%20of%20free%20expression.mp3]]></url>
+    <size>460498</size>
     <mbid><![CDATA[]]></mbid>
     <art><![CDATA[https://music.com.au/image.php?object_id=12&object_type=album&id=66&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
-    <rating>5</rating>
+    <rating/>
     <averagerating/>
-    <playcount>0</playcount>
+    <playcount>1</playcount>
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>1</channels>
@@ -59,7 +59,7 @@
     <r128_album_gain/>
     <r128_track_gain/>
     <addition_time>1675665915</addition_time>
-    <update_time>1617162548</update_time>
+    <update_time>1617174926</update_time>
     <skipcount>0</skipcount>
   </song>
 </root>
