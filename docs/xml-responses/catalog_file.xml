@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <error errorCode="4704">
-    <errorAction><![CDATA[catalog_file]]></errorAction>
-    <errorType><![CDATA[file]]></errorType>
-    <errorMessage><![CDATA[Not Found: /media/music/Carnún/Malkuth (Demo1996)/04TheInfernalSerpent.ogg]]></errorMessage>
-  </error>
+  <success code="1">
+    <message><![CDATA[successfully started: clean for /media/music/Nofi_found/Nofi Devices LP/06_Wonders_of_Nando.mp3]]></message>
+  </success>
 </root>
