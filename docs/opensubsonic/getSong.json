@@ -3,49 +3,72 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "song": {
-            "id": "so-128",
-            "parent": "al-21",
-            "title": "Whenever You Wanna Call Me",
+            "id": "so-88",
+            "parent": "al-8",
+            "title": "Netro",
             "isDir": false,
             "isVideo": false,
             "type": "music",
-            "albumId": "al-21",
-            "album": "Forget and Remember",
-            "artistId": "ar-36",
-            "artist": "Comfort Fit",
-            "coverArt": "al-21",
-            "duration": 188,
-            "bitRate": 244,
+            "albumId": "al-8",
+            "album": "Nofi Devices",
+            "artistId": "ar-14",
+            "artist": "Nofi/found.",
+            "coverArt": "al-8",
+            "duration": 601,
+            "bitRate": 192,
             "playCount": 1,
-            "created": "2021-07-22T02:09:47Z",
-            "track": 8,
-            "year": 2005,
-            "genre": "Hip-Hop",
+            "played": "2026-12-21T07:29:31Z",
+            "created": "2021-02-23T04:24:51Z",
+            "track": 10,
+            "genre": "Electronica,Dance",
             "genres": [
                 {
-                    "name": "Hip-Hop"
+                    "name": "Electronica"
+                },
+                {
+                    "name": "Dance"
                 }
             ],
-            "size": 5897286,
+            "size": 14445467,
             "discNumber": 1,
             "suffix": "mp3",
             "contentType": "audio/mpeg",
-            "path": "/media/upload/user/Comfort Fit/Forget And Remember/8 - Whenever You Wanna Call Me.mp3",
+            "path": "/media/music/Nofi_found/Nofi Devices LP/10_Netro.mp3",
             "artists": [
                 {
-                    "id": "ar-36",
-                    "name": "Comfort Fit"
+                    "id": "ar-14",
+                    "name": "Nofi/found."
                 }
             ],
             "albumArtists": [
                 {
-                    "id": "ar-36",
-                    "name": "Comfort Fit"
+                    "id": "ar-14",
+                    "name": "Nofi/found."
                 }
-            ]
+            ],
+            "displayArtist": "Nofi/found.",
+            "displayAlbumArtist": "Nofi/found.",
+            "displayComposer": "Jeffrey Melton",
+            "contributors": [
+                {
+                    "role": "composer",
+                    "artist": {
+                        "id": "",
+                        "name": "Jeffrey Melton"
+                    }
+                }
+            ],
+            "musicBrainzId": "",
+            "mediaType": "song",
+            "samplingRate": 44100,
+            "channelCount": 2,
+            "replayGain": {
+                "trackGain": -1.28,
+                "trackPeak": 1
+            }
         }
     }
 }

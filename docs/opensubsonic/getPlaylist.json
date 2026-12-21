@@ -3,19 +3,22 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "playlist": {
-            "id": "pl-65",
-            "name": "Nofi",
+            "id": "pl-4",
+            "name": "random - user - private",
             "owner": "user",
-            "public": true,
-            "songCount": 11,
-            "duration": 4423,
-            "created": "2025-06-30T06:42:39+00:00",
-            "changed": "2025-06-30T06:42:39+00:00",
+            "public": false,
+            "songCount": 43,
+            "duration": 17875,
+            "created": "2021-02-23T04:35:38+00:00",
+            "changed": "2021-02-23T04:35:38+00:00",
             "readonly": true,
-            "validUntil": "2026-07-20T09:39:19+00:00",
+            "allowedUser": [
+                "admin"
+            ],
+            "validUntil": "2026-12-21T07:34:31+00:00",
             "entry": [
                 {
                     "id": "so-90",
@@ -30,11 +33,9 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 47,
-                    "bitRate": 187,
-                    "userRating": 5,
-                    "playCount": 1,
+                    "bitRate": 192,
+                    "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
-                    "starred": "2026-07-10T00:40:36Z",
                     "track": 1,
                     "genre": "Electronica,Dance",
                     "genres": [
@@ -61,319 +62,27 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
-                },
-                {
-                    "id": "so-95",
-                    "parent": "al-8",
-                    "title": "Spirus Falls",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 327,
-                    "bitRate": 187,
-                    "userRating": 5,
-                    "playCount": 1,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 2,
-                    "genre": "Electronica,Dance",
-                    "genres": [
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
                         {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
                         }
                     ],
-                    "size": 7875775,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/02_Spirus_Falls.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ]
-                },
-                {
-                    "id": "so-93",
-                    "parent": "al-8",
-                    "title": "Scribnus 3",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 641,
-                    "bitRate": 187,
-                    "playCount": 4,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 3,
-                    "genre": "Electronica,Dance",
-                    "genres": [
-                        {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
-                        }
-                    ],
-                    "size": 15400002,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/03_Scribnus_3.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ]
-                },
-                {
-                    "id": "so-85",
-                    "parent": "al-8",
-                    "title": "Beq Ultra Fat",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 413,
-                    "bitRate": 187,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 4,
-                    "genre": "Electronica,Dance",
-                    "genres": [
-                        {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
-                        }
-                    ],
-                    "size": 9935896,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/04_Beq_Ultra_Fat.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ]
-                },
-                {
-                    "id": "so-86",
-                    "parent": "al-8",
-                    "title": "Caloonashine",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 330,
-                    "bitRate": 187,
-                    "userRating": 5,
-                    "playCount": 1,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 5,
-                    "genre": "Electronica,Dance",
-                    "genres": [
-                        {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
-                        }
-                    ],
-                    "size": 7929692,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/05_Caloonashine.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ]
-                },
-                {
-                    "id": "so-87",
-                    "parent": "al-8",
-                    "title": "Wonders of Nando",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 319,
-                    "bitRate": 187,
-                    "userRating": 5,
-                    "playCount": 2,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 6,
-                    "genre": "Electronica,Dance",
-                    "genres": [
-                        {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
-                        }
-                    ],
-                    "size": 7673901,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/06_Wonders_of_Nando.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ]
-                },
-                {
-                    "id": "so-94",
-                    "parent": "al-8",
-                    "title": "Strangers Query",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 279,
-                    "bitRate": 187,
-                    "userRating": 5,
-                    "playCount": 1,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 7,
-                    "genre": "Electronica,Dance",
-                    "genres": [
-                        {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
-                        }
-                    ],
-                    "size": 6719700,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/07_Strangers_Query.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ]
-                },
-                {
-                    "id": "so-92",
-                    "parent": "al-8",
-                    "title": "Stance",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 544,
-                    "bitRate": 187,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 8,
-                    "genre": "Electronica,Dance",
-                    "genres": [
-                        {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
-                        }
-                    ],
-                    "size": 13078740,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/08_Stance.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
-                        }
-                    ]
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -3.05,
+                        "trackPeak": 0.933
+                    }
                 },
                 {
                     "id": "so-91",
@@ -388,7 +97,7 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 294,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 9,
@@ -417,53 +126,130 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -2.97,
+                        "trackPeak": 1
+                    }
                 },
                 {
-                    "id": "so-88",
-                    "parent": "al-8",
-                    "title": "Netro",
+                    "id": "so-101",
+                    "parent": "al-10",
+                    "title": "Rehearsal Tape (1996)",
                     "isDir": false,
                     "isVideo": false,
                     "type": "music",
-                    "albumId": "al-8",
-                    "album": "Nofi Devices",
-                    "artistId": "ar-14",
-                    "artist": "Nofi/found.",
-                    "coverArt": "al-8",
-                    "duration": 601,
-                    "bitRate": 187,
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 980,
+                    "bitRate": 66,
                     "userRating": 5,
                     "playCount": 1,
+                    "played": "2025-07-01T04:04:05Z",
                     "created": "2021-02-23T04:24:51Z",
-                    "starred": "2026-07-10T00:29:14Z",
-                    "track": 10,
-                    "genre": "Electronica,Dance",
-                    "genres": [
-                        {
-                            "name": "Electronica"
-                        },
-                        {
-                            "name": "Dance"
-                        }
-                    ],
-                    "size": 14445467,
+                    "track": 9,
+                    "year": 1996,
+                    "size": 8219821,
                     "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Nofi_found/Nofi Devices LP/10_Netro.mp3",
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/09RehearsalTape1996.ogg",
                     "artists": [
                         {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
                         }
                     ],
                     "albumArtists": [
                         {
-                            "id": "ar-14",
-                            "name": "Nofi/found."
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
                         }
-                    ]
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -9.56,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-62",
+                    "parent": "al-2",
+                    "title": "PurpleSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 390,
+                    "bitRate": 20,
+                    "userRating": 5,
+                    "playCount": 1,
+                    "played": "2025-07-01T03:49:25Z",
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 3,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 1014135,
+                    "discNumber": 1,
+                    "suffix": "wma",
+                    "contentType": "audio/x-ms-wma",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/03-Synthetic_-_PurpleSmokeVMix20k22khS2.wma",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {},
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
                 },
                 {
                     "id": "so-89",
@@ -478,7 +264,7 @@
                     "artist": "Nofi/found.",
                     "coverArt": "al-8",
                     "duration": 628,
-                    "bitRate": 187,
+                    "bitRate": 192,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 11,
@@ -507,7 +293,2100 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 2.66,
+                        "trackPeak": 0.989
+                    }
+                },
+                {
+                    "id": "so-98",
+                    "parent": "al-10",
+                    "title": "In The Seven Woods",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 420,
+                    "bitRate": 84,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 3,
+                    "year": 1996,
+                    "size": 4444403,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/03InTheSevenWoods.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -9.7,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-60",
+                    "parent": "al-2",
+                    "title": "BrownSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 304,
+                    "bitRate": 20,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 4,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 792375,
+                    "discNumber": 1,
+                    "suffix": "wma",
+                    "contentType": "audio/x-ms-wma",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/04-Synthetic_-_BrownSmokeYSBM20k22khS.wma",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {},
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-94",
+                    "parent": "al-8",
+                    "title": "Strangers Query",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 279,
+                    "bitRate": 192,
+                    "userRating": 5,
+                    "playCount": 1,
+                    "played": "2025-07-01T04:04:58Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 7,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 6719700,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/07_Strangers_Query.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -3.8,
+                        "trackPeak": 0.966
+                    }
+                },
+                {
+                    "id": "so-55",
+                    "parent": "al-2",
+                    "title": "Red&GreenSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 400,
+                    "bitRate": 64,
+                    "playCount": 1,
+                    "played": "2021-02-23T04:39:24Z",
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 5,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 3209886,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/05-Synthetic_-_RedGreenSmokePM20k22khS_64kb.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "moods": [
+                        "Calm"
+                    ],
+                    "replayGain": {
+                        "trackGain": -4.06,
+                        "trackPeak": 1
+                    }
+                },
+                {
+                    "id": "so-54",
+                    "parent": "al-2",
+                    "title": "Red&GreenSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 400,
+                    "bitRate": 64,
+                    "userRating": 5,
+                    "averageRating": 3,
+                    "playCount": 2,
+                    "played": "2026-12-02T07:10:59Z",
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 5,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 3209468,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/05-Synthetic_-_RedGreenSmokePM20k44khM_64kb.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 1,
+                    "moods": [
+                        "Calm"
+                    ],
+                    "replayGain": {
+                        "trackGain": -2.88,
+                        "trackPeak": 0.977
+                    }
+                },
+                {
+                    "id": "so-92",
+                    "parent": "al-8",
+                    "title": "Stance",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 544,
+                    "bitRate": 192,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 8,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 13078740,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/08_Stance.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -2.38,
+                        "trackPeak": 0.989
+                    }
+                },
+                {
+                    "id": "so-85",
+                    "parent": "al-8",
+                    "title": "Beq Ultra Fat",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 413,
+                    "bitRate": 192,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 4,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 9935896,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/04_Beq_Ultra_Fat.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0.94,
+                        "trackPeak": 0.989
+                    }
+                },
+                {
+                    "id": "so-104",
+                    "parent": "al-10",
+                    "title": "The Infernal Serpent",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 404,
+                    "bitRate": 100,
+                    "userRating": 5,
+                    "averageRating": 4.5,
+                    "playCount": 1,
+                    "played": "2025-07-01T03:19:18Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 4,
+                    "year": 1996,
+                    "size": 5066698,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/04TheInfernalSerpent.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -11.26,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-83",
+                    "parent": "al-7",
+                    "title": "Sensorisk Deprivation",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-7",
+                    "album": "Sensorisk Deprivation",
+                    "artistId": "ar-13",
+                    "artist": "IOK-1",
+                    "coverArt": "al-7",
+                    "duration": 818,
+                    "bitRate": 385,
+                    "playCount": 13,
+                    "played": "2021-02-24T05:31:26Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 1,
+                    "year": 2011,
+                    "genre": "Dark Ambient",
+                    "genres": [
+                        {
+                            "name": "Dark Ambient"
+                        }
+                    ],
+                    "size": 39473388,
+                    "discNumber": 1,
+                    "suffix": "flac",
+                    "contentType": "audio/flac",
+                    "path": "/media/music/IOK-1/Sensorisk Deprivation/01_-_IOK-1_-_Sensorisk_Deprivation.flac",
+                    "artists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "displayArtist": "IOK-1",
+                    "displayAlbumArtist": "IOK-1",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 1.11,
+                        "trackPeak": 0.977
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-74",
+                    "parent": "al-18",
+                    "title": "inominavel p03",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-18",
+                    "album": "Inominavel (live.v.01)",
+                    "artistId": "ar-11",
+                    "artist": "structura",
+                    "coverArt": "al-18",
+                    "duration": 143,
+                    "bitRate": 192,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:50Z",
+                    "track": 3,
+                    "year": 2007,
+                    "genre": "Noise",
+                    "genres": [
+                        {
+                            "name": "Noise"
+                        }
+                    ],
+                    "size": 3449255,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Structura/Inominavel (live.v.01)/03_structura_-_inominavel_p03.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "displayArtist": "structura",
+                    "displayAlbumArtist": "structura",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0,
+                        "trackPeak": 0
+                    }
+                },
+                {
+                    "id": "so-57",
+                    "parent": "al-2",
+                    "title": "PurpleSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 390,
+                    "bitRate": 64,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 3,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 3131519,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/03-Synthetic_-_PurpleSmokeVMix20k22khS2_64kb.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -5.13,
+                        "trackPeak": 1
+                    }
+                },
+                {
+                    "id": "so-97",
+                    "parent": "al-9",
+                    "title": "Creeping Lawler 2",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-9",
+                    "album": "Creeping Lawler 2",
+                    "artistId": "ar-15",
+                    "artist": "Warfare 3.0",
+                    "coverArt": "al-9",
+                    "duration": 296,
+                    "bitRate": 177,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 1,
+                    "size": 6652448,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
+                        }
+                    ],
+                    "displayArtist": "Warfare 3.0",
+                    "displayAlbumArtist": "Warfare 3.0",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -4.32,
+                        "trackPeak": 0.977
+                    }
+                },
+                {
+                    "id": "so-56",
+                    "parent": "al-2",
+                    "title": "Black&BlueSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 500,
+                    "bitRate": 64,
+                    "userRating": 5,
+                    "playCount": 2,
+                    "played": "2025-07-01T04:23:46Z",
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 1,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 4010069,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/01-Synthetic_-_BlackBlueSmokeDM20k22kh_64kb.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "moods": [
+                        "Energetic"
+                    ],
+                    "replayGain": {
+                        "trackGain": -5.11,
+                        "trackPeak": 1
+                    }
+                },
+                {
+                    "id": "so-84",
+                    "parent": "al-7",
+                    "title": "Vansinne",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-7",
+                    "album": "Sensorisk Deprivation",
+                    "artistId": "ar-13",
+                    "artist": "IOK-1",
+                    "coverArt": "al-7",
+                    "duration": 787,
+                    "bitRate": 713,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 4,
+                    "year": 2011,
+                    "genre": "Dark Ambient",
+                    "genres": [
+                        {
+                            "name": "Dark Ambient"
+                        }
+                    ],
+                    "size": 70182824,
+                    "discNumber": 1,
+                    "suffix": "flac",
+                    "contentType": "audio/flac",
+                    "path": "/media/music/IOK-1/Sensorisk Deprivation/04_-_IOK-1_-_Vansinne.flac",
+                    "artists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "displayArtist": "IOK-1",
+                    "displayAlbumArtist": "IOK-1",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -5.35,
+                        "trackPeak": 0.7
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-103",
+                    "parent": "al-10",
+                    "title": "In The Seven Woods (Instrumental Re-Recording)",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 452,
+                    "bitRate": 138,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 7,
+                    "year": 1996,
+                    "size": 7826238,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/07InTheSevenWoods_InstrumentalReRecording.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -12.21,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-106",
+                    "parent": "al-10",
+                    "title": "Malkuth - Intro",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 91,
+                    "bitRate": 80,
+                    "playCount": 1,
+                    "played": "2021-02-24T05:43:54Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 1,
+                    "year": 1996,
+                    "size": 930226,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/01Intro.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 1.98,
+                        "trackPeak": 0.861
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-61",
+                    "parent": "al-2",
+                    "title": "Red&GreenSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 400,
+                    "bitRate": 20,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 5,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 1044851,
+                    "discNumber": 1,
+                    "suffix": "wma",
+                    "contentType": "audio/x-ms-wma",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/05-Synthetic_-_RedGreenSmokePM20k44khM.wma",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 1,
+                    "replayGain": {},
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-64",
+                    "parent": "al-2",
+                    "title": "Black&BlueSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 500,
+                    "bitRate": 20,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 1,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 1298295,
+                    "discNumber": 1,
+                    "suffix": "wma",
+                    "contentType": "audio/x-ms-wma",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/01-Synthetic_-_BlackBlueSmokeDM20k22kh.wma",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "bookmarkPosition": 10,
+                    "replayGain": {},
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-58",
+                    "parent": "al-2",
+                    "title": "BrownSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 304,
+                    "bitRate": 64,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 4,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 2441886,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/04-Synthetic_-_BrownSmokeYSBM20k22khS_64kb.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0.96,
+                        "trackPeak": 0.912
+                    }
+                },
+                {
+                    "id": "so-100",
+                    "parent": "al-10",
+                    "title": "The Prophecies Of The Horned One",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 378,
+                    "bitRate": 89,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 2,
+                    "year": 1996,
+                    "size": 4265791,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/02ThePropheciesOfTheHornedOne.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -10.51,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-73",
+                    "parent": "al-18",
+                    "title": "inominavel p05",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-18",
+                    "album": "Inominavel (live.v.01)",
+                    "artistId": "ar-11",
+                    "artist": "structura",
+                    "coverArt": "al-18",
+                    "duration": 310,
+                    "bitRate": 192,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:50Z",
+                    "track": 5,
+                    "year": 2007,
+                    "genre": "Noise",
+                    "genres": [
+                        {
+                            "name": "Noise"
+                        }
+                    ],
+                    "size": 7463970,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Structura/Inominavel (live.v.01)/05_structura_-_inominavel_p05.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "displayArtist": "structura",
+                    "displayAlbumArtist": "structura",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0,
+                        "trackPeak": 0
+                    }
+                },
+                {
+                    "id": "so-99",
+                    "parent": "al-10",
+                    "title": "The Prophecies Of The Horned One (Instrumental Re-Recording)",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 427,
+                    "bitRate": 143,
+                    "userRating": 5,
+                    "playCount": 2,
+                    "played": "2025-07-01T04:23:04Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 6,
+                    "year": 1996,
+                    "size": 7696008,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/06ThePropheciesOfTheHornedOne_InstrumentalReRecording.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -12.66,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-105",
+                    "parent": "al-10",
+                    "title": "The Infernal Serpent (Instrumental Re-Recording)",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 557,
+                    "bitRate": 139,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 8,
+                    "year": 1996,
+                    "size": 9722091,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/08TheInfernalSerpent_InstrumentalReRecording.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -12.24,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-82",
+                    "parent": "al-7",
+                    "title": "Vanvett",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-7",
+                    "album": "Sensorisk Deprivation",
+                    "artistId": "ar-13",
+                    "artist": "IOK-1",
+                    "coverArt": "al-7",
+                    "duration": 825,
+                    "bitRate": 371,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 2,
+                    "year": 2011,
+                    "genre": "Dark Ambient",
+                    "genres": [
+                        {
+                            "name": "Dark Ambient"
+                        }
+                    ],
+                    "size": 38389422,
+                    "discNumber": 1,
+                    "suffix": "flac",
+                    "contentType": "audio/flac",
+                    "path": "/media/music/IOK-1/Sensorisk Deprivation/02_-_IOK-1_-_Vanvett.flac",
+                    "artists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "displayArtist": "IOK-1",
+                    "displayAlbumArtist": "IOK-1",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -2.57,
+                        "trackPeak": 0.977
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-81",
+                    "parent": "al-7",
+                    "title": "Galenskap",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-7",
+                    "album": "Sensorisk Deprivation",
+                    "artistId": "ar-13",
+                    "artist": "IOK-1",
+                    "coverArt": "al-7",
+                    "duration": 998,
+                    "bitRate": 389,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 3,
+                    "year": 2011,
+                    "genre": "Dark Ambient",
+                    "genres": [
+                        {
+                            "name": "Dark Ambient"
+                        }
+                    ],
+                    "size": 48633049,
+                    "discNumber": 1,
+                    "suffix": "flac",
+                    "contentType": "audio/flac",
+                    "path": "/media/music/IOK-1/Sensorisk Deprivation/03_-_IOK-1_-_Galenskap.flac",
+                    "artists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "displayArtist": "IOK-1",
+                    "displayAlbumArtist": "IOK-1",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -5.33,
+                        "trackPeak": 0.977
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-87",
+                    "parent": "al-8",
+                    "title": "Wonders of Nando",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 319,
+                    "bitRate": 192,
+                    "userRating": 5,
+                    "playCount": 2,
+                    "played": "2025-07-01T03:39:40Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 6,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 7673901,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/06_Wonders_of_Nando.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -1.44,
+                        "trackPeak": 1
+                    }
+                },
+                {
+                    "id": "so-95",
+                    "parent": "al-8",
+                    "title": "Spirus Falls",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 327,
+                    "bitRate": 192,
+                    "userRating": 5,
+                    "playCount": 1,
+                    "played": "2025-07-01T04:07:00Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 2,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 7875775,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/02_Spirus_Falls.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -1.53,
+                        "trackPeak": 1
+                    }
+                },
+                {
+                    "id": "so-76",
+                    "parent": "al-18",
+                    "title": "inominavel p04",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-18",
+                    "album": "Inominavel (live.v.01)",
+                    "artistId": "ar-11",
+                    "artist": "structura",
+                    "coverArt": "al-18",
+                    "duration": 317,
+                    "bitRate": 192,
+                    "userRating": 3,
+                    "averageRating": 3,
+                    "playCount": 1,
+                    "played": "2021-02-23T04:36:54Z",
+                    "created": "2021-02-23T04:24:50Z",
+                    "track": 4,
+                    "year": 2007,
+                    "genre": "Noise",
+                    "genres": [
+                        {
+                            "name": "Noise"
+                        }
+                    ],
+                    "size": 7629821,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Structura/Inominavel (live.v.01)/04_structura_-_inominavel_p04.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "displayArtist": "structura",
+                    "displayAlbumArtist": "structura",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0,
+                        "trackPeak": 0
+                    }
+                },
+                {
+                    "id": "so-102",
+                    "parent": "al-10",
+                    "title": "Moremque Sinistrum Sacrorum",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 164,
+                    "bitRate": 106,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 5,
+                    "year": 1996,
+                    "size": 2202971,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/05MoremqueSinistrumSacrorum.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -7.48,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-93",
+                    "parent": "al-8",
+                    "title": "Scribnus 3",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 641,
+                    "bitRate": 192,
+                    "playCount": 4,
+                    "played": "2021-08-02T23:55:23Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 3,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 15400002,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/03_Scribnus_3.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 1.53,
+                        "trackPeak": 0.989
+                    }
+                },
+                {
+                    "id": "so-59",
+                    "parent": "al-2",
+                    "title": "YellowSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 290,
+                    "bitRate": 64,
+                    "userRating": 5,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:48Z",
+                    "track": 2,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 2325568,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/02-Synthetic_-_YellowSmoke20k22hS_64kb.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 2.75,
+                        "trackPeak": 0.716
+                    }
+                },
+                {
+                    "id": "so-65",
+                    "parent": "al-2",
+                    "title": "YellowSmoke",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-2",
+                    "album": "Colorsmoke EP",
+                    "artistId": "ar-2",
+                    "artist": "Synthetic",
+                    "coverArt": "al-2",
+                    "duration": 290,
+                    "bitRate": 20,
+                    "userRating": 5,
+                    "playCount": 2,
+                    "played": "2025-07-01T03:22:02Z",
+                    "created": "2021-02-23T04:24:49Z",
+                    "track": 2,
+                    "year": 2007,
+                    "genre": "Electronic",
+                    "genres": [
+                        {
+                            "name": "Electronic"
+                        }
+                    ],
+                    "size": 754935,
+                    "discNumber": 1,
+                    "suffix": "wma",
+                    "contentType": "audio/x-ms-wma",
+                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/02-Synthetic_-_YellowSmoke20k22hS.wma",
+                    "artists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-2",
+                            "name": "Synthetic"
+                        }
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {},
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-77",
+                    "parent": "al-18",
+                    "title": "inominavel p02",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-18",
+                    "album": "Inominavel (live.v.01)",
+                    "artistId": "ar-11",
+                    "artist": "structura",
+                    "coverArt": "al-18",
+                    "duration": 237,
+                    "bitRate": 192,
+                    "playCount": 0,
+                    "created": "2021-02-23T04:24:50Z",
+                    "track": 2,
+                    "year": 2007,
+                    "genre": "Noise",
+                    "genres": [
+                        {
+                            "name": "Noise"
+                        }
+                    ],
+                    "size": 5723290,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Structura/Inominavel (live.v.01)/02_structura_-_inominavel_p02.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "displayArtist": "structura",
+                    "displayAlbumArtist": "structura",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0,
+                        "trackPeak": 0
+                    }
+                },
+                {
+                    "id": "so-88",
+                    "parent": "al-8",
+                    "title": "Netro",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 601,
+                    "bitRate": 192,
+                    "playCount": 1,
+                    "played": "2026-12-21T07:29:31Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 10,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 14445467,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/10_Netro.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -1.28,
+                        "trackPeak": 1
+                    }
+                },
+                {
+                    "id": "so-80",
+                    "parent": "al-6",
+                    "title": "\u0425\u0438\u043a\u043a\u0438 \u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u044e \u0422\u044f\u043d",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-6",
+                    "album": "\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)",
+                    "artistId": "ar-12",
+                    "artist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
+                    "coverArt": "al-6",
+                    "duration": 300,
+                    "bitRate": 1411,
+                    "userRating": 5,
+                    "averageRating": 3,
+                    "playCount": 1,
+                    "played": "2025-07-01T03:53:08Z",
+                    "created": "2021-02-23T04:24:50Z",
+                    "track": 1,
+                    "size": 53026998,
+                    "discNumber": 1,
+                    "suffix": "wav",
+                    "contentType": "audio/wav",
+                    "path": "/media/music/\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c/\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)/01 - \u0425\u0438\u043a\u043a\u0438 \u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u044e \u0422\u044f\u043d.wav",
+                    "artists": [
+                        {
+                            "id": "ar-12",
+                            "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-12",
+                            "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
+                        }
+                    ],
+                    "displayArtist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
+                    "displayAlbumArtist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -21.75,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-86",
+                    "parent": "al-8",
+                    "title": "Caloonashine",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-8",
+                    "album": "Nofi Devices",
+                    "artistId": "ar-14",
+                    "artist": "Nofi/found.",
+                    "coverArt": "al-8",
+                    "duration": 330,
+                    "bitRate": 192,
+                    "userRating": 5,
+                    "playCount": 1,
+                    "played": "2025-07-01T03:58:45Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 5,
+                    "genre": "Electronica,Dance",
+                    "genres": [
+                        {
+                            "name": "Electronica"
+                        },
+                        {
+                            "name": "Dance"
+                        }
+                    ],
+                    "size": 7929692,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Nofi_found/Nofi Devices LP/05_Caloonashine.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-14",
+                            "name": "Nofi/found."
+                        }
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "displayAlbumArtist": "Nofi/found.",
+                    "displayComposer": "Jeffrey Melton",
+                    "contributors": [
+                        {
+                            "role": "composer",
+                            "artist": {
+                                "id": "",
+                                "name": "Jeffrey Melton"
+                            }
+                        }
+                    ],
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -0.35,
+                        "trackPeak": 0.955
+                    }
+                },
+                {
+                    "id": "so-78",
+                    "parent": "al-18",
+                    "title": "inominavel p01",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-18",
+                    "album": "Inominavel (live.v.01)",
+                    "artistId": "ar-11",
+                    "artist": "structura",
+                    "coverArt": "al-18",
+                    "duration": 84,
+                    "bitRate": 192,
+                    "userRating": 5,
+                    "playCount": 1,
+                    "played": "2025-07-01T04:09:20Z",
+                    "created": "2021-02-23T04:24:50Z",
+                    "track": 1,
+                    "year": 2007,
+                    "genre": "Noise",
+                    "genres": [
+                        {
+                            "name": "Noise"
+                        }
+                    ],
+                    "size": 2036632,
+                    "discNumber": 1,
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Structura/Inominavel (live.v.01)/01_structura_-_inominavel_p01.mp3",
+                    "artists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-11",
+                            "name": "structura"
+                        }
+                    ],
+                    "displayArtist": "structura",
+                    "displayAlbumArtist": "structura",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0,
+                        "trackPeak": 0
+                    }
+                },
+                {
+                    "id": "so-96",
+                    "parent": "al-9",
+                    "title": "Creeping Lawler 2",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-9",
+                    "album": "Creeping Lawler 2",
+                    "artistId": "ar-15",
+                    "artist": "Warfare 3.0",
+                    "coverArt": "al-9",
+                    "duration": 296,
+                    "bitRate": 1411,
+                    "userRating": 5,
+                    "playCount": 4,
+                    "played": "2025-07-01T04:16:22Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 1,
+                    "size": 52345628,
+                    "discNumber": 1,
+                    "suffix": "wav",
+                    "contentType": "audio/wav",
+                    "path": "/media/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.wav",
+                    "artists": [
+                        {
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
+                        }
+                    ],
+                    "displayArtist": "Warfare 3.0",
+                    "displayAlbumArtist": "Warfare 3.0",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -4.31,
+                        "trackPeak": 0.989
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
                 }
             ]
         }

@@ -1,23 +1,23 @@
 {
     "total_count": 1,
-    "md5": "7bf5f727a3c8db3fad704de83bbdef74",
+    "md5": "779824090289b105333c6256857f48cf",
     "song": [
         {
-            "id": "113",
-            "title": "Representin",
-            "name": "Representin",
+            "id": "109",
+            "title": "Dance with the Devil",
+            "name": "Dance with the Devil",
             "artist": {
-                "id": "32",
-                "name": "Shorty Mac",
+                "id": "34",
+                "name": "Comedown Kid",
                 "prefix": "",
-                "basename": "Shorty Mac"
+                "basename": "Comedown Kid"
             },
             "artists": [
                 {
-                    "id": "32",
-                    "name": "Shorty Mac",
+                    "id": "34",
+                    "name": "Comedown Kid",
                     "prefix": "",
-                    "basename": "Shorty Mac"
+                    "basename": "Comedown Kid"
                 }
             ],
             "album": {
@@ -35,23 +35,23 @@
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/04ShortyMac-Representin.mp3",
+            "track": 3,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/03ComedownKid-DanceWithTheDevil.wma",
             "genre": [],
             "mood": [],
             "playlisttrack": 1,
-            "time": 234,
+            "time": 116,
             "year": 2012,
-            "format": "mp3",
+            "format": "wma",
             "stream_format": "mp3",
-            "bitrate": 123814,
+            "bitrate": 32582,
             "stream_bitrate": 32000,
             "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/mpeg",
+            "mode": "cbr",
+            "mime": "audio\/x-ms-wma",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=113&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Shorty%20Mac%20-%20Representin.mp3",
-            "size": 3628327,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=109&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.mp3",
+            "size": 483444,
             "mbid": null,
             "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
             "has_art": true,
@@ -62,21 +62,21 @@
             "last_played": null,
             "catalog": "1",
             "composer": null,
-            "channels": 2,
-            "comment": "http:\/\/archive.org\/details\/gt477BuriedInNausea",
+            "channels": 1,
+            "comment": null,
             "license": null,
-            "publisher": "archive.org",
+            "publisher": null,
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": 1.91,
-            "replaygain_track_peak": 0.851,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
             "r128_album_gain": null,
             "r128_track_gain": null,
             "addition_time": 1675665915,
-            "update_time": 1626835895,
-            "skipcount": 0
+            "update_time": 1617174926,
+            "skipcount": 4
         }
     ]
 }

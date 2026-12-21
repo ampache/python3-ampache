@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.0.0" openSubsonic="1">
+<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
   <nowPlaying>
-    <entry id="so-128" parent="al-21" title="Whenever You Wanna Call Me" isDir="false" isVideo="false" type="music" albumId="al-21" album="Forget and Remember" artistId="ar-36" artist="Comfort Fit" coverArt="al-21" duration="188" bitRate="244" userRating="5" playCount="1" track="8" year="2005" genre="Hip-Hop" size="5897286" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/upload/user/Comfort Fit/Forget And Remember/8 - Whenever You Wanna Call Me.mp3" username="user" minutesAgo="0" playerId="0" playerName="">
-      <genres name="Hip-Hop"/>
+    <entry id="so-88" parent="al-8" title="Netro" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="601" bitRate="192" userRating="5" playCount="1" played="2026-12-21T07:29:31Z" track="10" genre="Electronica,Dance" size="14445467" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/10_Netro.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2" username="user" minutesAgo="0" playerId="0" playerName="">
+      <genres name="Electronica"/>
+      <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-1.28" trackPeak="1"/>
     </entry>
   </nowPlaying>
 </subsonic-response>

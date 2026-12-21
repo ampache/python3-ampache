@@ -2,8 +2,8 @@
 <subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1">
   <artistInfo>
     <musicBrainzId/>
-    <smallImageUrl/>
-    <mediumImageUrl/>
-    <largeImageUrl/>
+    <smallImageUrl>https://music.com.au/images/blankalbum.png</smallImageUrl>
+    <mediumImageUrl>https://music.com.au/images/blankalbum.png</mediumImageUrl>
+    <largeImageUrl>https://music.com.au/images/blankalbum.png</largeImageUrl>
   </artistInfo>
 </subsonic-response>

@@ -2,13 +2,10 @@
     "subsonic-response": {
         "status": "ok",
         "version": "1.16.1",
-        "type": "ampache",
-        "serverVersion": "6.8.0",
-        "openSubsonic": true,
         "jukeboxPlaylist": {
-            "currentIndex": 1,
+            "currentIndex": 0,
             "playing": false,
-            "gain": 100,
+            "gain": 30,
             "position": 0,
             "entry": []
         }

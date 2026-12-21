@@ -3,532 +3,103 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "topSongs": {
             "song": [
                 {
-                    "id": "so-65",
-                    "parent": "al-2",
-                    "title": "YellowSmoke",
+                    "id": "so-96",
+                    "parent": "al-9",
+                    "title": "Creeping Lawler 2",
                     "isDir": false,
                     "isVideo": false,
                     "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 290,
-                    "bitRate": 20,
+                    "albumId": "al-9",
+                    "album": "Creeping Lawler 2",
+                    "artistId": "ar-15",
+                    "artist": "Warfare 3.0",
+                    "coverArt": "al-9",
+                    "duration": 296,
+                    "bitRate": 1411,
                     "userRating": 5,
-                    "playCount": 2,
-                    "created": "2021-02-23T04:24:49Z",
-                    "track": 2,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 754935,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/02-Synthetic_-_YellowSmoke20k22hS.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-56",
-                    "parent": "al-2",
-                    "title": "Black&BlueSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 500,
-                    "bitRate": 62,
-                    "userRating": 5,
-                    "playCount": 2,
-                    "created": "2021-02-23T04:24:48Z",
+                    "playCount": 4,
+                    "played": "2025-07-01T04:16:22Z",
+                    "created": "2021-02-23T04:24:51Z",
                     "track": 1,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 4010069,
+                    "size": 52345628,
                     "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/01-Synthetic_-_BlackBlueSmokeDM20k22kh_64kb.mp3",
+                    "suffix": "wav",
+                    "contentType": "audio/wav",
+                    "path": "/media/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.wav",
                     "artists": [
                         {
-                            "id": "ar-2",
-                            "name": "Synthetic"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
                     "albumArtists": [
                         {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ]
-                },
-                {
-                    "id": "so-54",
-                    "parent": "al-2",
-                    "title": "Red&GreenSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 400,
-                    "bitRate": 62,
-                    "userRating": 5,
-                    "averageRating": 3,
-                    "playCount": 1,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 5,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
-                    "size": 3209468,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/05-Synthetic_-_RedGreenSmokePM20k44khM_64kb.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ]
-                },
-                {
-                    "id": "so-55",
-                    "parent": "al-2",
-                    "title": "Red&GreenSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 400,
-                    "bitRate": 62,
-                    "playCount": 1,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 5,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 3209886,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/05-Synthetic_-_RedGreenSmokePM20k22khS_64kb.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ]
-                },
-                {
-                    "id": "so-62",
-                    "parent": "al-2",
-                    "title": "PurpleSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 390,
-                    "bitRate": 20,
-                    "userRating": 5,
-                    "playCount": 1,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 3,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 1014135,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/03-Synthetic_-_PurpleSmokeVMix20k22khS2.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
+                    "displayArtist": "Warfare 3.0",
+                    "displayAlbumArtist": "Warfare 3.0",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -4.31,
+                        "trackPeak": 0.989
+                    },
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
                 {
-                    "id": "so-63",
-                    "parent": "al-2",
-                    "title": "Red&GreenSmoke",
+                    "id": "so-97",
+                    "parent": "al-9",
+                    "title": "Creeping Lawler 2",
                     "isDir": false,
                     "isVideo": false,
                     "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 400,
-                    "bitRate": 20,
-                    "userRating": 5,
+                    "albumId": "al-9",
+                    "album": "Creeping Lawler 2",
+                    "artistId": "ar-15",
+                    "artist": "Warfare 3.0",
+                    "coverArt": "al-9",
+                    "duration": 296,
+                    "bitRate": 177,
                     "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 5,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 1041065,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/05-Synthetic_-_RedGreenSmokePM20k22khS.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-64",
-                    "parent": "al-2",
-                    "title": "Black&BlueSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 500,
-                    "bitRate": 20,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
+                    "created": "2021-02-23T04:24:51Z",
                     "track": 1,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 1298295,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/01-Synthetic_-_BlackBlueSmokeDM20k22kh.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-57",
-                    "parent": "al-2",
-                    "title": "PurpleSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 390,
-                    "bitRate": 62,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 3,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 3131519,
+                    "size": 6652448,
                     "discNumber": 1,
                     "suffix": "mp3",
                     "contentType": "audio/mpeg",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/03-Synthetic_-_PurpleSmokeVMix20k22khS2_64kb.mp3",
+                    "path": "/media/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.mp3",
                     "artists": [
                         {
-                            "id": "ar-2",
-                            "name": "Synthetic"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
                     "albumArtists": [
                         {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ]
-                },
-                {
-                    "id": "so-58",
-                    "parent": "al-2",
-                    "title": "BrownSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 304,
-                    "bitRate": 62,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 4,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
-                    "size": 2441886,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/04-Synthetic_-_BrownSmokeYSBM20k22khS_64kb.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ]
-                },
-                {
-                    "id": "so-59",
-                    "parent": "al-2",
-                    "title": "YellowSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 290,
-                    "bitRate": 62,
-                    "userRating": 5,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 2,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 2325568,
-                    "discNumber": 1,
-                    "suffix": "mp3",
-                    "contentType": "audio/mpeg",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/02-Synthetic_-_YellowSmoke20k22hS_64kb.mp3",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ]
-                },
-                {
-                    "id": "so-60",
-                    "parent": "al-2",
-                    "title": "BrownSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 304,
-                    "bitRate": 20,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 4,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 792375,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/04-Synthetic_-_BrownSmokeYSBM20k22khS.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-61",
-                    "parent": "al-2",
-                    "title": "Red&GreenSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 400,
-                    "bitRate": 20,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 5,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 1044851,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/05-Synthetic_-_RedGreenSmokePM20k44khM.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
+                    "displayArtist": "Warfare 3.0",
+                    "displayAlbumArtist": "Warfare 3.0",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -4.32,
+                        "trackPeak": 0.977
+                    }
                 }
             ]
         }

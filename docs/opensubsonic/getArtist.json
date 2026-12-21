@@ -3,38 +3,42 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "artist": {
-            "id": "ar-36",
-            "name": "Comfort Fit",
-            "coverArt": "ar-36",
+            "id": "ar-12",
+            "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
+            "coverArt": "ar-12",
             "albumCount": 1,
+            "userRating": 1,
+            "musicBrainzId": "",
+            "roles": [
+                "albumartist",
+                "artist"
+            ],
+            "artistImageUrl": "https://music.com.au/image.php?object_id=12&object_type=artist&id=87&name=art.jpg",
             "album": [
                 {
-                    "id": "al-21",
-                    "name": "Forget and Remember",
+                    "id": "al-6",
+                    "name": "\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)",
                     "version": "",
-                    "coverArt": "al-21",
-                    "songCount": 20,
-                    "created": "2021-07-22T02:09:31+00:00",
-                    "duration": 4248,
-                    "playCount": 3,
-                    "artistId": "ar-36",
-                    "artist": "Comfort Fit",
-                    "year": 2005,
-                    "genre": "Hip-Hop",
-                    "genres": [
-                        {
-                            "name": "Hip-Hop"
-                        }
-                    ],
+                    "coverArt": "al-6",
+                    "songCount": 2,
+                    "created": "2021-02-23T04:24:50+00:00",
+                    "duration": 600,
+                    "playCount": 2,
+                    "played": "2025-07-01T03:53:08Z",
+                    "artistId": "ar-12",
+                    "artist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
+                    "userRating": 1,
                     "artists": [
                         {
-                            "id": "ar-36",
-                            "name": "Comfort Fit"
+                            "id": "ar-12",
+                            "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
                         }
-                    ]
+                    ],
+                    "displayArtist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
+                    "musicBrainzId": ""
                 }
             ]
         }

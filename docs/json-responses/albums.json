@@ -1,53 +1,62 @@
 {
     "total_count": 1,
-    "md5": "c8bde69a9f79ca24059e3807f9a3bcf8",
+    "md5": "60fda3b54003017dc64a0c492471bbfe",
     "album": [
         {
-            "id": "10",
-            "name": "CARN\u00daN - MALKUTH (Demo 1996)",
+            "id": "8",
+            "name": "Nofi Devices",
             "prefix": null,
-            "basename": "CARN\u00daN - MALKUTH (Demo 1996)",
+            "basename": "Nofi Devices",
             "artist": {
-                "id": "16",
-                "name": "CARN\u00daN",
+                "id": "14",
+                "name": "Nofi\/found.",
                 "prefix": "",
-                "basename": "CARN\u00daN"
+                "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "16",
-                    "name": "CARN\u00daN",
+                    "id": "14",
+                    "name": "Nofi\/found.",
                     "prefix": "",
-                    "basename": "CARN\u00daN"
+                    "basename": "Nofi\/found."
                 }
             ],
             "songartists": [
                 {
-                    "id": "16",
-                    "name": "CARN\u00daN",
+                    "id": "14",
+                    "name": "Nofi\/found.",
                     "prefix": "",
-                    "basename": "CARN\u00daN"
+                    "basename": "Nofi\/found."
                 }
             ],
-            "time": 3873,
-            "year": 1996,
+            "time": 4423,
+            "year": 0,
             "tracks": [],
-            "songcount": 9,
+            "songcount": 11,
             "diskcount": 1,
             "type": null,
-            "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&id=63&name=art.jpg",
+            "genre": [
+                {
+                    "id": "5",
+                    "name": "Electronica"
+                },
+                {
+                    "id": "6",
+                    "name": "Dance"
+                }
+            ],
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 2,
             "averagerating": null,
             "mbid": null,
             "mbid_group": null,
             "catalog": "1",
             "addition_time": 1675665915,
-            "last_played": "2025-07-01T04:23:04+00:00",
-            "playcount": 6,
-            "skipcount": 0,
+            "last_played": "2025-07-01T04:07:00+00:00",
+            "playcount": 9,
+            "skipcount": 1,
             "original_year": 0,
             "release_status": null,
             "barcode": null,

@@ -1,25 +1,265 @@
 {
     "total_count": 77,
-    "md5": "7820dc20d4431625101037174309c63c",
+    "md5": "d1f4d7bb858b54ce246fcdb221b61e12",
     "song": [
         {
-            "id": "60",
-            "title": "BrownSmoke",
-            "name": "BrownSmoke",
+            "id": "133",
+            "title": "Kurz Vor Danach Ganz '05",
+            "name": "Kurz Vor Danach Ganz '05",
+            "artist": {
+                "id": "36",
+                "name": "Comfort Fit",
+                "prefix": "",
+                "basename": "Comfort Fit"
+            },
+            "artists": [
+                {
+                    "id": "36",
+                    "name": "Comfort Fit",
+                    "prefix": "",
+                    "basename": "Comfort Fit"
+                }
+            ],
+            "album": {
+                "id": "21",
+                "name": "Forget and Remember",
+                "prefix": null,
+                "basename": "Forget and Remember"
+            },
+            "albumartist": {
+                "id": "36",
+                "name": "Comfort Fit",
+                "prefix": "",
+                "basename": "Comfort Fit"
+            },
+            "disk": 2,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 13,
+            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/13 - Kurz Vor Danach Ganz \u201805.mp3",
+            "genre": [
+                {
+                    "id": "8",
+                    "name": "Hip-Hop"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 1,
+            "time": 247,
+            "year": 2005,
+            "format": "mp3",
+            "stream_format": "mp3",
+            "bitrate": 230429,
+            "stream_bitrate": 32000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mpeg",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=133&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Kurz%20Vor%20Danach%20Ganz%20-05.mp3",
+            "size": 7136353,
+            "mbid": "60ca3461-5f2b-4d0d-9cc5-ce79b358de7b",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "4",
+            "composer": null,
+            "channels": 2,
+            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-13-comfort_fit-kurz_vor_danach_ganz_05\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
+            "license": null,
+            "publisher": "Tokyo Dawn Records",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920258,
+            "skipcount": 0
+        },
+        {
+            "id": "90",
+            "title": "Invo",
+            "name": "Invo",
+            "artist": {
+                "id": "14",
+                "name": "Nofi\/found.",
+                "prefix": "",
+                "basename": "Nofi\/found."
+            },
+            "artists": [
+                {
+                    "id": "14",
+                    "name": "Nofi\/found.",
+                    "prefix": "",
+                    "basename": "Nofi\/found."
+                }
+            ],
+            "album": {
+                "id": "8",
+                "name": "Nofi Devices",
+                "prefix": null,
+                "basename": "Nofi Devices"
+            },
+            "albumartist": {
+                "id": "14",
+                "name": "Nofi\/found.",
+                "prefix": "",
+                "basename": "Nofi\/found."
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 1,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/01_Invo.mp3",
+            "genre": [
+                {
+                    "id": "5",
+                    "name": "Electronica"
+                },
+                {
+                    "id": "6",
+                    "name": "Dance"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 2,
+            "time": 47,
+            "year": 0,
+            "format": "mp3",
+            "stream_format": "mp3",
+            "bitrate": 192000,
+            "stream_bitrate": 32000,
+            "rate": 44100,
+            "mode": "cbr",
+            "mime": "audio\/mpeg",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=90&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Invo.mp3",
+            "size": 1140815,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": "Jeffrey Melton",
+            "channels": 2,
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+            "license": null,
+            "publisher": "archive.org",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -3.05,
+            "replaygain_track_peak": 0.933,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162549,
+            "skipcount": 0
+        },
+        {
+            "id": "132",
+            "title": "Hairy Crushed Nuts",
+            "name": "Hairy Crushed Nuts",
+            "artist": {
+                "id": "36",
+                "name": "Comfort Fit",
+                "prefix": "",
+                "basename": "Comfort Fit"
+            },
+            "artists": [
+                {
+                    "id": "36",
+                    "name": "Comfort Fit",
+                    "prefix": "",
+                    "basename": "Comfort Fit"
+                }
+            ],
+            "album": {
+                "id": "21",
+                "name": "Forget and Remember",
+                "prefix": null,
+                "basename": "Forget and Remember"
+            },
+            "albumartist": {
+                "id": "36",
+                "name": "Comfort Fit",
+                "prefix": "",
+                "basename": "Comfort Fit"
+            },
+            "disk": 2,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 15,
+            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/15 - Hairy Crushed Nuts.mp3",
+            "genre": [
+                {
+                    "id": "8",
+                    "name": "Hip-Hop"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 3,
+            "time": 267,
+            "year": 2005,
+            "format": "mp3",
+            "stream_format": "mp3",
+            "bitrate": 248806,
+            "stream_bitrate": 32000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mpeg",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=132&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Hairy%20Crushed%20Nuts.mp3",
+            "size": 8328099,
+            "mbid": "db672da0-963b-45a4-b3d8-23efc9c1953d",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "4",
+            "composer": null,
+            "channels": 2,
+            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-15-comfort_fit-hairy_crushed_nuts\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
+            "license": null,
+            "publisher": "Tokyo Dawn Records",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920259,
+            "skipcount": 0
+        },
+        {
+            "id": "200",
+            "title": "ZZZ_DELETE_ME_TEST_SONG",
+            "name": "ZZZ_DELETE_ME_TEST_SONG",
             "artist": {
                 "id": "2",
                 "name": "Synthetic",
                 "prefix": "",
                 "basename": "Synthetic"
             },
-            "artists": [
-                {
-                    "id": "2",
-                    "name": "Synthetic",
-                    "prefix": "",
-                    "basename": "Synthetic"
-                }
-            ],
+            "artists": [],
             "album": {
                 "id": "2",
                 "name": "Colorsmoke EP",
@@ -35,28 +275,23 @@
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/04-Synthetic_-_BrownSmokeYSBM20k22khS.wma",
-            "genre": [
-                {
-                    "id": "1",
-                    "name": "Electronic"
-                }
-            ],
+            "track": 99,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/__ZZZ_DELETE_ME\/ZZZ_DELETE_ME_TEST_SONG.mp3",
+            "genre": [],
             "mood": [],
-            "playlisttrack": 1,
-            "time": 304,
+            "playlisttrack": 4,
+            "time": 180,
             "year": 2007,
-            "format": "wma",
+            "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 20627,
+            "bitrate": 64000,
             "stream_bitrate": 32000,
             "rate": 22050,
             "mode": "cbr",
-            "mime": "audio\/x-ms-wma",
+            "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=60&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20BrownSmoke.mp3",
-            "size": 792375,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=200&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20ZZZ-DELETE-ME-TEST-SONG.mp3",
+            "size": 1000000,
             "mbid": null,
             "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "has_art": true,
@@ -68,163 +303,6 @@
             "catalog": "1",
             "composer": null,
             "channels": 2,
-            "comment": "Made with Sony ACID 5",
-            "license": null,
-            "publisher": "20kbps rec.",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
-            "r128_album_gain": null,
-            "r128_track_gain": null,
-            "addition_time": 1675665915,
-            "update_time": 1617174830,
-            "skipcount": 0
-        },
-        {
-            "id": "124",
-            "title": "True Form",
-            "name": "True Form",
-            "artist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": "",
-                "basename": "Comfort Fit"
-            },
-            "artists": [
-                {
-                    "id": "36",
-                    "name": "Comfort Fit",
-                    "prefix": "",
-                    "basename": "Comfort Fit"
-                }
-            ],
-            "album": {
-                "id": "21",
-                "name": "Forget and Remember",
-                "prefix": null,
-                "basename": "Forget and Remember"
-            },
-            "albumartist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": "",
-                "basename": "Comfort Fit"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": null,
-            "track": 6,
-            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/6 - True Form.mp3",
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Hip-Hop"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 2,
-            "time": 192,
-            "year": 2005,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 243031,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=124&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20True%20Form.mp3",
-            "size": 5848663,
-            "mbid": "8bf3acd2-860b-4ece-896f-9b2de89e35fa",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
-            "catalog": "4",
-            "composer": null,
-            "channels": 2,
-            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-06-comfort_fit-true_form\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
-            "license": null,
-            "publisher": "Tokyo Dawn Records",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
-            "r128_album_gain": null,
-            "r128_track_gain": null,
-            "addition_time": 1675665915,
-            "update_time": 1626920258,
-            "skipcount": 0
-        },
-        {
-            "id": "110",
-            "title": "I wanna walk through the fire",
-            "name": "I wanna walk through the fire",
-            "artist": {
-                "id": "23",
-                "name": "Manic Notion",
-                "prefix": "",
-                "basename": "Manic Notion"
-            },
-            "artists": [
-                {
-                    "id": "23",
-                    "name": "Manic Notion",
-                    "prefix": "",
-                    "basename": "Manic Notion"
-                }
-            ],
-            "album": {
-                "id": "12",
-                "name": "Buried in Nausea",
-                "prefix": null,
-                "basename": "Buried in Nausea"
-            },
-            "albumartist": {
-                "id": "19",
-                "name": "Various Artists",
-                "prefix": "",
-                "basename": "Various Artists"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": null,
-            "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/01ManicNotion-IWannaWalkThroughTheFire.m4a",
-            "genre": [],
-            "mood": [],
-            "playlisttrack": 3,
-            "time": 197,
-            "year": 2012,
-            "format": "m4a",
-            "stream_format": "mp3",
-            "bitrate": 267320,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/mp4",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=110&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Manic%20Notion%20-%20I%20wanna%20walk%20through%20the%20fire.mp3",
-            "size": 6651911,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 3,
-            "last_played": "2025-07-01T04:01:04+00:00",
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
             "comment": null,
             "license": null,
             "publisher": null,
@@ -232,93 +310,12 @@
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -5.15,
-            "replaygain_track_peak": 0.989,
-            "r128_album_gain": null,
-            "r128_track_gain": null,
-            "addition_time": 1675665915,
-            "update_time": 1617162547,
-            "skipcount": 0
-        },
-        {
-            "id": "125",
-            "title": "Take a Look",
-            "name": "Take a Look",
-            "artist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": "",
-                "basename": "Comfort Fit"
-            },
-            "artists": [
-                {
-                    "id": "36",
-                    "name": "Comfort Fit",
-                    "prefix": "",
-                    "basename": "Comfort Fit"
-                }
-            ],
-            "album": {
-                "id": "21",
-                "name": "Forget and Remember",
-                "prefix": null,
-                "basename": "Forget and Remember"
-            },
-            "albumartist": {
-                "id": "36",
-                "name": "Comfort Fit",
-                "prefix": "",
-                "basename": "Comfort Fit"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": null,
-            "track": 5,
-            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/5 - Take a Look.mp3",
-            "genre": [
-                {
-                    "id": "8",
-                    "name": "Hip-Hop"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 4,
-            "time": 230,
-            "year": 2005,
-            "format": "mp3",
-            "stream_format": "mp3",
-            "bitrate": 243729,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/mpeg",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=125&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Take%20a%20Look.mp3",
-            "size": 7018987,
-            "mbid": "8a3bdac5-f0bd-4197-9deb-d4880d6f3b6d",
-            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
-            "catalog": "4",
-            "composer": null,
-            "channels": 2,
-            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-05-comfort_fit-take_a_look\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
-            "license": null,
-            "publisher": "Tokyo Dawn Records",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
             "replaygain_track_gain": null,
             "replaygain_track_peak": null,
             "r128_album_gain": null,
             "r128_track_gain": null,
             "addition_time": 1675665915,
-            "update_time": 1626920258,
+            "update_time": 1614054288,
             "skipcount": 0
         }
     ]

@@ -3,7 +3,7 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "shares": {
             "share": [
@@ -29,11 +29,11 @@
                             "artist": "Warfare 3.0",
                             "coverArt": "al-9",
                             "duration": 296,
-                            "bitRate": 1378,
+                            "bitRate": 1411,
                             "userRating": 5,
-                            "playCount": 5,
+                            "playCount": 4,
+                            "played": "2025-07-01T04:16:22Z",
                             "created": "2021-02-23T04:24:51Z",
-                            "starred": "2026-07-10T00:31:06Z",
                             "track": 1,
                             "size": 52345628,
                             "discNumber": 1,
@@ -52,6 +52,16 @@
                                     "name": "Warfare 3.0"
                                 }
                             ],
+                            "displayArtist": "Warfare 3.0",
+                            "displayAlbumArtist": "Warfare 3.0",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": -4.31,
+                                "trackPeak": 0.989
+                            },
                             "transcodedSuffix": "mp3",
                             "transcodedContentType": "audio/mpeg"
                         },
@@ -68,7 +78,7 @@
                             "artist": "Warfare 3.0",
                             "coverArt": "al-9",
                             "duration": 296,
-                            "bitRate": 173,
+                            "bitRate": 177,
                             "playCount": 0,
                             "created": "2021-02-23T04:24:51Z",
                             "track": 1,
@@ -88,7 +98,17 @@
                                     "id": "ar-15",
                                     "name": "Warfare 3.0"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "Warfare 3.0",
+                            "displayAlbumArtist": "Warfare 3.0",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": -4.32,
+                                "trackPeak": 0.977
+                            }
                         }
                     ]
                 },
@@ -113,11 +133,11 @@
                             "artist": "structura",
                             "coverArt": "al-18",
                             "duration": 84,
-                            "bitRate": 187,
+                            "bitRate": 192,
                             "userRating": 5,
-                            "playCount": 2,
+                            "playCount": 1,
+                            "played": "2025-07-01T04:09:20Z",
                             "created": "2021-02-23T04:24:50Z",
-                            "starred": "2026-07-10T01:46:39Z",
                             "track": 1,
                             "year": 2007,
                             "genre": "Noise",
@@ -142,7 +162,17 @@
                                     "id": "ar-11",
                                     "name": "structura"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "structura",
+                            "displayAlbumArtist": "structura",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 0,
+                                "trackPeak": 0
+                            }
                         },
                         {
                             "id": "so-77",
@@ -157,7 +187,7 @@
                             "artist": "structura",
                             "coverArt": "al-18",
                             "duration": 237,
-                            "bitRate": 187,
+                            "bitRate": 192,
                             "playCount": 0,
                             "created": "2021-02-23T04:24:50Z",
                             "track": 2,
@@ -184,7 +214,17 @@
                                     "id": "ar-11",
                                     "name": "structura"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "structura",
+                            "displayAlbumArtist": "structura",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 0,
+                                "trackPeak": 0
+                            }
                         },
                         {
                             "id": "so-74",
@@ -199,7 +239,7 @@
                             "artist": "structura",
                             "coverArt": "al-18",
                             "duration": 143,
-                            "bitRate": 187,
+                            "bitRate": 192,
                             "playCount": 0,
                             "created": "2021-02-23T04:24:50Z",
                             "track": 3,
@@ -226,7 +266,17 @@
                                     "id": "ar-11",
                                     "name": "structura"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "structura",
+                            "displayAlbumArtist": "structura",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 0,
+                                "trackPeak": 0
+                            }
                         },
                         {
                             "id": "so-76",
@@ -241,10 +291,11 @@
                             "artist": "structura",
                             "coverArt": "al-18",
                             "duration": 317,
-                            "bitRate": 187,
+                            "bitRate": 192,
                             "userRating": 3,
                             "averageRating": 3,
                             "playCount": 1,
+                            "played": "2021-02-23T04:36:54Z",
                             "created": "2021-02-23T04:24:50Z",
                             "track": 4,
                             "year": 2007,
@@ -270,7 +321,17 @@
                                     "id": "ar-11",
                                     "name": "structura"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "structura",
+                            "displayAlbumArtist": "structura",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 0,
+                                "trackPeak": 0
+                            }
                         },
                         {
                             "id": "so-73",
@@ -285,7 +346,7 @@
                             "artist": "structura",
                             "coverArt": "al-18",
                             "duration": 310,
-                            "bitRate": 187,
+                            "bitRate": 192,
                             "playCount": 0,
                             "created": "2021-02-23T04:24:50Z",
                             "track": 5,
@@ -312,7 +373,17 @@
                                     "id": "ar-11",
                                     "name": "structura"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "structura",
+                            "displayAlbumArtist": "structura",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 0,
+                                "trackPeak": 0
+                            }
                         },
                         {
                             "id": "so-75",
@@ -327,10 +398,11 @@
                             "artist": "structura",
                             "coverArt": "al-18",
                             "duration": 248,
-                            "bitRate": 187,
+                            "bitRate": 192,
                             "userRating": 5,
                             "averageRating": 3,
                             "playCount": 1,
+                            "played": "2025-07-01T04:10:02Z",
                             "created": "2021-02-23T04:24:50Z",
                             "track": 6,
                             "year": 2007,
@@ -356,7 +428,17 @@
                                     "id": "ar-11",
                                     "name": "structura"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "structura",
+                            "displayAlbumArtist": "structura",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 0,
+                                "trackPeak": 0
+                            }
                         }
                     ]
                 },
@@ -381,9 +463,10 @@
                             "artist": "Synthetic",
                             "coverArt": "al-2",
                             "duration": 500,
-                            "bitRate": 62,
+                            "bitRate": 64,
                             "userRating": 5,
                             "playCount": 2,
+                            "played": "2025-07-01T04:23:46Z",
                             "created": "2021-02-23T04:24:48Z",
                             "track": 1,
                             "year": 2007,
@@ -409,7 +492,20 @@
                                     "id": "ar-2",
                                     "name": "Synthetic"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "moods": [
+                                "Energetic"
+                            ],
+                            "replayGain": {
+                                "trackGain": -5.11,
+                                "trackPeak": 1
+                            }
                         },
                         {
                             "id": "so-64",
@@ -452,6 +548,14 @@
                                     "name": "Synthetic"
                                 }
                             ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "bookmarkPosition": 10,
+                            "replayGain": {},
                             "transcodedSuffix": "mp3",
                             "transcodedContentType": "audio/mpeg"
                         },
@@ -468,7 +572,7 @@
                             "artist": "Synthetic",
                             "coverArt": "al-2",
                             "duration": 290,
-                            "bitRate": 62,
+                            "bitRate": 64,
                             "userRating": 5,
                             "playCount": 0,
                             "created": "2021-02-23T04:24:48Z",
@@ -496,7 +600,17 @@
                                     "id": "ar-2",
                                     "name": "Synthetic"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 2.75,
+                                "trackPeak": 0.716
+                            }
                         },
                         {
                             "id": "so-65",
@@ -514,6 +628,7 @@
                             "bitRate": 20,
                             "userRating": 5,
                             "playCount": 2,
+                            "played": "2025-07-01T03:22:02Z",
                             "created": "2021-02-23T04:24:49Z",
                             "track": 2,
                             "year": 2007,
@@ -540,6 +655,13 @@
                                     "name": "Synthetic"
                                 }
                             ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {},
                             "transcodedSuffix": "mp3",
                             "transcodedContentType": "audio/mpeg"
                         },
@@ -556,7 +678,7 @@
                             "artist": "Synthetic",
                             "coverArt": "al-2",
                             "duration": 390,
-                            "bitRate": 62,
+                            "bitRate": 64,
                             "playCount": 0,
                             "created": "2021-02-23T04:24:48Z",
                             "track": 3,
@@ -583,7 +705,17 @@
                                     "id": "ar-2",
                                     "name": "Synthetic"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": -5.13,
+                                "trackPeak": 1
+                            }
                         },
                         {
                             "id": "so-62",
@@ -601,6 +733,7 @@
                             "bitRate": 20,
                             "userRating": 5,
                             "playCount": 1,
+                            "played": "2025-07-01T03:49:25Z",
                             "created": "2021-02-23T04:24:48Z",
                             "track": 3,
                             "year": 2007,
@@ -627,6 +760,13 @@
                                     "name": "Synthetic"
                                 }
                             ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {},
                             "transcodedSuffix": "mp3",
                             "transcodedContentType": "audio/mpeg"
                         },
@@ -643,7 +783,7 @@
                             "artist": "Synthetic",
                             "coverArt": "al-2",
                             "duration": 304,
-                            "bitRate": 62,
+                            "bitRate": 64,
                             "playCount": 0,
                             "created": "2021-02-23T04:24:48Z",
                             "track": 4,
@@ -670,7 +810,17 @@
                                     "id": "ar-2",
                                     "name": "Synthetic"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {
+                                "trackGain": 0.96,
+                                "trackPeak": 0.912
+                            }
                         },
                         {
                             "id": "so-60",
@@ -713,6 +863,13 @@
                                     "name": "Synthetic"
                                 }
                             ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {},
                             "transcodedSuffix": "mp3",
                             "transcodedContentType": "audio/mpeg"
                         },
@@ -729,10 +886,11 @@
                             "artist": "Synthetic",
                             "coverArt": "al-2",
                             "duration": 400,
-                            "bitRate": 62,
+                            "bitRate": 64,
                             "userRating": 5,
                             "averageRating": 3,
-                            "playCount": 1,
+                            "playCount": 2,
+                            "played": "2026-12-02T07:10:59Z",
                             "created": "2021-02-23T04:24:48Z",
                             "track": 5,
                             "year": 2007,
@@ -758,7 +916,20 @@
                                     "id": "ar-2",
                                     "name": "Synthetic"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 1,
+                            "moods": [
+                                "Calm"
+                            ],
+                            "replayGain": {
+                                "trackGain": -2.88,
+                                "trackPeak": 0.977
+                            }
                         },
                         {
                             "id": "so-55",
@@ -773,8 +944,9 @@
                             "artist": "Synthetic",
                             "coverArt": "al-2",
                             "duration": 400,
-                            "bitRate": 62,
+                            "bitRate": 64,
                             "playCount": 1,
+                            "played": "2021-02-23T04:39:24Z",
                             "created": "2021-02-23T04:24:48Z",
                             "track": 5,
                             "year": 2007,
@@ -800,7 +972,20 @@
                                     "id": "ar-2",
                                     "name": "Synthetic"
                                 }
-                            ]
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "moods": [
+                                "Calm"
+                            ],
+                            "replayGain": {
+                                "trackGain": -4.06,
+                                "trackPeak": 1
+                            }
                         },
                         {
                             "id": "so-61",
@@ -843,6 +1028,13 @@
                                     "name": "Synthetic"
                                 }
                             ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 44100,
+                            "channelCount": 1,
+                            "replayGain": {},
                             "transcodedSuffix": "mp3",
                             "transcodedContentType": "audio/mpeg"
                         },
@@ -888,8 +1080,91 @@
                                     "name": "Synthetic"
                                 }
                             ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {},
                             "transcodedSuffix": "mp3",
                             "transcodedContentType": "audio/mpeg"
+                        },
+                        {
+                            "id": "so-200",
+                            "parent": "al-2",
+                            "title": "ZZZ_DELETE_ME_TEST_SONG",
+                            "isDir": false,
+                            "isVideo": false,
+                            "type": "music",
+                            "albumId": "al-2",
+                            "album": "Colorsmoke EP",
+                            "artistId": "ar-2",
+                            "artist": "Synthetic",
+                            "coverArt": "al-2",
+                            "duration": 180,
+                            "bitRate": 64,
+                            "playCount": 0,
+                            "created": "2021-02-23T04:24:48Z",
+                            "track": 99,
+                            "year": 2007,
+                            "size": 1000000,
+                            "discNumber": 1,
+                            "suffix": "mp3",
+                            "contentType": "audio/mpeg",
+                            "path": "/media/music/__ZZZ_DELETE_ME/ZZZ_DELETE_ME_TEST_SONG.mp3",
+                            "artists": [],
+                            "albumArtists": [
+                                {
+                                    "id": "ar-2",
+                                    "name": "Synthetic"
+                                }
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {}
+                        },
+                        {
+                            "id": "so-201",
+                            "parent": "al-2",
+                            "title": "ZZZ_DELETE_ME_TEST_SONG_xml",
+                            "isDir": false,
+                            "isVideo": false,
+                            "type": "music",
+                            "albumId": "al-2",
+                            "album": "Colorsmoke EP",
+                            "artistId": "ar-2",
+                            "artist": "Synthetic",
+                            "coverArt": "al-2",
+                            "duration": 180,
+                            "bitRate": 64,
+                            "playCount": 0,
+                            "created": "2021-02-23T04:24:48Z",
+                            "track": 99,
+                            "year": 2007,
+                            "size": 1000000,
+                            "discNumber": 1,
+                            "suffix": "mp3",
+                            "contentType": "audio/mpeg",
+                            "path": "/media/music/__ZZZ_DELETE_ME/ZZZ_DELETE_ME_TEST_SONG_xml.mp3",
+                            "artists": [],
+                            "albumArtists": [
+                                {
+                                    "id": "ar-2",
+                                    "name": "Synthetic"
+                                }
+                            ],
+                            "displayArtist": "Synthetic",
+                            "displayAlbumArtist": "Synthetic",
+                            "musicBrainzId": "",
+                            "mediaType": "song",
+                            "samplingRate": 22050,
+                            "channelCount": 2,
+                            "replayGain": {}
                         }
                     ]
                 }
