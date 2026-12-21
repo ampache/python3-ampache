@@ -1,226 +1,104 @@
 [
     {
-        "id": "83",
-        "title": "Sensorisk Deprivation",
-        "name": "Sensorisk Deprivation",
+        "id": "78",
+        "title": "inominavel p01",
+        "name": "inominavel p01",
         "artist": {
-            "id": "13",
-            "name": "IOK-1"
+            "id": "11",
+            "name": "structura"
         },
         "album": {
-            "id": "7",
-            "name": "Sensorisk Deprivation"
+            "id": "18",
+            "name": "Inominavel (live.v.01)"
         },
         "albumartist": {
-            "id": "13",
-            "name": "IOK-1"
+            "id": "",
+            "name": "structura"
         },
         "disk": 1,
         "track": 1,
-        "filename": "\/media\/music\/IOK-1\/Sensorisk Deprivation\/01_-_IOK-1_-_Sensorisk_Deprivation.flac",
+        "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/01_structura_-_inominavel_p01.mp3",
         "tag": [
             {
-                "id": "4",
-                "name": "Dark Ambient"
+                "id": "3",
+                "name": "Noise"
             }
         ],
         "playlisttrack": 1,
-        "time": 818,
-        "year": 2011,
-        "bitrate": 385823,
+        "time": 84,
+        "year": 2007,
+        "bitrate": 192000,
         "rate": 44100,
-        "mode": "vbr",
-        "mime": "audio\/flac",
-        "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=83&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Sensorisk%20Deprivation.mp3",
-        "size": 39473388,
+        "mode": "cbr",
+        "mime": "audio\/mpeg",
+        "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=78&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p01.mp3",
+        "size": 2036632,
         "mbid": null,
         "album_mbid": null,
         "artist_mbid": null,
         "albumartist_mbid": null,
-        "art": "http:\/\/localhost:8989\/image.php?object_id=7&object_type=album&id=431&name=art.jpg",
+        "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
         "flag": 0,
-        "preciserating": null,
-        "rating": null,
+        "preciserating": 5,
+        "rating": 5,
         "averagerating": null,
         "playcount": 1,
         "catalog": 1,
         "composer": null,
         "channels": 2,
-        "comment": "DNA Production release\r\nCatalogue # DNA 119",
+        "comment": "http:\/\/enoughrecords.scene.org",
         "license": null,
         "publisher": "archive.org",
         "language": null,
         "replaygain_album_gain": null,
         "replaygain_album_peak": null,
-        "replaygain_track_gain": 1.11,
-        "replaygain_track_peak": 0.977,
+        "replaygain_track_gain": 0,
+        "replaygain_track_peak": 0,
         "genre": [
             {
-                "name": "Dark Ambient"
+                "name": "Noise"
             }
         ]
     },
     {
-        "id": "82",
-        "title": "Vanvett",
-        "name": "Vanvett",
+        "id": "77",
+        "title": "inominavel p02",
+        "name": "inominavel p02",
         "artist": {
-            "id": "13",
-            "name": "IOK-1"
+            "id": "11",
+            "name": "structura"
         },
         "album": {
-            "id": "7",
-            "name": "Sensorisk Deprivation"
+            "id": "18",
+            "name": "Inominavel (live.v.01)"
         },
         "albumartist": {
-            "id": "13",
-            "name": "IOK-1"
+            "id": "",
+            "name": "structura"
         },
         "disk": 1,
         "track": 2,
-        "filename": "\/media\/music\/IOK-1\/Sensorisk Deprivation\/02_-_IOK-1_-_Vanvett.flac",
+        "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/02_structura_-_inominavel_p02.mp3",
         "tag": [
             {
-                "id": "4",
-                "name": "Dark Ambient"
+                "id": "3",
+                "name": "Noise"
             }
         ],
         "playlisttrack": 2,
-        "time": 825,
-        "year": 2011,
-        "bitrate": 371855,
+        "time": 237,
+        "year": 2007,
+        "bitrate": 192000,
         "rate": 44100,
-        "mode": "vbr",
-        "mime": "audio\/flac",
-        "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=82&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Vanvett.mp3",
-        "size": 38389422,
+        "mode": "cbr",
+        "mime": "audio\/mpeg",
+        "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=77&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p02.mp3",
+        "size": 5723290,
         "mbid": null,
         "album_mbid": null,
         "artist_mbid": null,
         "albumartist_mbid": null,
-        "art": "http:\/\/localhost:8989\/image.php?object_id=7&object_type=album&id=431&name=art.jpg",
-        "flag": 1,
-        "preciserating": 5,
-        "rating": 5,
-        "averagerating": null,
-        "playcount": 1,
-        "catalog": 1,
-        "composer": null,
-        "channels": 2,
-        "comment": "DNA Production release\r\nCatalogue # DNA 119",
-        "license": null,
-        "publisher": "archive.org",
-        "language": null,
-        "replaygain_album_gain": null,
-        "replaygain_album_peak": null,
-        "replaygain_track_gain": -2.57,
-        "replaygain_track_peak": 0.977,
-        "genre": [
-            {
-                "name": "Dark Ambient"
-            }
-        ]
-    },
-    {
-        "id": "81",
-        "title": "Galenskap",
-        "name": "Galenskap",
-        "artist": {
-            "id": "13",
-            "name": "IOK-1"
-        },
-        "album": {
-            "id": "7",
-            "name": "Sensorisk Deprivation"
-        },
-        "albumartist": {
-            "id": "13",
-            "name": "IOK-1"
-        },
-        "disk": 1,
-        "track": 3,
-        "filename": "\/media\/music\/IOK-1\/Sensorisk Deprivation\/03_-_IOK-1_-_Galenskap.flac",
-        "tag": [
-            {
-                "id": "4",
-                "name": "Dark Ambient"
-            }
-        ],
-        "playlisttrack": 3,
-        "time": 998,
-        "year": 2011,
-        "bitrate": 389683,
-        "rate": 44100,
-        "mode": "vbr",
-        "mime": "audio\/flac",
-        "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=81&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Galenskap.mp3",
-        "size": 48633049,
-        "mbid": null,
-        "album_mbid": null,
-        "artist_mbid": null,
-        "albumartist_mbid": null,
-        "art": "http:\/\/localhost:8989\/image.php?object_id=7&object_type=album&id=431&name=art.jpg",
-        "flag": 1,
-        "preciserating": 5,
-        "rating": 5,
-        "averagerating": null,
-        "playcount": 1,
-        "catalog": 1,
-        "composer": null,
-        "channels": 2,
-        "comment": "DNA Production release\r\nCatalogue # DNA 119",
-        "license": null,
-        "publisher": "archive.org",
-        "language": null,
-        "replaygain_album_gain": null,
-        "replaygain_album_peak": null,
-        "replaygain_track_gain": -5.33,
-        "replaygain_track_peak": 0.977,
-        "genre": [
-            {
-                "name": "Dark Ambient"
-            }
-        ]
-    },
-    {
-        "id": "84",
-        "title": "Vansinne",
-        "name": "Vansinne",
-        "artist": {
-            "id": "13",
-            "name": "IOK-1"
-        },
-        "album": {
-            "id": "7",
-            "name": "Sensorisk Deprivation"
-        },
-        "albumartist": {
-            "id": "13",
-            "name": "IOK-1"
-        },
-        "disk": 1,
-        "track": 4,
-        "filename": "\/media\/music\/IOK-1\/Sensorisk Deprivation\/04_-_IOK-1_-_Vansinne.flac",
-        "tag": [
-            {
-                "id": "4",
-                "name": "Dark Ambient"
-            }
-        ],
-        "playlisttrack": 4,
-        "time": 787,
-        "year": 2011,
-        "bitrate": 713176,
-        "rate": 44100,
-        "mode": "vbr",
-        "mime": "audio\/flac",
-        "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=84&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Vansinne.mp3",
-        "size": 70182824,
-        "mbid": null,
-        "album_mbid": null,
-        "artist_mbid": null,
-        "albumartist_mbid": null,
-        "art": "http:\/\/localhost:8989\/image.php?object_id=7&object_type=album&id=431&name=art.jpg",
+        "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
         "flag": 0,
         "preciserating": null,
         "rating": null,
@@ -229,17 +107,139 @@
         "catalog": 1,
         "composer": null,
         "channels": 2,
-        "comment": "DNA Production release\r\nCatalogue # DNA 119",
+        "comment": "http:\/\/enoughrecords.scene.org",
         "license": null,
         "publisher": "archive.org",
         "language": null,
         "replaygain_album_gain": null,
         "replaygain_album_peak": null,
-        "replaygain_track_gain": -5.35,
-        "replaygain_track_peak": 0.7,
+        "replaygain_track_gain": 0,
+        "replaygain_track_peak": 0,
         "genre": [
             {
-                "name": "Dark Ambient"
+                "name": "Noise"
+            }
+        ]
+    },
+    {
+        "id": "74",
+        "title": "inominavel p03",
+        "name": "inominavel p03",
+        "artist": {
+            "id": "11",
+            "name": "structura"
+        },
+        "album": {
+            "id": "18",
+            "name": "Inominavel (live.v.01)"
+        },
+        "albumartist": {
+            "id": "",
+            "name": "structura"
+        },
+        "disk": 1,
+        "track": 3,
+        "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/03_structura_-_inominavel_p03.mp3",
+        "tag": [
+            {
+                "id": "3",
+                "name": "Noise"
+            }
+        ],
+        "playlisttrack": 3,
+        "time": 143,
+        "year": 2007,
+        "bitrate": 192000,
+        "rate": 44100,
+        "mode": "cbr",
+        "mime": "audio\/mpeg",
+        "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=74&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p03.mp3",
+        "size": 3449255,
+        "mbid": null,
+        "album_mbid": null,
+        "artist_mbid": null,
+        "albumartist_mbid": null,
+        "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
+        "flag": 0,
+        "preciserating": null,
+        "rating": null,
+        "averagerating": null,
+        "playcount": 0,
+        "catalog": 1,
+        "composer": null,
+        "channels": 2,
+        "comment": "http:\/\/enoughrecords.scene.org",
+        "license": null,
+        "publisher": "archive.org",
+        "language": null,
+        "replaygain_album_gain": null,
+        "replaygain_album_peak": null,
+        "replaygain_track_gain": 0,
+        "replaygain_track_peak": 0,
+        "genre": [
+            {
+                "name": "Noise"
+            }
+        ]
+    },
+    {
+        "id": "76",
+        "title": "inominavel p04",
+        "name": "inominavel p04",
+        "artist": {
+            "id": "11",
+            "name": "structura"
+        },
+        "album": {
+            "id": "18",
+            "name": "Inominavel (live.v.01)"
+        },
+        "albumartist": {
+            "id": "",
+            "name": "structura"
+        },
+        "disk": 1,
+        "track": 4,
+        "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/04_structura_-_inominavel_p04.mp3",
+        "tag": [
+            {
+                "id": "3",
+                "name": "Noise"
+            }
+        ],
+        "playlisttrack": 4,
+        "time": 317,
+        "year": 2007,
+        "bitrate": 192000,
+        "rate": 44100,
+        "mode": "cbr",
+        "mime": "audio\/mpeg",
+        "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=76&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p04.mp3",
+        "size": 7629821,
+        "mbid": null,
+        "album_mbid": null,
+        "artist_mbid": null,
+        "albumartist_mbid": null,
+        "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
+        "flag": 0,
+        "preciserating": 3,
+        "rating": 3,
+        "averagerating": 3,
+        "playcount": 1,
+        "catalog": 1,
+        "composer": null,
+        "channels": 2,
+        "comment": "http:\/\/enoughrecords.scene.org",
+        "license": null,
+        "publisher": "archive.org",
+        "language": null,
+        "replaygain_album_gain": null,
+        "replaygain_album_peak": null,
+        "replaygain_track_gain": 0,
+        "replaygain_track_peak": 0,
+        "genre": [
+            {
+                "name": "Noise"
             }
         ]
     }

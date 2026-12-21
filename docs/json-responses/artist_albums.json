@@ -1,19 +1,24 @@
 [
     {
-        "id": "10",
-        "name": "CARN\u00daN - MALKUTH (Demo 1996)",
+        "id": "7",
+        "name": "Sensorisk Deprivation",
         "artist": {
-            "id": "16",
-            "name": "CARN\u00daN"
+            "id": "13",
+            "name": "IOK-1"
         },
-        "time": 3873,
-        "year": 1996,
-        "tracks": 9,
-        "songcount": 9,
+        "time": 3428,
+        "year": 2011,
+        "tracks": 4,
+        "songcount": 4,
         "type": null,
         "disk": 1,
-        "tag": [],
-        "art": "http:\/\/localhost:8989\/image.php?object_id=10&object_type=album&id=63&name=art.jpg",
+        "tag": [
+            {
+                "id": "4",
+                "name": "Dark Ambient"
+            }
+        ],
+        "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
         "flag": 0,
         "preciserating": null,
         "rating": null,

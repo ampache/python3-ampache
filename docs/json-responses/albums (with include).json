@@ -1,780 +1,505 @@
 [
     {
-        "id": "8",
-        "name": "Nofi Devices",
+        "id": "12",
+        "name": "Buried in Nausea",
         "artist": {
-            "id": "14",
-            "name": "Nofi\/found."
+            "id": "19",
+            "name": "Various Artists"
         },
-        "time": 4423,
-        "year": 0,
+        "time": 1879,
+        "year": 2012,
         "tracks": [
             {
-                "id": "90",
-                "title": "Invo",
-                "name": "Invo",
+                "id": "110",
+                "title": "I wanna walk through the fire",
+                "name": "I wanna walk through the fire",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "23",
+                    "name": "Manic Notion"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 1,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/01_Invo.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/01ManicNotion-IWannaWalkThroughTheFire.m4a",
+                "tag": [],
                 "playlisttrack": 1,
-                "time": 47,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 197,
+                "year": 2012,
+                "bitrate": 267320,
                 "rate": 44100,
-                "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=90&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Invo.mp3",
-                "size": 1140815,
+                "mode": "vbr",
+                "mime": "audio\/mp4",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=110&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Manic%20Notion%20-%20I%20wanna%20walk%20through%20the%20fire.mp3",
+                "size": 6651911,
                 "mbid": null,
                 "album_mbid": null,
                 "artist_mbid": null,
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
-                "flag": 1,
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
+                "flag": 0,
                 "preciserating": 5,
                 "rating": 5,
                 "averagerating": null,
                 "playcount": 1,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
+                "composer": null,
                 "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "comment": null,
                 "license": null,
-                "publisher": "archive.org",
+                "publisher": null,
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": -3.05,
-                "replaygain_track_peak": 0.933,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": -5.15,
+                "replaygain_track_peak": 0.989,
+                "genre": []
             },
             {
-                "id": "95",
-                "title": "Spirus Falls",
-                "name": "Spirus Falls",
+                "id": "114",
+                "title": "He is the Master of War",
+                "name": "He is the Master of War",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "26",
+                    "name": "Stress Builds Character"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 2,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/02_Spirus_Falls.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/02StressBuildsCharacter-HeIsTheMasterOfWar.m4a",
+                "tag": [],
                 "playlisttrack": 2,
-                "time": 327,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 233,
+                "year": 2012,
+                "bitrate": 256245,
                 "rate": 44100,
-                "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=95&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Spirus%20Falls.mp3",
-                "size": 7875775,
+                "mode": "vbr",
+                "mime": "audio\/mp4",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=114&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.mp3",
+                "size": 7535126,
                 "mbid": null,
                 "album_mbid": null,
                 "artist_mbid": null,
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
-                "preciserating": 5,
-                "rating": 5,
+                "preciserating": null,
+                "rating": null,
                 "averagerating": null,
-                "playcount": 1,
+                "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
+                "composer": null,
                 "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "comment": null,
                 "license": null,
-                "publisher": "archive.org",
+                "publisher": null,
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": -1.53,
-                "replaygain_track_peak": 1,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": -10.74,
+                "replaygain_track_peak": 1.035,
+                "genre": []
             },
             {
-                "id": "93",
-                "title": "Scribnus 3",
-                "name": "Scribnus 3",
+                "id": "109",
+                "title": "Dance with the Devil",
+                "name": "Dance with the Devil",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "34",
+                    "name": "Comedown Kid"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 3,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/03_Scribnus_3.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/03ComedownKid-DanceWithTheDevil.wma",
+                "tag": [],
                 "playlisttrack": 3,
-                "time": 641,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 116,
+                "year": 2012,
+                "bitrate": 32582,
                 "rate": 44100,
                 "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=93&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Scribnus%203.mp3",
-                "size": 15400002,
+                "mime": "audio\/x-ms-wma",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=109&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.mp3",
+                "size": 483444,
                 "mbid": null,
                 "album_mbid": null,
                 "artist_mbid": null,
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
                 "preciserating": null,
                 "rating": null,
                 "averagerating": null,
-                "playcount": 1,
+                "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
-                "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "composer": null,
+                "channels": 1,
+                "comment": null,
                 "license": null,
-                "publisher": "archive.org",
+                "publisher": null,
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": 1.53,
-                "replaygain_track_peak": 0.989,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": null,
+                "replaygain_track_peak": null,
+                "genre": []
             },
             {
-                "id": "85",
-                "title": "Beq Ultra Fat",
-                "name": "Beq Ultra Fat",
+                "id": "113",
+                "title": "Representin",
+                "name": "Representin",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "32",
+                    "name": "Shorty Mac"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 4,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/04_Beq_Ultra_Fat.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/04ShortyMac-Representin.mp3",
+                "tag": [],
                 "playlisttrack": 4,
-                "time": 413,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 234,
+                "year": 2012,
+                "bitrate": 123814,
                 "rate": 44100,
-                "mode": "cbr",
+                "mode": "vbr",
                 "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=85&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
-                "size": 9935896,
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=113&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Shorty%20Mac%20-%20Representin.mp3",
+                "size": 3628327,
                 "mbid": null,
                 "album_mbid": null,
                 "artist_mbid": null,
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
                 "preciserating": null,
                 "rating": null,
                 "averagerating": null,
                 "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
+                "composer": null,
                 "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "comment": "http:\/\/archive.org\/details\/gt477BuriedInNausea",
                 "license": null,
                 "publisher": "archive.org",
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": 0.94,
-                "replaygain_track_peak": 0.989,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": 1.91,
+                "replaygain_track_peak": 0.851,
+                "genre": []
             },
             {
-                "id": "86",
-                "title": "Caloonashine",
-                "name": "Caloonashine",
+                "id": "111",
+                "title": "The art of free expression",
+                "name": "The art of free expression",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "35",
+                    "name": "Tip-C"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 5,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/05_Caloonashine.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/05Tip-c-TheArtOfFreeExpression.wma",
+                "tag": [],
                 "playlisttrack": 5,
-                "time": 330,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 110,
+                "year": 2012,
+                "bitrate": 32582,
                 "rate": 44100,
                 "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=86&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Caloonashine.mp3",
-                "size": 7929692,
+                "mime": "audio\/x-ms-wma",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=111&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Tip-C%20-%20The%20art%20of%20free%20expression.mp3",
+                "size": 460498,
                 "mbid": null,
                 "album_mbid": null,
                 "artist_mbid": null,
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
-                "preciserating": 5,
-                "rating": 5,
+                "preciserating": null,
+                "rating": null,
                 "averagerating": null,
-                "playcount": 1,
+                "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
-                "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "composer": null,
+                "channels": 1,
+                "comment": null,
                 "license": null,
-                "publisher": "archive.org",
+                "publisher": null,
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": -0.35,
-                "replaygain_track_peak": 0.955,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": null,
+                "replaygain_track_peak": null,
+                "genre": []
             },
             {
-                "id": "87",
-                "title": "Wonders of Nando",
-                "name": "Wonders of Nando",
+                "id": "108",
+                "title": "I've been down this road before",
+                "name": "I've been down this road before",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "21",
+                    "name": "Tip-C (featuring Mike Beers)"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 6,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/06_Wonders_of_Nando.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/06Tip-cfeaturingMikeBeers-IveBeenDownThisRoadBefore.wma",
+                "tag": [],
                 "playlisttrack": 6,
-                "time": 319,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 252,
+                "year": 2012,
+                "bitrate": 32582,
                 "rate": 44100,
                 "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=87&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Wonders%20of%20Nando.mp3",
-                "size": 7673901,
+                "mime": "audio\/x-ms-wma",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=108&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Tip-C%20-featuring%20Mike%20Beers-%20-%20I-ve%20been%20down%20this%20road%20before.mp3",
+                "size": 1035322,
                 "mbid": null,
                 "album_mbid": null,
-                "artist_mbid": null,
+                "artist_mbid": "6",
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
                 "preciserating": 5,
                 "rating": 5,
                 "averagerating": null,
-                "playcount": 1,
+                "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
-                "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "composer": null,
+                "channels": 1,
+                "comment": null,
                 "license": null,
-                "publisher": "archive.org",
+                "publisher": null,
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": -1.44,
-                "replaygain_track_peak": 1,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": null,
+                "replaygain_track_peak": null,
+                "genre": []
             },
             {
-                "id": "94",
-                "title": "Strangers Query",
-                "name": "Strangers Query",
+                "id": "115",
+                "title": "Are we going Crazy",
+                "name": "Are we going Crazy",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "27",
+                    "name": "Chi.Otic"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 7,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/07_Strangers_Query.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/07Chi.otic-AreWeGoingCrazy.wma",
+                "tag": [],
                 "playlisttrack": 7,
-                "time": 279,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 433,
+                "year": 2012,
+                "bitrate": 32582,
                 "rate": 44100,
                 "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=94&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Strangers%20Query.mp3",
-                "size": 6719700,
+                "mime": "audio\/x-ms-wma",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=115&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Chi.Otic%20-%20Are%20we%20going%20Crazy.mp3",
+                "size": 1776580,
                 "mbid": null,
                 "album_mbid": null,
-                "artist_mbid": null,
+                "artist_mbid": "7",
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
-                "preciserating": 5,
-                "rating": 5,
+                "preciserating": null,
+                "rating": null,
                 "averagerating": null,
-                "playcount": 1,
+                "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
-                "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "composer": null,
+                "channels": 1,
+                "comment": null,
                 "license": null,
-                "publisher": "archive.org",
+                "publisher": null,
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": -3.8,
-                "replaygain_track_peak": 0.966,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": null,
+                "replaygain_track_peak": null,
+                "genre": []
             },
             {
-                "id": "92",
-                "title": "Stance",
-                "name": "Stance",
+                "id": "112",
+                "title": "Personal Truth",
+                "name": "Personal Truth",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "33",
+                    "name": "MxBxCx"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 8,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/08_Stance.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/08Mxbxcx-PersonalTruth.mp3",
+                "tag": [],
                 "playlisttrack": 8,
-                "time": 544,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 208,
+                "year": 2012,
+                "bitrate": 179860,
                 "rate": 44100,
-                "mode": "cbr",
+                "mode": "vbr",
                 "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=92&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Stance.mp3",
-                "size": 13078740,
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=112&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=MxBxCx%20-%20Personal%20Truth.mp3",
+                "size": 4693165,
                 "mbid": null,
                 "album_mbid": null,
                 "artist_mbid": null,
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
                 "preciserating": null,
                 "rating": null,
                 "averagerating": null,
                 "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
+                "composer": null,
                 "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "comment": "http:\/\/archive.org\/details\/gt477BuriedInNausea",
                 "license": null,
                 "publisher": "archive.org",
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": -2.38,
-                "replaygain_track_peak": 0.989,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
+                "replaygain_track_gain": -8.27,
+                "replaygain_track_peak": 0.881,
+                "genre": []
             },
             {
-                "id": "91",
-                "title": "Home Capsules",
-                "name": "Home Capsules",
+                "id": "107",
+                "title": "Arrest Me",
+                "name": "Arrest Me",
                 "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "20",
+                    "name": "R\/B"
                 },
                 "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
+                    "id": "12",
+                    "name": "Buried in Nausea"
                 },
                 "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
+                    "id": "",
+                    "name": "Various Artists"
                 },
                 "disk": 1,
                 "track": 9,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/09_Home_Capsules.mp3",
+                "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/09R_b-ArrestMe.m4a",
                 "tag": [
                     {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
+                        "id": "7",
+                        "name": "Punk"
                     }
                 ],
                 "playlisttrack": 9,
-                "time": 294,
-                "year": 0,
-                "bitrate": 192000,
+                "time": 96,
+                "year": 2012,
+                "bitrate": 252864,
                 "rate": 44100,
-                "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=91&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Home%20Capsules.mp3",
-                "size": 7076428,
+                "mode": "vbr",
+                "mime": "audio\/mp4",
+                "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=107&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=R-B%20-%20Arrest%20Me.mp3",
+                "size": 3091727,
                 "mbid": null,
                 "album_mbid": null,
                 "artist_mbid": null,
                 "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+                "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
                 "flag": 0,
                 "preciserating": null,
                 "rating": null,
                 "averagerating": null,
                 "playcount": 0,
                 "catalog": 1,
-                "composer": "Jeffrey Melton",
+                "composer": null,
                 "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
+                "comment": null,
                 "license": null,
-                "publisher": "archive.org",
+                "publisher": null,
                 "language": null,
                 "replaygain_album_gain": null,
                 "replaygain_album_peak": null,
-                "replaygain_track_gain": -2.97,
-                "replaygain_track_peak": 1,
+                "replaygain_track_gain": -1.35,
+                "replaygain_track_peak": 0.881,
                 "genre": [
                     {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
-            },
-            {
-                "id": "88",
-                "title": "Netro",
-                "name": "Netro",
-                "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
-                },
-                "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
-                },
-                "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
-                },
-                "disk": 1,
-                "track": 10,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/10_Netro.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
-                "playlisttrack": 10,
-                "time": 601,
-                "year": 0,
-                "bitrate": 192000,
-                "rate": 44100,
-                "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=88&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Netro.mp3",
-                "size": 14445467,
-                "mbid": null,
-                "album_mbid": null,
-                "artist_mbid": null,
-                "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
-                "flag": 1,
-                "preciserating": 5,
-                "rating": 5,
-                "averagerating": null,
-                "playcount": 1,
-                "catalog": 1,
-                "composer": "Jeffrey Melton",
-                "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
-                "license": null,
-                "publisher": "archive.org",
-                "language": null,
-                "replaygain_album_gain": null,
-                "replaygain_album_peak": null,
-                "replaygain_track_gain": -1.28,
-                "replaygain_track_peak": 1,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
-                    }
-                ]
-            },
-            {
-                "id": "89",
-                "title": "Stolen",
-                "name": "Stolen",
-                "artist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
-                },
-                "album": {
-                    "id": "8",
-                    "name": "Nofi Devices"
-                },
-                "albumartist": {
-                    "id": "14",
-                    "name": "Nofi\/found."
-                },
-                "disk": 1,
-                "track": 11,
-                "filename": "\/media\/music\/Nofi_found\/Nofi Devices LP\/11_Stolen.mp3",
-                "tag": [
-                    {
-                        "id": "5",
-                        "name": "Electronica"
-                    },
-                    {
-                        "id": "6",
-                        "name": "Dance"
-                    }
-                ],
-                "playlisttrack": 11,
-                "time": 628,
-                "year": 0,
-                "bitrate": 192000,
-                "rate": 44100,
-                "mode": "cbr",
-                "mime": "audio\/mpeg",
-                "url": "http:\/\/localhost:8989\/play\/index.php?ssid=ee11cbb19052e40b07aac0ca060c23ee&type=song&oid=89&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Stolen.mp3",
-                "size": 15100325,
-                "mbid": null,
-                "album_mbid": null,
-                "artist_mbid": null,
-                "albumartist_mbid": null,
-                "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
-                "flag": 0,
-                "preciserating": null,
-                "rating": null,
-                "averagerating": null,
-                "playcount": 0,
-                "catalog": 1,
-                "composer": "Jeffrey Melton",
-                "channels": 2,
-                "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
-                "license": null,
-                "publisher": "archive.org",
-                "language": null,
-                "replaygain_album_gain": null,
-                "replaygain_album_peak": null,
-                "replaygain_track_gain": 2.66,
-                "replaygain_track_peak": 0.989,
-                "genre": [
-                    {
-                        "name": "Electronica"
-                    },
-                    {
-                        "name": "Dance"
+                        "name": "Punk"
                     }
                 ]
             }
         ],
-        "songcount": 11,
-        "type": null,
+        "songcount": 9,
+        "type": "compilation",
         "disk": 1,
         "tag": [
             {
-                "id": "5",
-                "name": "Electronica"
-            },
-            {
-                "id": "6",
-                "name": "Dance"
+                "id": "7",
+                "name": "Punk"
             }
         ],
-        "art": "http:\/\/localhost:8989\/image.php?object_id=8&object_type=album&id=450&name=art.jpg",
+        "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
         "flag": 0,
-        "preciserating": 2,
-        "rating": 2,
+        "preciserating": null,
+        "rating": null,
         "averagerating": null,
         "mbid": null
     }

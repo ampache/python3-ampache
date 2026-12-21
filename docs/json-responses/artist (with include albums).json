@@ -1,23 +1,28 @@
 [
     {
-        "id": "16",
-        "name": "CARN\u00daN",
+        "id": "13",
+        "name": "IOK-1",
         "albums": [
             {
-                "id": "10",
-                "name": "CARN\u00daN - MALKUTH (Demo 1996)",
+                "id": "7",
+                "name": "Sensorisk Deprivation",
                 "artist": {
-                    "id": "16",
-                    "name": "CARN\u00daN"
+                    "id": "13",
+                    "name": "IOK-1"
                 },
-                "time": 3873,
-                "year": 1996,
+                "time": 3428,
+                "year": 2011,
                 "tracks": [],
-                "songcount": 9,
+                "songcount": 4,
                 "diskcount": 1,
                 "type": null,
-                "tag": [],
-                "art": "http:\/\/localhost:8989\/image.php?object_id=10&object_type=album&id=63&name=art.jpg",
+                "tag": [
+                    {
+                        "id": "4",
+                        "name": "Dark Ambient"
+                    }
+                ],
+                "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
                 "flag": 0,
                 "preciserating": null,
                 "rating": null,
@@ -26,17 +31,22 @@
             }
         ],
         "albumcount": 1,
-        "songs": 9,
-        "songcount": 9,
-        "tag": [],
-        "art": "http:\/\/localhost:8989\/image.php?object_id=16&object_type=artist&id=134&name=art.jpg",
+        "songs": 4,
+        "songcount": 4,
+        "tag": [
+            {
+                "id": "4",
+                "name": "Dark Ambient"
+            }
+        ],
+        "art": "https:\/\/music.com.au\/image.php?object_id=13&object_type=artist&id=80&name=art.jpg",
         "flag": 0,
         "preciserating": null,
         "rating": null,
         "averagerating": null,
         "mbid": null,
-        "summary": "Formerly called DEFY CHRIST. CARN\u00daN were formed in 1995. Incorporating a mix of Black, Doom and Death Metal, and influenced by bands like BURZUM, DARKTHRONE, BATHORY, THOU ART LORD, IN THE WOODS\u2026, early KATATONIA and PRIMORDIAL, who Mick would eventually go on to join full-time.\n\nThey released one demo, \u2018Malkuth\u2019, which was recorded in Connolly\u2019s Of Leap, 4th January 1996 by Paddy McNicholl. The line-up for this recording was Marc (Bard Nocturnus) on Vocals, Damien on keyboards and Mick playing guitars, bass and drums. ",
-        "time": 3873,
+        "summary": "IOK-1 was a side project of Tarmskrap, but it became his main project. \nHe creates ambient, dark ambient, drone something.\n\nIOK-1 soundcloud \n \nHas released one 3\" cdr on Witte Dood Records called \"Rost\",  appears on Public Spaces Lab's Ceci n\u2019est pas une pipe and Public Spaces Lab's The Future Lab\n\nHe released a full length called \"Poems\" on Deersound. \nIt is limited to 10 copies, 4 discs, clocks in at just over five hours. ",
+        "time": 3428,
         "yearformed": 0,
         "placeformed": null
     }

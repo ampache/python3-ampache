@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>4</total_count>
+  <total_count>9</total_count>
   <album id="12">
     <name><![CDATA[Buried in Nausea]]></name>
     <artist id="19"><![CDATA[Various Artists]]></artist>
@@ -12,7 +12,7 @@
         <name><![CDATA[I wanna walk through the fire]]></name>
         <artist id="23"><![CDATA[Manic Notion]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>1</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/01ManicNotion-IWannaWalkThroughTheFire.m4a]]></filename>
@@ -52,7 +52,7 @@
         <name><![CDATA[He is the Master of War]]></name>
         <artist id="26"><![CDATA[Stress Builds Character]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>2</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/02StressBuildsCharacter-HeIsTheMasterOfWar.m4a]]></filename>
@@ -92,7 +92,7 @@
         <name><![CDATA[Dance with the Devil]]></name>
         <artist id="34"><![CDATA[Comedown Kid]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>3</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/03ComedownKid-DanceWithTheDevil.wma]]></filename>
@@ -132,7 +132,7 @@
         <name><![CDATA[Representin]]></name>
         <artist id="32"><![CDATA[Shorty Mac]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>4</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/04ShortyMac-Representin.mp3]]></filename>
@@ -172,7 +172,7 @@
         <name><![CDATA[The art of free expression]]></name>
         <artist id="35"><![CDATA[Tip-C]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>5</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/05Tip-c-TheArtOfFreeExpression.wma]]></filename>
@@ -212,7 +212,7 @@
         <name><![CDATA[I've been down this road before]]></name>
         <artist id="21"><![CDATA[Tip-C (featuring Mike Beers)]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>6</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/06Tip-cfeaturingMikeBeers-IveBeenDownThisRoadBefore.wma]]></filename>
@@ -252,7 +252,7 @@
         <name><![CDATA[Are we going Crazy]]></name>
         <artist id="27"><![CDATA[Chi.Otic]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>7</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/07Chi.otic-AreWeGoingCrazy.wma]]></filename>
@@ -292,7 +292,7 @@
         <name><![CDATA[Personal Truth]]></name>
         <artist id="33"><![CDATA[MxBxCx]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>8</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Various Artists/Buried In Nausea/08Mxbxcx-PersonalTruth.mp3]]></filename>
@@ -332,7 +332,7 @@
         <name><![CDATA[Arrest Me]]></name>
         <artist id="20"><![CDATA[R/B]]></artist>
         <album id="12"><![CDATA[Buried in Nausea]]></album>
-        <albumartist id="19"><![CDATA[Various Artists]]></albumartist>
+        <albumartist id=""><![CDATA[Various Artists]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>9</track>
         <tag id="7" count="1"><![CDATA[Punk]]></tag>
@@ -392,7 +392,7 @@
         <name><![CDATA[Malkuth - Intro]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>1</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/01Intro.ogg]]></filename>
@@ -432,7 +432,7 @@
         <name><![CDATA[The Prophecies Of The Horned One]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>2</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/02ThePropheciesOfTheHornedOne.ogg]]></filename>
@@ -472,7 +472,7 @@
         <name><![CDATA[In The Seven Woods]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>3</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/03InTheSevenWoods.ogg]]></filename>
@@ -512,7 +512,7 @@
         <name><![CDATA[The Infernal Serpent]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>4</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/04TheInfernalSerpent.ogg]]></filename>
@@ -552,7 +552,7 @@
         <name><![CDATA[Moremque Sinistrum Sacrorum]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>5</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/05MoremqueSinistrumSacrorum.ogg]]></filename>
@@ -592,7 +592,7 @@
         <name><![CDATA[The Prophecies Of The Horned One (Instrumental Re-Recording)]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>6</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/06ThePropheciesOfTheHornedOne_InstrumentalReRecording.ogg]]></filename>
@@ -632,7 +632,7 @@
         <name><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>7</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/07InTheSevenWoods_InstrumentalReRecording.ogg]]></filename>
@@ -672,7 +672,7 @@
         <name><![CDATA[The Infernal Serpent (Instrumental Re-Recording)]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>8</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/08TheInfernalSerpent_InstrumentalReRecording.ogg]]></filename>
@@ -712,7 +712,7 @@
         <name><![CDATA[Rehearsal Tape (1996)]]></name>
         <artist id="16"><![CDATA[CARNÚN]]></artist>
         <album id="10"><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></album>
-        <albumartist id="16"><![CDATA[CARNÚN]]></albumartist>
+        <albumartist id=""><![CDATA[CARNÚN]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>9</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/09RehearsalTape1996.ogg]]></filename>
@@ -761,7 +761,7 @@
   <album id="2">
     <name><![CDATA[Colorsmoke EP]]></name>
     <artist id="2"><![CDATA[Synthetic]]></artist>
-    <time>4568</time>
+    <time>4928</time>
     <year>2007</year>
     <tracks>
       <song id="56">
@@ -769,7 +769,7 @@
         <name><![CDATA[Black&BlueSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>1</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -782,12 +782,12 @@
         <mode><![CDATA[cbr]]></mode>
         <mime><![CDATA[audio/mpeg]]></mime>
         <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=56&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Black-BlueSmoke.mp3]]></url>
-        <size>4009941</size>
+        <size>4010069</size>
         <mbid><![CDATA[]]></mbid>
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating>5</preciserating>
         <rating>5</rating>
@@ -811,7 +811,7 @@
         <name><![CDATA[Black&BlueSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>1</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -829,7 +829,7 @@
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating/>
         <rating/>
@@ -853,7 +853,7 @@
         <name><![CDATA[YellowSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>2</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -866,12 +866,12 @@
         <mode><![CDATA[cbr]]></mode>
         <mime><![CDATA[audio/mpeg]]></mime>
         <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=59&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20YellowSmoke.mp3]]></url>
-        <size>2325440</size>
+        <size>2325568</size>
         <mbid><![CDATA[]]></mbid>
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating>5</preciserating>
         <rating>5</rating>
@@ -895,7 +895,7 @@
         <name><![CDATA[YellowSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>2</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -913,7 +913,7 @@
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating>5</preciserating>
         <rating>5</rating>
@@ -937,7 +937,7 @@
         <name><![CDATA[PurpleSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>3</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -950,12 +950,12 @@
         <mode><![CDATA[cbr]]></mode>
         <mime><![CDATA[audio/mpeg]]></mime>
         <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=57&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20PurpleSmoke.mp3]]></url>
-        <size>3131391</size>
+        <size>3131519</size>
         <mbid><![CDATA[]]></mbid>
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating/>
         <rating/>
@@ -979,7 +979,7 @@
         <name><![CDATA[PurpleSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>3</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -997,7 +997,7 @@
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating>5</preciserating>
         <rating>5</rating>
@@ -1021,7 +1021,7 @@
         <name><![CDATA[BrownSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>4</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -1034,12 +1034,12 @@
         <mode><![CDATA[cbr]]></mode>
         <mime><![CDATA[audio/mpeg]]></mime>
         <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=58&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20BrownSmoke.mp3]]></url>
-        <size>2441758</size>
+        <size>2441886</size>
         <mbid><![CDATA[]]></mbid>
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating/>
         <rating/>
@@ -1063,7 +1063,7 @@
         <name><![CDATA[BrownSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>4</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -1081,7 +1081,7 @@
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating/>
         <rating/>
@@ -1105,7 +1105,7 @@
         <name><![CDATA[Red&GreenSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>5</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -1118,12 +1118,12 @@
         <mode><![CDATA[cbr]]></mode>
         <mime><![CDATA[audio/mpeg]]></mime>
         <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=54&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Red-GreenSmoke.mp3]]></url>
-        <size>3209340</size>
+        <size>3209468</size>
         <mbid><![CDATA[]]></mbid>
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating>5</preciserating>
         <rating>5</rating>
@@ -1147,7 +1147,7 @@
         <name><![CDATA[Red&GreenSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>5</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -1160,12 +1160,12 @@
         <mode><![CDATA[cbr]]></mode>
         <mime><![CDATA[audio/mpeg]]></mime>
         <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=55&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Red-GreenSmoke.mp3]]></url>
-        <size>3209758</size>
+        <size>3209886</size>
         <mbid><![CDATA[]]></mbid>
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating/>
         <rating/>
@@ -1189,7 +1189,7 @@
         <name><![CDATA[Red&GreenSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>5</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -1207,7 +1207,7 @@
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating/>
         <rating/>
@@ -1231,7 +1231,7 @@
         <name><![CDATA[Red&GreenSmoke]]></name>
         <artist id="2"><![CDATA[Synthetic]]></artist>
         <album id="2"><![CDATA[Colorsmoke EP]]></album>
-        <albumartist id="2"><![CDATA[Synthetic]]></albumartist>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>5</track>
         <tag id="1" count="1"><![CDATA[Electronic]]></tag>
@@ -1249,7 +1249,7 @@
         <album_mbid><![CDATA[]]></album_mbid>
         <artist_mbid><![CDATA[1]]></artist_mbid>
         <albumartist_mbid><![CDATA[]]></albumartist_mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
         <flag>0</flag>
         <preciserating>5</preciserating>
         <rating>5</rating>
@@ -1268,12 +1268,92 @@
         <replaygain_track_peak/>
         <genre><![CDATA[Electronic]]></genre>
       </song>
+      <song id="200">
+        <title><![CDATA[ZZZ_DELETE_ME_TEST_SONG]]></title>
+        <name><![CDATA[ZZZ_DELETE_ME_TEST_SONG]]></name>
+        <artist id="2"><![CDATA[Synthetic]]></artist>
+        <album id="2"><![CDATA[Colorsmoke EP]]></album>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
+        <disk><![CDATA[1]]></disk>
+        <track>99</track>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/__ZZZ_DELETE_ME/ZZZ_DELETE_ME_TEST_SONG.mp3]]></filename>
+        <playlisttrack>13</playlisttrack>
+        <time>180</time>
+        <year>2007</year>
+        <bitrate>64000</bitrate>
+        <rate>22050</rate>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=200&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20ZZZ-DELETE-ME-TEST-SONG.mp3]]></url>
+        <size>1000000</size>
+        <mbid><![CDATA[]]></mbid>
+        <album_mbid><![CDATA[]]></album_mbid>
+        <artist_mbid><![CDATA[1]]></artist_mbid>
+        <albumartist_mbid><![CDATA[]]></albumartist_mbid>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
+        <flag>0</flag>
+        <preciserating/>
+        <rating/>
+        <averagerating/>
+        <playcount/>
+        <catalog>1</catalog>
+        <composer><![CDATA[]]></composer>
+        <channels>2</channels>
+        <comment><![CDATA[]]></comment>
+        <license><![CDATA[]]></license>
+        <publisher><![CDATA[]]></publisher>
+        <language/>
+        <replaygain_album_gain/>
+        <replaygain_album_peak/>
+        <replaygain_track_gain/>
+        <replaygain_track_peak/>
+      </song>
+      <song id="201">
+        <title><![CDATA[ZZZ_DELETE_ME_TEST_SONG_xml]]></title>
+        <name><![CDATA[ZZZ_DELETE_ME_TEST_SONG_xml]]></name>
+        <artist id="2"><![CDATA[Synthetic]]></artist>
+        <album id="2"><![CDATA[Colorsmoke EP]]></album>
+        <albumartist id=""><![CDATA[Synthetic]]></albumartist>
+        <disk><![CDATA[1]]></disk>
+        <track>99</track>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/__ZZZ_DELETE_ME/ZZZ_DELETE_ME_TEST_SONG_xml.mp3]]></filename>
+        <playlisttrack>14</playlisttrack>
+        <time>180</time>
+        <year>2007</year>
+        <bitrate>64000</bitrate>
+        <rate>22050</rate>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=201&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20ZZZ-DELETE-ME-TEST-SONG-xml.mp3]]></url>
+        <size>1000000</size>
+        <mbid><![CDATA[]]></mbid>
+        <album_mbid><![CDATA[]]></album_mbid>
+        <artist_mbid><![CDATA[1]]></artist_mbid>
+        <albumartist_mbid><![CDATA[]]></albumartist_mbid>
+        <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
+        <flag>0</flag>
+        <preciserating/>
+        <rating/>
+        <averagerating/>
+        <playcount/>
+        <catalog>1</catalog>
+        <composer><![CDATA[]]></composer>
+        <channels>2</channels>
+        <comment><![CDATA[]]></comment>
+        <license><![CDATA[]]></license>
+        <publisher><![CDATA[]]></publisher>
+        <language/>
+        <replaygain_album_gain/>
+        <replaygain_album_peak/>
+        <replaygain_track_gain/>
+        <replaygain_track_peak/>
+      </song>
     </tracks>
-    <songcount>12</songcount>
+    <songcount>14</songcount>
     <type/>
     <disk>1</disk>
     <tag id="1" count="1"><![CDATA[Electronic]]></tag>
-    <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=423&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=album&id=84&name=art.png]]></art>
     <flag>1</flag>
     <preciserating>5</preciserating>
     <rating>5</rating>
@@ -1291,7 +1371,7 @@
         <name><![CDATA[Creeping Lawler 2]]></name>
         <artist id="15"><![CDATA[Warfare 3.0]]></artist>
         <album id="9"><![CDATA[Creeping Lawler 2]]></album>
-        <albumartist id="15"><![CDATA[Warfare 3.0]]></albumartist>
+        <albumartist id=""><![CDATA[Warfare 3.0]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>1</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.wav]]></filename>
@@ -1331,7 +1411,7 @@
         <name><![CDATA[Creeping Lawler 2]]></name>
         <artist id="15"><![CDATA[Warfare 3.0]]></artist>
         <album id="9"><![CDATA[Creeping Lawler 2]]></album>
-        <albumartist id="15"><![CDATA[Warfare 3.0]]></albumartist>
+        <albumartist id=""><![CDATA[Warfare 3.0]]></albumartist>
         <disk><![CDATA[1]]></disk>
         <track>1</track>
         <filename><![CDATA[/mnt/files-music/ampache-test/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.mp3]]></filename>
