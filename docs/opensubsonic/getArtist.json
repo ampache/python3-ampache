@@ -6,39 +6,47 @@
         "serverVersion": "8.6.0",
         "openSubsonic": true,
         "artist": {
-            "id": "ar-12",
-            "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
-            "coverArt": "ar-12",
+            "id": "ar-13",
+            "name": "IOK-1",
+            "coverArt": "ar-13",
             "albumCount": 1,
-            "userRating": 1,
             "musicBrainzId": "",
             "roles": [
                 "albumartist",
                 "artist"
             ],
-            "artistImageUrl": "https://music.com.au/image.php?object_id=12&object_type=artist&id=87&name=art.jpg",
+            "artistImageUrl": "https://music.com.au/image.php?object_id=13&object_type=artist&id=80&name=art.jpg",
             "album": [
                 {
-                    "id": "al-6",
-                    "name": "\u0425\u0438\u043a\u043a\u0438 \u041d\u0430\u0439\u0434\u0438 \u0421\u0432\u043e\u044e \u0422\u044f\u043d (Single)",
+                    "id": "al-7",
+                    "name": "Sensorisk Deprivation",
                     "version": "",
-                    "coverArt": "al-6",
-                    "songCount": 2,
-                    "created": "2021-02-23T04:24:50+00:00",
-                    "duration": 600,
-                    "playCount": 2,
-                    "played": "2025-07-01T03:53:08Z",
-                    "artistId": "ar-12",
-                    "artist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
-                    "userRating": 1,
-                    "artists": [
+                    "coverArt": "al-7",
+                    "songCount": 4,
+                    "created": "2021-02-23T04:24:51+00:00",
+                    "duration": 3428,
+                    "playCount": 13,
+                    "played": "2021-02-24T05:31:26Z",
+                    "artistId": "ar-13",
+                    "artist": "IOK-1",
+                    "year": 2011,
+                    "genre": "Dark Ambient",
+                    "genres": [
                         {
-                            "id": "ar-12",
-                            "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
+                            "name": "Dark Ambient"
                         }
                     ],
-                    "displayArtist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
-                    "musicBrainzId": ""
+                    "artists": [
+                        {
+                            "id": "ar-13",
+                            "name": "IOK-1"
+                        }
+                    ],
+                    "displayArtist": "IOK-1",
+                    "musicBrainzId": "",
+                    "releaseDate": {
+                        "year": 2011
+                    }
                 }
             ]
         }

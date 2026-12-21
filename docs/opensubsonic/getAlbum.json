@@ -6,252 +6,120 @@
         "serverVersion": "8.6.0",
         "openSubsonic": true,
         "album": {
-            "id": "al-7",
-            "name": "Sensorisk Deprivation",
+            "id": "al-9",
+            "name": "Creeping Lawler 2",
             "version": "",
-            "coverArt": "al-7",
-            "songCount": 4,
+            "coverArt": "al-9",
+            "songCount": 2,
             "created": "2021-02-23T04:24:51+00:00",
-            "duration": 3428,
-            "playCount": 13,
-            "played": "2021-02-24T05:31:26Z",
-            "artistId": "ar-13",
-            "artist": "IOK-1",
-            "year": 2011,
-            "genre": "Dark Ambient",
-            "genres": [
-                {
-                    "name": "Dark Ambient"
-                }
-            ],
+            "duration": 592,
+            "playCount": 4,
+            "played": "2025-07-01T04:16:22Z",
+            "artistId": "ar-15",
+            "artist": "Warfare 3.0",
+            "userRating": 3,
             "artists": [
                 {
-                    "id": "ar-13",
-                    "name": "IOK-1"
+                    "id": "ar-15",
+                    "name": "Warfare 3.0"
                 }
             ],
-            "displayArtist": "IOK-1",
+            "displayArtist": "Warfare 3.0",
             "musicBrainzId": "",
-            "releaseDate": {
-                "year": 2011
-            },
             "song": [
                 {
-                    "id": "so-83",
-                    "parent": "al-7",
-                    "title": "Sensorisk Deprivation",
+                    "id": "so-96",
+                    "parent": "al-9",
+                    "title": "Creeping Lawler 2",
                     "isDir": false,
                     "isVideo": false,
                     "type": "music",
-                    "albumId": "al-7",
-                    "album": "Sensorisk Deprivation",
-                    "artistId": "ar-13",
-                    "artist": "IOK-1",
-                    "coverArt": "al-7",
-                    "duration": 818,
-                    "bitRate": 385,
-                    "playCount": 13,
-                    "played": "2021-02-24T05:31:26Z",
+                    "albumId": "al-9",
+                    "album": "Creeping Lawler 2",
+                    "artistId": "ar-15",
+                    "artist": "Warfare 3.0",
+                    "coverArt": "al-9",
+                    "duration": 296,
+                    "bitRate": 1411,
+                    "userRating": 5,
+                    "playCount": 4,
+                    "played": "2025-07-01T04:16:22Z",
                     "created": "2021-02-23T04:24:51Z",
                     "track": 1,
-                    "year": 2011,
-                    "genre": "Dark Ambient",
-                    "genres": [
-                        {
-                            "name": "Dark Ambient"
-                        }
-                    ],
-                    "size": 39473388,
+                    "size": 52345628,
                     "discNumber": 1,
-                    "suffix": "flac",
-                    "contentType": "audio/flac",
-                    "path": "/media/music/IOK-1/Sensorisk Deprivation/01_-_IOK-1_-_Sensorisk_Deprivation.flac",
+                    "suffix": "wav",
+                    "contentType": "audio/wav",
+                    "path": "/media/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.wav",
                     "artists": [
                         {
-                            "id": "ar-13",
-                            "name": "IOK-1"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
                     "albumArtists": [
                         {
-                            "id": "ar-13",
-                            "name": "IOK-1"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
-                    "displayArtist": "IOK-1",
-                    "displayAlbumArtist": "IOK-1",
+                    "displayArtist": "Warfare 3.0",
+                    "displayAlbumArtist": "Warfare 3.0",
                     "musicBrainzId": "",
                     "mediaType": "song",
                     "samplingRate": 44100,
                     "channelCount": 2,
                     "replayGain": {
-                        "trackGain": 1.11,
-                        "trackPeak": 0.977
+                        "trackGain": -4.31,
+                        "trackPeak": 0.989
                     },
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
                 {
-                    "id": "so-82",
-                    "parent": "al-7",
-                    "title": "Vanvett",
+                    "id": "so-97",
+                    "parent": "al-9",
+                    "title": "Creeping Lawler 2",
                     "isDir": false,
                     "isVideo": false,
                     "type": "music",
-                    "albumId": "al-7",
-                    "album": "Sensorisk Deprivation",
-                    "artistId": "ar-13",
-                    "artist": "IOK-1",
-                    "coverArt": "al-7",
-                    "duration": 825,
-                    "bitRate": 371,
+                    "albumId": "al-9",
+                    "album": "Creeping Lawler 2",
+                    "artistId": "ar-15",
+                    "artist": "Warfare 3.0",
+                    "coverArt": "al-9",
+                    "duration": 296,
+                    "bitRate": 177,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
-                    "track": 2,
-                    "year": 2011,
-                    "genre": "Dark Ambient",
-                    "genres": [
-                        {
-                            "name": "Dark Ambient"
-                        }
-                    ],
-                    "size": 38389422,
+                    "track": 1,
+                    "size": 6652448,
                     "discNumber": 1,
-                    "suffix": "flac",
-                    "contentType": "audio/flac",
-                    "path": "/media/music/IOK-1/Sensorisk Deprivation/02_-_IOK-1_-_Vanvett.flac",
+                    "suffix": "mp3",
+                    "contentType": "audio/mpeg",
+                    "path": "/media/music/Warfare 3.0/Creeping Lawler 2/01 - Creeping Lawler 2.mp3",
                     "artists": [
                         {
-                            "id": "ar-13",
-                            "name": "IOK-1"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
                     "albumArtists": [
                         {
-                            "id": "ar-13",
-                            "name": "IOK-1"
+                            "id": "ar-15",
+                            "name": "Warfare 3.0"
                         }
                     ],
-                    "displayArtist": "IOK-1",
-                    "displayAlbumArtist": "IOK-1",
+                    "displayArtist": "Warfare 3.0",
+                    "displayAlbumArtist": "Warfare 3.0",
                     "musicBrainzId": "",
                     "mediaType": "song",
                     "samplingRate": 44100,
                     "channelCount": 2,
                     "replayGain": {
-                        "trackGain": -2.57,
+                        "trackGain": -4.32,
                         "trackPeak": 0.977
-                    },
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-81",
-                    "parent": "al-7",
-                    "title": "Galenskap",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-7",
-                    "album": "Sensorisk Deprivation",
-                    "artistId": "ar-13",
-                    "artist": "IOK-1",
-                    "coverArt": "al-7",
-                    "duration": 998,
-                    "bitRate": 389,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 3,
-                    "year": 2011,
-                    "genre": "Dark Ambient",
-                    "genres": [
-                        {
-                            "name": "Dark Ambient"
-                        }
-                    ],
-                    "size": 48633049,
-                    "discNumber": 1,
-                    "suffix": "flac",
-                    "contentType": "audio/flac",
-                    "path": "/media/music/IOK-1/Sensorisk Deprivation/03_-_IOK-1_-_Galenskap.flac",
-                    "artists": [
-                        {
-                            "id": "ar-13",
-                            "name": "IOK-1"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-13",
-                            "name": "IOK-1"
-                        }
-                    ],
-                    "displayArtist": "IOK-1",
-                    "displayAlbumArtist": "IOK-1",
-                    "musicBrainzId": "",
-                    "mediaType": "song",
-                    "samplingRate": 44100,
-                    "channelCount": 2,
-                    "replayGain": {
-                        "trackGain": -5.33,
-                        "trackPeak": 0.977
-                    },
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-84",
-                    "parent": "al-7",
-                    "title": "Vansinne",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-7",
-                    "album": "Sensorisk Deprivation",
-                    "artistId": "ar-13",
-                    "artist": "IOK-1",
-                    "coverArt": "al-7",
-                    "duration": 787,
-                    "bitRate": 713,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 4,
-                    "year": 2011,
-                    "genre": "Dark Ambient",
-                    "genres": [
-                        {
-                            "name": "Dark Ambient"
-                        }
-                    ],
-                    "size": 70182824,
-                    "discNumber": 1,
-                    "suffix": "flac",
-                    "contentType": "audio/flac",
-                    "path": "/media/music/IOK-1/Sensorisk Deprivation/04_-_IOK-1_-_Vansinne.flac",
-                    "artists": [
-                        {
-                            "id": "ar-13",
-                            "name": "IOK-1"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-13",
-                            "name": "IOK-1"
-                        }
-                    ],
-                    "displayArtist": "IOK-1",
-                    "displayAlbumArtist": "IOK-1",
-                    "musicBrainzId": "",
-                    "mediaType": "song",
-                    "samplingRate": 44100,
-                    "channelCount": 2,
-                    "replayGain": {
-                        "trackGain": -5.35,
-                        "trackPeak": 0.7
-                    },
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
+                    }
                 }
             ]
         }

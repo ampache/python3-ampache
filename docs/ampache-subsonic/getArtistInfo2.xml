@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1">
   <artistInfo2>
-    <musicBrainzId/>
-    <smallImageUrl>https://music.com.au/images/blankalbum.png</smallImageUrl>
-    <mediumImageUrl>https://music.com.au/images/blankalbum.png</mediumImageUrl>
-    <largeImageUrl>https://music.com.au/images/blankalbum.png</largeImageUrl>
+    <musicBrainzId>1</musicBrainzId>
+    <smallImageUrl>https://music.com.au/image.php?object_id=2&amp;object_type=artist&amp;id=256&amp;name=art.jpg</smallImageUrl>
+    <mediumImageUrl>https://music.com.au/image.php?object_id=2&amp;object_type=artist&amp;id=256&amp;name=art.jpg</mediumImageUrl>
+    <largeImageUrl>https://music.com.au/image.php?object_id=2&amp;object_type=artist&amp;id=256&amp;name=art.jpg</largeImageUrl>
   </artistInfo2>
 </subsonic-response>

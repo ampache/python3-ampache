@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
-  <artist id="ar-12" name="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь" coverArt="ar-12" albumCount="1" userRating="1" musicBrainzId="" artistImageUrl="https://music.com.au/image.php?object_id=12&amp;object_type=artist&amp;id=87&amp;name=art.jpg">
+  <artist id="ar-13" name="IOK-1" coverArt="ar-13" albumCount="1" musicBrainzId="" artistImageUrl="https://music.com.au/image.php?object_id=13&amp;object_type=artist&amp;id=80&amp;name=art.jpg">
     <role>albumartist</role>
     <role>artist</role>
-    <album id="al-6" name="Хикки Найди Свою Тян (Single)" version="" coverArt="al-6" songCount="2" created="2021-02-23T04:24:50+00:00" duration="600" artistId="ar-12" artist="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь" userRating="1" playCount="2" played="2025-07-01T03:53:08Z" displayArtist="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь" musicBrainzId="">
-      <artists id="ar-12" name="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь"/>
+    <album id="al-7" name="Sensorisk Deprivation" version="" coverArt="al-7" songCount="4" created="2021-02-23T04:24:51+00:00" duration="3428" artistId="ar-13" artist="IOK-1" year="2011" genre="Dark Ambient" playCount="13" played="2021-02-24T05:31:26Z" displayArtist="IOK-1" musicBrainzId="">
+      <genres name="Dark Ambient"/>
+      <artists id="ar-13" name="IOK-1"/>
+      <releaseDate year="2011"/>
     </album>
   </artist>
 </subsonic-response>

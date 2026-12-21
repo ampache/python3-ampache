@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
   <shares>
-    <share id="sh-59" url="https://music.com.au/share.php?id=59&amp;secret=JC326gFG" description="" username="user" created="2026-12-21T07:29:41+00:00" visitCount="0">
-      <entry id="so-132" parent="al-21" title="Hairy Crushed Nuts" isDir="false" isVideo="false" type="music" albumId="al-21" album="Forget and Remember" artistId="ar-36" artist="Comfort Fit" coverArt="al-21" duration="267" bitRate="248" playCount="0" track="15" year="2005" genre="Hip-Hop" size="8328099" discNumber="2" suffix="mp3" contentType="audio/mpeg" path="/media/upload/user/Comfort Fit/Forget And Remember/15 - Hairy Crushed Nuts.mp3" displayArtist="Comfort Fit" displayAlbumArtist="Comfort Fit" musicBrainzId="db672da0-963b-45a4-b3d8-23efc9c1953d" mediaType="song" samplingRate="44100" channelCount="2">
-        <genres name="Hip-Hop"/>
-        <artists id="ar-36" name="Comfort Fit"/>
-        <albumArtists id="ar-36" name="Comfort Fit"/>
-        <replayGain/>
+    <share id="sh-59" url="https://music.com.au/share.php?id=59&amp;secret=vMEE0lNL" description="" username="user" created="2026-12-21T07:39:57+00:00" visitCount="0">
+      <entry id="so-93" parent="al-8" title="Scribnus 3" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="641" bitRate="192" playCount="4" played="2021-08-02T23:55:23Z" track="3" genre="Electronica,Dance" size="15400002" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/03_Scribnus_3.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
+        <genres name="Electronica"/>
+        <genres name="Dance"/>
+        <artists id="ar-14" name="Nofi/found."/>
+        <albumArtists id="ar-14" name="Nofi/found."/>
+        <contributors role="composer">
+          <artist id="" name="Jeffrey Melton"/>
+        </contributors>
+        <replayGain trackGain="1.53" trackPeak="0.989"/>
       </entry>
     </share>
   </shares>

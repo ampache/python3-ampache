@@ -1,145 +1,64 @@
 {
     "total_count": 77,
-    "md5": "146d7c94fbe29846c9bc63379275ebd0",
+    "md5": "ab4a9c8033c6544c3e853e79a8ee24f5",
     "song": [
         {
-            "id": "63",
-            "title": "Red&GreenSmoke",
-            "name": "Red&GreenSmoke",
+            "id": "77",
+            "title": "inominavel p02",
+            "name": "inominavel p02",
             "artist": {
-                "id": "2",
-                "name": "Synthetic",
+                "id": "11",
+                "name": "structura",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "structura"
             },
             "artists": [
                 {
-                    "id": "2",
-                    "name": "Synthetic",
+                    "id": "11",
+                    "name": "structura",
                     "prefix": "",
-                    "basename": "Synthetic"
+                    "basename": "structura"
                 }
             ],
             "album": {
-                "id": "2",
-                "name": "Colorsmoke EP",
+                "id": "18",
+                "name": "Inominavel (live.v.01)",
                 "prefix": null,
-                "basename": "Colorsmoke EP"
+                "basename": "Inominavel (live.v.01)"
             },
             "albumartist": {
-                "id": "2",
-                "name": "Synthetic",
+                "id": "11",
+                "name": "structura",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "structura"
             },
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
-            "track": 5,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/05-Synthetic_-_RedGreenSmokePM20k22khS.wma",
+            "track": 2,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/02_structura_-_inominavel_p02.mp3",
             "genre": [
                 {
-                    "id": "1",
-                    "name": "Electronic"
+                    "id": "3",
+                    "name": "Noise"
                 }
             ],
             "mood": [],
             "playlisttrack": 1,
-            "time": 400,
+            "time": 237,
             "year": 2007,
-            "format": "wma",
+            "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 20627,
+            "bitrate": 192000,
             "stream_bitrate": 32000,
-            "rate": 22050,
+            "rate": 44100,
             "mode": "cbr",
-            "mime": "audio\/x-ms-wma",
+            "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=63&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20Red-GreenSmoke.mp3",
-            "size": 1041065,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=77&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p02.mp3",
+            "size": 5723290,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
-            "has_art": true,
-            "flag": false,
-            "rating": 5,
-            "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "Made with Sony ACID 5",
-            "license": null,
-            "publisher": "20kbps rec.",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
-            "r128_album_gain": null,
-            "r128_track_gain": null,
-            "addition_time": 1675665915,
-            "update_time": 1617174830,
-            "skipcount": 0
-        },
-        {
-            "id": "60",
-            "title": "BrownSmoke",
-            "name": "BrownSmoke",
-            "artist": {
-                "id": "2",
-                "name": "Synthetic",
-                "prefix": "",
-                "basename": "Synthetic"
-            },
-            "artists": [
-                {
-                    "id": "2",
-                    "name": "Synthetic",
-                    "prefix": "",
-                    "basename": "Synthetic"
-                }
-            ],
-            "album": {
-                "id": "2",
-                "name": "Colorsmoke EP",
-                "prefix": null,
-                "basename": "Colorsmoke EP"
-            },
-            "albumartist": {
-                "id": "2",
-                "name": "Synthetic",
-                "prefix": "",
-                "basename": "Synthetic"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": null,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/04-Synthetic_-_BrownSmokeYSBM20k22khS.wma",
-            "genre": [
-                {
-                    "id": "1",
-                    "name": "Electronic"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 2,
-            "time": 304,
-            "year": 2007,
-            "format": "wma",
-            "stream_format": "mp3",
-            "bitrate": 20627,
-            "stream_bitrate": 32000,
-            "rate": 22050,
-            "mode": "cbr",
-            "mime": "audio\/x-ms-wma",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=60&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20BrownSmoke.mp3",
-            "size": 792375,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -149,90 +68,90 @@
             "catalog": "1",
             "composer": null,
             "channels": 2,
-            "comment": "Made with Sony ACID 5",
+            "comment": "http:\/\/enoughrecords.scene.org",
             "license": null,
-            "publisher": "20kbps rec.",
+            "publisher": "archive.org",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
+            "replaygain_track_gain": 0,
+            "replaygain_track_peak": 0,
             "r128_album_gain": null,
             "r128_track_gain": null,
             "addition_time": 1675665915,
-            "update_time": 1617174830,
+            "update_time": 1626835895,
             "skipcount": 0
         },
         {
-            "id": "62",
-            "title": "PurpleSmoke",
-            "name": "PurpleSmoke",
+            "id": "131",
+            "title": "Miles of Smiles",
+            "name": "Miles of Smiles",
             "artist": {
-                "id": "2",
-                "name": "Synthetic",
+                "id": "36",
+                "name": "Comfort Fit",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "Comfort Fit"
             },
             "artists": [
                 {
-                    "id": "2",
-                    "name": "Synthetic",
+                    "id": "36",
+                    "name": "Comfort Fit",
                     "prefix": "",
-                    "basename": "Synthetic"
+                    "basename": "Comfort Fit"
                 }
             ],
             "album": {
-                "id": "2",
-                "name": "Colorsmoke EP",
+                "id": "21",
+                "name": "Forget and Remember",
                 "prefix": null,
-                "basename": "Colorsmoke EP"
+                "basename": "Forget and Remember"
             },
             "albumartist": {
-                "id": "2",
-                "name": "Synthetic",
+                "id": "36",
+                "name": "Comfort Fit",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "Comfort Fit"
             },
-            "disk": 1,
+            "disk": 2,
             "disksubtitle": null,
             "bpm": null,
-            "track": 3,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Synthetic\/Synthetic_-_Colorsmoke_EP-20k217-2007\/03-Synthetic_-_PurpleSmokeVMix20k22khS2.wma",
+            "track": 20,
+            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/20 - Miles of Smiles.mp3",
             "genre": [
                 {
-                    "id": "1",
-                    "name": "Electronic"
+                    "id": "8",
+                    "name": "Hip-Hop"
                 }
             ],
             "mood": [],
-            "playlisttrack": 3,
-            "time": 390,
-            "year": 2007,
-            "format": "wma",
+            "playlisttrack": 2,
+            "time": 290,
+            "year": 2005,
+            "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 20627,
+            "bitrate": 247925,
             "stream_bitrate": 32000,
-            "rate": 22050,
-            "mode": "cbr",
-            "mime": "audio\/x-ms-wma",
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=62&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20PurpleSmoke.mp3",
-            "size": 1014135,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=131&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Miles%20of%20Smiles.mp3",
+            "size": 9028758,
+            "mbid": "ec160787-e0db-4f76-85b5-5a76f59f36f9",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": 5,
             "averagerating": null,
             "playcount": 1,
-            "last_played": "2025-07-01T03:49:25+00:00",
-            "catalog": "1",
+            "last_played": "2025-07-01T03:40:03+00:00",
+            "catalog": "4",
             "composer": null,
             "channels": 2,
-            "comment": "Made with Sony ACID 5",
+            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-20-comfort_fit-miles_of_smiles\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
             "license": null,
-            "publisher": "20kbps rec.",
+            "publisher": "Tokyo Dawn Records",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
@@ -242,7 +161,88 @@
             "r128_album_gain": null,
             "r128_track_gain": null,
             "addition_time": 1675665915,
-            "update_time": 1617174830,
+            "update_time": 1626920259,
+            "skipcount": 0
+        },
+        {
+            "id": "81",
+            "title": "Galenskap",
+            "name": "Galenskap",
+            "artist": {
+                "id": "13",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "artists": [
+                {
+                    "id": "13",
+                    "name": "IOK-1",
+                    "prefix": "",
+                    "basename": "IOK-1"
+                }
+            ],
+            "album": {
+                "id": "7",
+                "name": "Sensorisk Deprivation",
+                "prefix": null,
+                "basename": "Sensorisk Deprivation"
+            },
+            "albumartist": {
+                "id": "13",
+                "name": "IOK-1",
+                "prefix": "",
+                "basename": "IOK-1"
+            },
+            "disk": 1,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 3,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/03_-_IOK-1_-_Galenskap.flac",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Dark Ambient"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 3,
+            "time": 998,
+            "year": 2011,
+            "format": "flac",
+            "stream_format": "mp3",
+            "bitrate": 389683,
+            "stream_bitrate": 32000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/flac",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=81&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Galenskap.mp3",
+            "size": 48633049,
+            "mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "1",
+            "composer": null,
+            "channels": 2,
+            "comment": "DNA Production release\r\nCatalogue # DNA 119",
+            "license": null,
+            "publisher": "archive.org",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -5.33,
+            "replaygain_track_peak": 0.977,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1623923145,
             "skipcount": 0
         },
         {

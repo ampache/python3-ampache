@@ -29,7 +29,7 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
         <placeformed><![CDATA[]]></placeformed>
         <addition_time>1675665915</addition_time>
         <last_update>1751340122</last_update>
-        <playcount>9</playcount>
+        <playcount>11</playcount>
         <skipcount>1</skipcount>
       </artist>
     </album_artist>
@@ -185,7 +185,7 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
       <catalog>4</catalog>
       <addition_time>1675665915</addition_time>
       <last_played>2025-07-01T04:07:43+00:00</last_played>
-      <playcount>3</playcount>
+      <playcount>4</playcount>
       <skipcount>0</skipcount>
       <original_year>2005</original_year>
       <release_status><![CDATA[official]]></release_status>
@@ -228,8 +228,8 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
       <mbid_group><![CDATA[]]></mbid_group>
       <catalog>1</catalog>
       <addition_time>1675665915</addition_time>
-      <last_played>2025-07-01T04:07:00+00:00</last_played>
-      <playcount>9</playcount>
+      <last_played>2026-12-21T07:37:49+00:00</last_played>
+      <playcount>11</playcount>
       <skipcount>1</skipcount>
       <original_year>0</original_year>
       <release_status><![CDATA[]]></release_status>
@@ -287,7 +287,7 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
       <placeformed><![CDATA[]]></placeformed>
       <addition_time>1675665915</addition_time>
       <last_update>1751340122</last_update>
-      <playcount>9</playcount>
+      <playcount>11</playcount>
       <skipcount>1</skipcount>
     </artist>
     <artist id="26">
@@ -419,6 +419,8 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
       <creation_date>1670202706</creation_date>
       <last_update>1614054938</last_update>
       <time>17875</time>
+      <playlist_folder_id>1</playlist_folder_id>
+      <playlist_folder_sort_order>1</playlist_folder_sort_order>
     </playlist>
     <podcast_episode id="82731">
       <title><![CDATA[Pending Episode Example]]></title>
@@ -432,20 +434,20 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
       <author_full><![CDATA[Scientific American]]></author_full>
       <website><![CDATA[http://rss.sciam.com/sciam/60secsciencepodcast]]></website>
       <pubdate><![CDATA[2026-12-21T04:13:48+00:00]]></pubdate>
-      <state><![CDATA[pending]]></state>
-      <filelength><![CDATA[00:00:00]]></filelength>
-      <filesize><![CDATA[]]></filesize>
-      <filename><![CDATA[Plays Well with Others - Pending Episode Example.]]></filename>
-      <mime><![CDATA[]]></mime>
-      <time>0</time>
-      <size>0</size>
-      <bitrate>0</bitrate>
-      <stream_bitrate>0</stream_bitrate>
-      <rate>0</rate>
-      <mode><![CDATA[]]></mode>
-      <channels/>
+      <state><![CDATA[completed]]></state>
+      <filelength><![CDATA[00:00:05]]></filelength>
+      <filesize><![CDATA[39.63 kB]]></filesize>
+      <filename><![CDATA[Plays Well with Others - Pending Episode Example.mp3]]></filename>
+      <mime><![CDATA[audio/mpeg]]></mime>
+      <time>5</time>
+      <size>40585</size>
+      <bitrate>64329</bitrate>
+      <stream_bitrate>64329</stream_bitrate>
+      <rate>44100</rate>
+      <mode><![CDATA[cbr]]></mode>
+      <channels>1</channels>
       <public_url><![CDATA[https://music.com.au/podcast_episode.php?action=show&podcast_episode=82731]]></public_url>
-      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=82731&uid=4&format=raw&player=api&name=Plays%20Well%20with%20Others%20-%20Pending%20Episode%20Example.]]></url>
+      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=82731&uid=4&format=raw&player=api&name=Plays%20Well%20with%20Others%20-%20Pending%20Episode%20Example.mp3]]></url>
       <catalog>3</catalog>
       <art><![CDATA[https://music.com.au/image.php?object_id=2&object_type=podcast&id=45&name=art.jpg]]></art>
       <has_art>1</has_art>
@@ -456,44 +458,53 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
       <last_played><![CDATA[]]></last_played>
       <played/>
       <addition_time>1675665915</addition_time>
-      <update_time>0</update_time>
+      <update_time>1797838669</update_time>
       <guid><![CDATA[pending-episode-example-guid]]></guid>
       <skipcount>0</skipcount>
     </podcast_episode>
-    <podcast_episode id="82734">
-      <title><![CDATA[Santa sees you when youâ€™re sleeping. Does your smart toy?]]></title>
-      <name><![CDATA[Santa sees you when youâ€™re sleeping. Does your smart toy?]]></name>
+    <podcast_episode id="3715">
+      <title><![CDATA[Talking to the Host of Drilled about the Legal Battles around Standing Rock]]></title>
+      <name><![CDATA[Talking to the Host of Drilled about the Legal Battles around Standing Rock]]></name>
       <podcast id="1">
         <name><![CDATA[60-Second Science]]></name>
       </podcast>
-      <description><![CDATA[For people around the world who celebrate Christmas, the Elf on the Shelf is a beloved part of the tradition. Leading up to the holiday, parents put the elf in a new spot around the home each night and tell kids that it travels to Santa to report on their behavior. Over the years, Santa&rsquo;s spy has caught some flak in the media, with critics accusing the toy of acclimating children to a surveillance state. But with or without Elf on the Shelf, kids today grow up in a world of unprecedented digital monitoring and data collection, from the apps parents use to track them to the smart toys they&rsquo;re given. Science Quickly host Rachel Feltman explores the Elf on the Shelf phenomenon, and experts weigh in about how we can talk to children about personal data, privacy and surveillance.
-Recommended Reading:
-What I Wish Parents Knew about Social Media
-AI &lsquo;Surveillance Pricing&rsquo; Could Use Data to Make People Pay More
-Science Shouldn&rsquo;t Give Data Brokers Cover for Stealing Your Privacy
+      <description><![CDATA[Protests around the construction of the now complete Dakota Access Pipeline brought national attention to Energy Transfer, the company that built and owns the pipeline and funded private security against the protestors. Energy Transfer sued the nonprofit Greenpeace for hundreds of millions of dollars. The company claimed that the Standing Rock movement was not Indigenous-led environmental activism but a conspiratorial effort by Greenpeace. Reporter Alleen Brown is spending this season of her podcast, Drilled, looking into the lawsuit and the message that legal actions like this send to activists.&nbsp;
+
+Recommended reading:
+
+Listen to Drilled
+
+Read Alleen Brown&rsquo;s newsletter
+
 E-mail us at sciencequickly@sciam.com if you have any questions, comments or ideas for stories we should cover!
-Discover something new every day: subscribe to Scientific American and sign up for Today in Science, our daily newsletter.
-Science Quickly is produced by Rachel Feltman, Fonda Mwangi, Sushmita Pathak, Allison Rodgers and Jeff DelViscio. This episode was edited by Alex Sugiura, with fact-checking by Marielle Issa and Aaron Shattuck. Our theme music was composed by Dominic Smith.
+
+Discover something new every day: subscribe to Scientific American and sign up for Today in Science, our daily newsletter.&nbsp;
+
+Science Quickly is produced by Rachel Feltman, Fonda Mwangi, Kelso Harper, Naeem Amarsy and Jeff DelViscio. This episode was hosted by Rachel Feltman. Our show is edited by Alex Sugiura with fact-checking by Shayna Posses and Aaron Shattuck.&nbsp;
+
+The theme music was composed by Dominic Smith.
+
+
 Learn more about your ad choices. Visit megaphone.fm/adchoices]]></description>
       <category><![CDATA[]]></category>
       <author><![CDATA[]]></author>
       <author_full><![CDATA[]]></author_full>
       <website><![CDATA[]]></website>
-      <pubdate><![CDATA[2026-12-18T10:50:00+00:00]]></pubdate>
+      <pubdate><![CDATA[2025-06-30T09:55:00+00:00]]></pubdate>
       <state><![CDATA[completed]]></state>
-      <filelength><![CDATA[00:25:39]]></filelength>
-      <filesize><![CDATA[29.65 MB]]></filesize>
-      <filename><![CDATA[60-Second Science - Santa sees you when youâ€™re sleeping. Does your smart toy?.mp3]]></filename>
+      <filelength><![CDATA[00:12:06]]></filelength>
+      <filesize><![CDATA[17 MB]]></filesize>
+      <filename><![CDATA[60-Second Science - Talking to the Host of Drilled about the Legal Battles around Standing Rock.mp3]]></filename>
       <mime><![CDATA[audio/mpeg]]></mime>
-      <time>1539</time>
-      <size>31090810</size>
-      <bitrate>160000</bitrate>
-      <stream_bitrate>160000</stream_bitrate>
+      <time>726</time>
+      <size>17827745</size>
+      <bitrate>192000</bitrate>
+      <stream_bitrate>192000</stream_bitrate>
       <rate>44100</rate>
       <mode><![CDATA[cbr]]></mode>
       <channels>2</channels>
-      <public_url><![CDATA[https://music.com.au/podcast_episode.php?action=show&podcast_episode=82734]]></public_url>
-      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=82734&uid=4&format=raw&player=api&name=60-Second%20Science%20-%20Santa%20sees%20you%20when%20you-re%20sleeping.%20Does%20your%20smart%20toy-.mp3]]></url>
+      <public_url><![CDATA[https://music.com.au/podcast_episode.php?action=show&podcast_episode=3715]]></public_url>
+      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=3715&uid=4&format=raw&player=api&name=60-Second%20Science%20-%20Talking%20to%20the%20Host%20of%20Drilled%20about%20the%20Legal%20Battles%20around%20Standing%20Rock.mp3]]></url>
       <catalog>3</catalog>
       <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=podcast&id=42&name=art.jpg]]></art>
       <has_art>1</has_art>
@@ -504,44 +515,61 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices]]></description>
       <last_played><![CDATA[]]></last_played>
       <played/>
       <addition_time>1675665915</addition_time>
-      <update_time>1797838041</update_time>
-      <guid><![CDATA[6f5d7de4-fa60-11f1-be33-6f38eea6a279]]></guid>
+      <update_time>1751339904</update_time>
+      <guid><![CDATA[d34a99e8-5383-11f0-b7a9-b7c70686a088]]></guid>
       <skipcount>0</skipcount>
     </podcast_episode>
-    <podcast_episode id="82737">
-      <title><![CDATA[In Fabrications, short stories imagine AIâ€™s good, bad and ugly futures]]></title>
-      <name><![CDATA[In Fabrications, short stories imagine AIâ€™s good, bad and ugly futures]]></name>
+    <podcast_episode id="127">
+      <title><![CDATA[How to Fight Bird Flu If It Becomes the Next Human Pandemic (Part 3)]]></title>
+      <name><![CDATA[How to Fight Bird Flu If It Becomes the Next Human Pandemic (Part 3)]]></name>
       <podcast id="1">
         <name><![CDATA[60-Second Science]]></name>
       </podcast>
-      <description><![CDATA[An advanced artificial intelligence built by a hedge fund manager continues to amass and preserve wealth long after its creator dies. An AI built for a law firm, freed from its original directive, attempts to create a more just world. Several AIs embody natural phenomena to aid in granting personhood to environments. These are just some of the fascinating worlds New York Times best-selling author and computer scientist Zachary Mason constructs in his new book of short stories, Fabrications. Bri Kane, books and culture lead at Scientific American, interviews Mason about what went into writing his book, what he thinks AI could do that humans can&rsquo;t and whether the future we&rsquo;re heading toward is a tech utopia or dystopia.
-Recommended Reading:
-The U.S. is warning of impending encryption threats. Should you be worried?
-AI helps reveal a new dwarf planet in the solar system
-Mathematicians race to understand earth-shattering proof of Riemann hypothesis
+      <description><![CDATA[Creating a bird flu vaccine requires several layers of bioprotective clothing and typically a whole lot of eggs. H5N1 avian influenza infections have gone from flocks of chickens to herds of cattle and humans. Scientists at the Texas Biomedical Research Institute are taking their best guess at the strains of the virus that could spread and are creating critical vaccine candidates.
+
+Multimedia journalist and Scientific American multimedia intern Naeem Amarsy suited up and went to San Antonio, Tex., to visit a &ldquo;biosafety level three&rdquo; (BSL-3) lab at the institute.&nbsp;
+
+This is the third and final episode of our series about bird flu.
+
+You can listen to episode one:
+
+https://www.scientificamerican.com/podcast/episode/how-h5n1-went-from-an-illness-in-wild-birds-to-a-global-pandemic-threat/&nbsp;
+
+And episode two:
+
+https://www.scientificamerican.com/podcast/episode/how-bird-flu-went-from-devastating-poultry-farms-to-infecting-dairy-herds/&nbsp;
+
+And read more of our health coverage:
+
+https://www.scientificamerican.com/health/&nbsp;
+
 E-mail us at sciencequickly@sciam.com if you have any questions, comments or ideas for stories we should cover!
-Discover something new every day: subscribe to Scientific American and sign up for Today in Science, our daily newsletter.
-Science Quickly is produced by Rachel Feltman, Fonda Mwangi, Sushmita Pathak, Allison Rodgers and Jeff DelViscio. This episode was edited by Alex Sugiura, with fact-checking by Marielle Issa and Aaron Shattuck. Our theme music was composed by Dominic Smith.
+
+Discover something new every day: subscribe to Scientific American and sign up for Today in Science, our daily newsletter.&nbsp;
+
+Science Quickly is produced by Rachel Feltman, Fonda Mwangi, Kelso Harper, Naeem Amarsy and Jeff DelViscio. This episode was hosted and reported by Naeem Amarsy. This series was reported and produced by Lauren Young, Meghan Bartels, Fonda Mwangi and Jeff DelViscio. Special thanks to Laura Petersen and Catie Corcoran at the Texas Biomedical Research Institute, Jane Deng and Elizabeth Dowling at the Icahn School of Medicine at Mount Sinai, and Kimberly Lau, Dean Visser and Jeanna Bryner at Scientific American. Our show is edited by Alex Sugiura with fact-checking by Shayna Posses and Aaron Shattuck. The theme music was composed by Dominic Smith.
+
+
 Learn more about your ad choices. Visit megaphone.fm/adchoices]]></description>
       <category><![CDATA[]]></category>
       <author><![CDATA[]]></author>
       <author_full><![CDATA[]]></author_full>
       <website><![CDATA[]]></website>
-      <pubdate><![CDATA[2026-12-11T10:50:00+00:00]]></pubdate>
-      <state><![CDATA[pending]]></state>
-      <filelength><![CDATA[00:23:57]]></filelength>
-      <filesize><![CDATA[]]></filesize>
-      <filename><![CDATA[60-Second Science - In Fabrications, short stories imagine AIâ€™s good, bad and ugly futures.]]></filename>
-      <mime><![CDATA[]]></mime>
-      <time>1437</time>
-      <size>0</size>
-      <bitrate>0</bitrate>
-      <stream_bitrate>0</stream_bitrate>
-      <rate>0</rate>
-      <mode><![CDATA[]]></mode>
-      <channels/>
-      <public_url><![CDATA[https://music.com.au/podcast_episode.php?action=show&podcast_episode=82737]]></public_url>
-      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=82737&uid=4&format=raw&player=api&name=60-Second%20Science%20-%20In%20Fabrications-%20short%20stories%20imagine%20AI-s%20good-%20bad%20and%20ugly%20futures.]]></url>
+      <pubdate><![CDATA[2025-06-27T09:55:00+00:00]]></pubdate>
+      <state><![CDATA[completed]]></state>
+      <filelength><![CDATA[00:32:06]]></filelength>
+      <filesize><![CDATA[44.48 MB]]></filesize>
+      <filename><![CDATA[60-Second Science - How to Fight Bird Flu If It Becomes the Next Human Pandemic (Part 3).mp3]]></filename>
+      <mime><![CDATA[audio/mpeg]]></mime>
+      <time>1926</time>
+      <size>46635577</size>
+      <bitrate>192000</bitrate>
+      <stream_bitrate>192000</stream_bitrate>
+      <rate>44100</rate>
+      <mode><![CDATA[cbr]]></mode>
+      <channels>2</channels>
+      <public_url><![CDATA[https://music.com.au/podcast_episode.php?action=show&podcast_episode=127]]></public_url>
+      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=127&uid=4&format=raw&player=api&name=60-Second%20Science%20-%20How%20to%20Fight%20Bird%20Flu%20If%20It%20Becomes%20the%20Next%20Human%20Pandemic%20-Part%203-.mp3]]></url>
       <catalog>3</catalog>
       <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=podcast&id=42&name=art.jpg]]></art>
       <has_art>1</has_art>
@@ -552,43 +580,61 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices]]></description>
       <last_played><![CDATA[]]></last_played>
       <played/>
       <addition_time>1675665915</addition_time>
-      <update_time>0</update_time>
-      <guid><![CDATA[765d801a-f4db-11f1-98d8-37621e539161]]></guid>
+      <update_time>1751279399</update_time>
+      <guid><![CDATA[043fc85e-52d8-11f0-b0ce-13f027b1dfdf]]></guid>
       <skipcount>0</skipcount>
     </podcast_episode>
-    <podcast_episode id="82738">
-      <title><![CDATA[Would you eat roadkill?]]></title>
-      <name><![CDATA[Would you eat roadkill?]]></name>
+    <podcast_episode id="128">
+      <title><![CDATA[ Bird Fluâ€™s Jump to Cattle Took Dairy Farmers by Surprise (Part 2)]]></title>
+      <name><![CDATA[ Bird Fluâ€™s Jump to Cattle Took Dairy Farmers by Surprise (Part 2)]]></name>
       <podcast id="1">
         <name><![CDATA[60-Second Science]]></name>
       </podcast>
-      <description><![CDATA[What&rsquo;s organic, free-range and locally sourced but still repulsive to many? In this episode of Science Quickly, host Rachel Feltman discusses the growing movement of roadkill consumption with environmental journalist and author Ben Goldfarb. Their conversation covers how eating roadkill, which might seem gross at first, is actually good for the environment, how it can be done safely and why this movement is taking off in the U.S.
-Recommended Reading:
-&ldquo;The Opportunivore&rsquo;s Dilemma,&rdquo; by Ben Goldfarb, in Virginia Quarterly Review. Published online November 10, 2026
-Crossings: How Road Ecology Is Shaping the Future of Our Planet. Ben Goldfarb. W. W. Norton &amp; Company, 2023
+      <description><![CDATA[Dairy cattle have become an intermediary between avian influenza found in wild birds and the handful of recorded H5N1 bird flu cases in humans. Senior news reporter Meghan Bartels took a trip upstate to Cornell University&rsquo;s Teaching Dairy Barn. Early last year Texas dairy farmers noticed lethargic cows producing off-color milk. One of them sent Cornell researchers a sample, which genetic sequencing determined to contain a strain of H5N1. That strain traces its roots to the H5N1 virus that emerged in China in the late 1990s&mdash;which spread around the world thanks to migrating wild birds, such as those found on the beach that associate health and medicine editor Lauren Young visited in episode one of our three-part series about bird flu. And outbreak of H5N1 has been running through poultry farms since the early 2020s. Poultry farmers have been forced to cull flocks, reinforce biosecurity protocols and change the prices of eggs as a result. Dairy farms were less prepared for the spillover and its unexpected transition into raw-milk-drinking barn cats. While pasteurization makes milk safe for human consumption, there&rsquo;s no easy way to prevent the spread between herds of cattle. In the next episode, multimedia intern and producer Naeem Amarsy looks at how the virus made yet another hop&mdash;this time into humans.
+
+
+
+Recommended reading:
+
+How the U.S. Lost Control of Bird Flu, Setting the Stage for Another Pandemic
+
+https://www.scientificamerican.com/article/bird-flu-has-spread-out-of-control-after-mistakes-by-u-s-government-and/&nbsp;
+
+Bird Flu Vaccine for Cows Passes Early Test
+
+https://www.scientificamerican.com/article/bird-flu-vaccine-for-cows-passes-early-test/&nbsp;
+
+
+
 E-mail us at sciencequickly@sciam.com if you have any questions, comments or ideas for stories we should cover!
-Discover something new every day: subscribe to Scientific American and sign up for Today in Science, our daily newsletter.
-Science Quickly is produced by Rachel Feltman, Fonda Mwangi, Sushmita Pathak, Allison Rodgers and Jeff DelViscio. This episode was edited by Alex Sugiura, with fact-checking by Marielle Issa and Aaron Shattuck. Our theme music was composed by Dominic Smith.
+
+Discover something new every day: subscribe to Scientific American and sign up for Today in Science, our daily newsletter.&nbsp;
+
+
+
+Science Quickly is produced by Rachel Feltman, Fonda Mwangi, Kelso Harper, Naeem Amarsy and Jeff DelViscio. This episode was reported and hosted by Meghan Bartels. This series is reported and produced by Lauren Young, Meghan Bartels, Naeem Amarsy, Fonda Mwangi and Jeff DelViscio. Special thanks to Becka Bowyer and Kaitlyn Serrao at Cornell University and to Kimberly Lau, Dean Visser and Jeanna Bryner at Scientific American. Our show is edited by Alex Sugiura with fact-checking by Shayna Posses and Aaron Shattuck. The theme music was composed by Dominic Smith.
+
+
 Learn more about your ad choices. Visit megaphone.fm/adchoices]]></description>
       <category><![CDATA[]]></category>
       <author><![CDATA[]]></author>
       <author_full><![CDATA[]]></author_full>
       <website><![CDATA[]]></website>
-      <pubdate><![CDATA[2026-12-09T10:50:00+00:00]]></pubdate>
-      <state><![CDATA[pending]]></state>
-      <filelength><![CDATA[00:19:46]]></filelength>
-      <filesize><![CDATA[]]></filesize>
-      <filename><![CDATA[60-Second Science - Would you eat roadkill?.]]></filename>
-      <mime><![CDATA[]]></mime>
-      <time>1186</time>
-      <size>0</size>
-      <bitrate>0</bitrate>
-      <stream_bitrate>0</stream_bitrate>
-      <rate>0</rate>
-      <mode><![CDATA[]]></mode>
-      <channels/>
-      <public_url><![CDATA[https://music.com.au/podcast_episode.php?action=show&podcast_episode=82738]]></public_url>
-      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=82738&uid=4&format=raw&player=api&name=60-Second%20Science%20-%20Would%20you%20eat%20roadkill-.]]></url>
+      <pubdate><![CDATA[2025-06-25T09:50:00+00:00]]></pubdate>
+      <state><![CDATA[completed]]></state>
+      <filelength><![CDATA[00:22:13]]></filelength>
+      <filesize><![CDATA[30.9 MB]]></filesize>
+      <filename><![CDATA[60-Second Science -  Bird Fluâ€™s Jump to Cattle Took Dairy Farmers by Surprise (Part 2).mp3]]></filename>
+      <mime><![CDATA[audio/mpeg]]></mime>
+      <time>1333</time>
+      <size>32403851</size>
+      <bitrate>192000</bitrate>
+      <stream_bitrate>192000</stream_bitrate>
+      <rate>44100</rate>
+      <mode><![CDATA[cbr]]></mode>
+      <channels>2</channels>
+      <public_url><![CDATA[https://music.com.au/podcast_episode.php?action=show&podcast_episode=128]]></public_url>
+      <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=podcast_episode&oid=128&uid=4&format=raw&player=api&name=60-Second%20Science%20-%20%20Bird%20Flu-s%20Jump%20to%20Cattle%20Took%20Dairy%20Farmers%20by%20Surprise%20-Part%202-.mp3]]></url>
       <catalog>3</catalog>
       <art><![CDATA[https://music.com.au/image.php?object_id=1&object_type=podcast&id=42&name=art.jpg]]></art>
       <has_art>1</has_art>
@@ -599,8 +645,8 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices]]></description>
       <last_played><![CDATA[]]></last_played>
       <played/>
       <addition_time>1675665915</addition_time>
-      <update_time>0</update_time>
-      <guid><![CDATA[ffba20fc-f346-11f1-aef9-bfdf51c2837a]]></guid>
+      <update_time>1751279408</update_time>
+      <guid><![CDATA[9800bf06-5073-11f0-b901-87ffba4f8f78]]></guid>
       <skipcount>0</skipcount>
     </podcast_episode>
     <podcast id="1">
@@ -666,7 +712,7 @@ Nofi is neither hi-fi nor lo-fi, but a state of being-without-boundaries (i.e. â
         <placeformed><![CDATA[]]></placeformed>
         <addition_time>1675665915</addition_time>
         <last_update>1751340122</last_update>
-        <playcount>9</playcount>
+        <playcount>11</playcount>
         <skipcount>1</skipcount>
       </artist>
       <artist id="26">

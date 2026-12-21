@@ -1,23 +1,23 @@
 {
     "total_count": 1,
-    "md5": "779824090289b105333c6256857f48cf",
+    "md5": "94de55982e641782aa944c8edbddd895",
     "song": [
         {
-            "id": "109",
-            "title": "Dance with the Devil",
-            "name": "Dance with the Devil",
+            "id": "114",
+            "title": "He is the Master of War",
+            "name": "He is the Master of War",
             "artist": {
-                "id": "34",
-                "name": "Comedown Kid",
+                "id": "26",
+                "name": "Stress Builds Character",
                 "prefix": "",
-                "basename": "Comedown Kid"
+                "basename": "Stress Builds Character"
             },
             "artists": [
                 {
-                    "id": "34",
-                    "name": "Comedown Kid",
+                    "id": "26",
+                    "name": "Stress Builds Character",
                     "prefix": "",
-                    "basename": "Comedown Kid"
+                    "basename": "Stress Builds Character"
                 }
             ],
             "album": {
@@ -35,23 +35,23 @@
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
-            "track": 3,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/03ComedownKid-DanceWithTheDevil.wma",
+            "track": 2,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/02StressBuildsCharacter-HeIsTheMasterOfWar.m4a",
             "genre": [],
             "mood": [],
             "playlisttrack": 1,
-            "time": 116,
+            "time": 233,
             "year": 2012,
-            "format": "wma",
+            "format": "m4a",
             "stream_format": "mp3",
-            "bitrate": 32582,
+            "bitrate": 256245,
             "stream_bitrate": 32000,
             "rate": 44100,
-            "mode": "cbr",
-            "mime": "audio\/x-ms-wma",
+            "mode": "vbr",
+            "mime": "audio\/mp4",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=109&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comedown%20Kid%20-%20Dance%20with%20the%20Devil.mp3",
-            "size": 483444,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=114&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.mp3",
+            "size": 7535126,
             "mbid": null,
             "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
             "has_art": true,
@@ -62,7 +62,7 @@
             "last_played": null,
             "catalog": "1",
             "composer": null,
-            "channels": 1,
+            "channels": 2,
             "comment": null,
             "license": null,
             "publisher": null,
@@ -70,13 +70,13 @@
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": null,
-            "replaygain_track_peak": null,
+            "replaygain_track_gain": -10.74,
+            "replaygain_track_peak": 1.035,
             "r128_album_gain": null,
             "r128_track_gain": null,
             "addition_time": 1675665915,
-            "update_time": 1617174926,
-            "skipcount": 4
+            "update_time": 1617162548,
+            "skipcount": 0
         }
     ]
 }
