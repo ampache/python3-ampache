@@ -1,11 +1,11 @@
 {
     "total_count": 77,
-    "md5": "6be05491dcc456d5b8f1782851308a95",
+    "md5": "73444a1fedf0712c1ea8306c5d888a59",
     "song": [
         {
-            "id": "118",
-            "title": "As Pure as Possible",
-            "name": "As Pure as Possible",
+            "id": "125",
+            "title": "Take a Look",
+            "name": "Take a Look",
             "artist": {
                 "id": "36",
                 "name": "Comfort Fit",
@@ -35,8 +35,8 @@
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
-            "track": 9,
-            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/9 - As Pure as Possible.mp3",
+            "track": 5,
+            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/5 - Take a Look.mp3",
             "genre": [
                 {
                     "id": "8",
@@ -45,30 +45,30 @@
             ],
             "mood": [],
             "playlisttrack": 1,
-            "time": 128,
+            "time": 230,
             "year": 2005,
             "format": "mp3",
             "stream_format": "mp3",
-            "bitrate": 234690,
+            "bitrate": 243729,
             "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "vbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=118&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20As%20Pure%20as%20Possible.mp3",
-            "size": 3789410,
-            "mbid": "7a3d740d-5546-4900-88af-b97b42c3344e",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=125&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Take%20a%20Look.mp3",
+            "size": 7018987,
+            "mbid": "8a3bdac5-f0bd-4197-9deb-d4880d6f3b6d",
             "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
             "playcount": 0,
             "last_played": null,
             "catalog": "4",
             "composer": null,
             "channels": 2,
-            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-09-comfort_fit-as_pure_as_possible\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
+            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-05-comfort_fit-take_a_look\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
             "license": null,
             "publisher": "Tokyo Dawn Records",
             "language": null,
@@ -81,6 +81,87 @@
             "r128_track_gain": null,
             "addition_time": 1675665915,
             "update_time": 1626920258,
+            "skipcount": 0
+        },
+        {
+            "id": "135",
+            "title": "Emotional Draft",
+            "name": "Emotional Draft",
+            "artist": {
+                "id": "36",
+                "name": "Comfort Fit",
+                "prefix": "",
+                "basename": "Comfort Fit"
+            },
+            "artists": [
+                {
+                    "id": "36",
+                    "name": "Comfort Fit",
+                    "prefix": "",
+                    "basename": "Comfort Fit"
+                }
+            ],
+            "album": {
+                "id": "21",
+                "name": "Forget and Remember",
+                "prefix": null,
+                "basename": "Forget and Remember"
+            },
+            "albumartist": {
+                "id": "36",
+                "name": "Comfort Fit",
+                "prefix": "",
+                "basename": "Comfort Fit"
+            },
+            "disk": 2,
+            "disksubtitle": null,
+            "bpm": null,
+            "track": 14,
+            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/14 - Emotional Draft.mp3",
+            "genre": [
+                {
+                    "id": "8",
+                    "name": "Hip-Hop"
+                }
+            ],
+            "mood": [],
+            "playlisttrack": 2,
+            "time": 379,
+            "year": 2005,
+            "format": "mp3",
+            "stream_format": "mp3",
+            "bitrate": 235925,
+            "stream_bitrate": 32000,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mpeg",
+            "stream_mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=135&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Emotional%20Draft.mp3",
+            "size": 11216864,
+            "mbid": "ab598f5a-4cbb-4ce0-a3ac-9de17026f528",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
+            "has_art": true,
+            "flag": false,
+            "rating": 5,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
+            "catalog": "4",
+            "composer": null,
+            "channels": 2,
+            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/tdrlp02-14-comfort_fit-emotional_draft\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: WFMU\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
+            "license": null,
+            "publisher": "Tokyo Dawn Records",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1626920259,
             "skipcount": 0
         },
         {
@@ -120,7 +201,7 @@
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Carn\u00fan\/Malkuth (Demo1996)\/04TheInfernalSerpent.ogg",
             "genre": [],
             "mood": [],
-            "playlisttrack": 2,
+            "playlisttrack": 3,
             "time": 404,
             "year": 1996,
             "format": "ogg",
@@ -160,131 +241,54 @@
             "skipcount": 0
         },
         {
-            "id": "83",
-            "title": "Sensorisk Deprivation",
-            "name": "Sensorisk Deprivation",
+            "id": "91",
+            "title": "Home Capsules",
+            "name": "Home Capsules",
             "artist": {
-                "id": "13",
-                "name": "IOK-1",
+                "id": "14",
+                "name": "Nofi\/found.",
                 "prefix": "",
-                "basename": "IOK-1"
+                "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "13",
-                    "name": "IOK-1",
+                    "id": "14",
+                    "name": "Nofi\/found.",
                     "prefix": "",
-                    "basename": "IOK-1"
+                    "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "7",
-                "name": "Sensorisk Deprivation",
+                "id": "8",
+                "name": "Nofi Devices",
                 "prefix": null,
-                "basename": "Sensorisk Deprivation"
+                "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "13",
-                "name": "IOK-1",
+                "id": "14",
+                "name": "Nofi\/found.",
                 "prefix": "",
-                "basename": "IOK-1"
+                "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
             "bpm": null,
-            "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/01_-_IOK-1_-_Sensorisk_Deprivation.flac",
+            "track": 9,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/09_Home_Capsules.mp3",
             "genre": [
                 {
-                    "id": "4",
-                    "name": "Dark Ambient"
-                }
-            ],
-            "mood": [],
-            "playlisttrack": 3,
-            "time": 818,
-            "year": 2011,
-            "format": "flac",
-            "stream_format": "mp3",
-            "bitrate": 385823,
-            "stream_bitrate": 32000,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=83&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Sensorisk%20Deprivation.mp3",
-            "size": 39473388,
-            "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
-            "has_art": true,
-            "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "playcount": 13,
-            "last_played": "2021-02-24T05:31:26+00:00",
-            "catalog": "1",
-            "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": 1.11,
-            "replaygain_track_peak": 0.977,
-            "r128_album_gain": null,
-            "r128_track_gain": null,
-            "addition_time": 1675665915,
-            "update_time": 1623923145,
-            "skipcount": 5
-        },
-        {
-            "id": "76",
-            "title": "inominavel p04",
-            "name": "inominavel p04",
-            "artist": {
-                "id": "11",
-                "name": "structura",
-                "prefix": "",
-                "basename": "structura"
-            },
-            "artists": [
+                    "id": "5",
+                    "name": "Electronica"
+                },
                 {
-                    "id": "11",
-                    "name": "structura",
-                    "prefix": "",
-                    "basename": "structura"
-                }
-            ],
-            "album": {
-                "id": "18",
-                "name": "Inominavel (live.v.01)",
-                "prefix": null,
-                "basename": "Inominavel (live.v.01)"
-            },
-            "albumartist": {
-                "id": "11",
-                "name": "structura",
-                "prefix": "",
-                "basename": "structura"
-            },
-            "disk": 1,
-            "disksubtitle": null,
-            "bpm": null,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/04_structura_-_inominavel_p04.mp3",
-            "genre": [
-                {
-                    "id": "3",
-                    "name": "Noise"
+                    "id": "6",
+                    "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 4,
-            "time": 317,
-            "year": 2007,
+            "time": 294,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
@@ -293,32 +297,32 @@
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=76&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p04.mp3",
-            "size": 7629821,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=91&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Home%20Capsules.mp3",
+            "size": 7076428,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": 3,
-            "averagerating": 3,
-            "playcount": 1,
-            "last_played": "2021-02-23T04:36:54+00:00",
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "last_played": null,
             "catalog": "1",
-            "composer": null,
+            "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "http:\/\/enoughrecords.scene.org",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": 0,
-            "replaygain_track_peak": 0,
+            "replaygain_track_gain": -2.97,
+            "replaygain_track_peak": 1,
             "r128_album_gain": null,
             "r128_track_gain": null,
             "addition_time": 1675665915,
-            "update_time": 1626835895,
+            "update_time": 1617162550,
             "skipcount": 0
         }
     ]

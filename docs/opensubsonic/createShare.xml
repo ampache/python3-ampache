@@ -1,16 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
   <shares>
-    <share id="sh-59" url="https://music.com.au/share.php?id=59&amp;secret=vMEE0lNL" description="" username="user" created="2026-12-21T07:39:57+00:00" visitCount="0">
-      <entry id="so-93" parent="al-8" title="Scribnus 3" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="641" bitRate="192" playCount="4" played="2021-08-02T23:55:23Z" track="3" genre="Electronica,Dance" size="15400002" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/03_Scribnus_3.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
-        <genres name="Electronica"/>
-        <genres name="Dance"/>
-        <artists id="ar-14" name="Nofi/found."/>
-        <albumArtists id="ar-14" name="Nofi/found."/>
-        <contributors role="composer">
-          <artist id="" name="Jeffrey Melton"/>
-        </contributors>
-        <replayGain trackGain="1.53" trackPeak="0.989"/>
+    <share id="sh-59" url="https://music.com.au/share.php?id=59&amp;secret=uIz6BIkq" description="" username="user" created="2026-12-21T08:03:28+00:00" visitCount="0">
+      <entry id="so-78" parent="al-18" title="inominavel p01" isDir="false" isVideo="false" type="music" albumId="al-18" album="Inominavel (live.v.01)" artistId="ar-11" artist="structura" coverArt="al-18" duration="84" bitRate="192" userRating="5" playCount="1" played="2025-07-01T04:09:20Z" track="1" year="2007" genre="Noise" size="2036632" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Structura/Inominavel (live.v.01)/01_structura_-_inominavel_p01.mp3" displayArtist="structura" displayAlbumArtist="structura" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2">
+        <genres name="Noise"/>
+        <artists id="ar-11" name="structura"/>
+        <albumArtists id="ar-11" name="structura"/>
+        <replayGain trackGain="0" trackPeak="0"/>
       </entry>
     </share>
   </shares>

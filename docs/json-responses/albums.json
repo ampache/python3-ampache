@@ -1,52 +1,57 @@
 {
     "total_count": 1,
-    "md5": "c8bde69a9f79ca24059e3807f9a3bcf8",
+    "md5": "bad9df8a7c3fa92d28999d03f4ccb29e",
     "album": [
         {
-            "id": "10",
-            "name": "CARN\u00daN - MALKUTH (Demo 1996)",
+            "id": "18",
+            "name": "Inominavel (live.v.01)",
             "prefix": null,
-            "basename": "CARN\u00daN - MALKUTH (Demo 1996)",
+            "basename": "Inominavel (live.v.01)",
             "artist": {
-                "id": "16",
-                "name": "CARN\u00daN",
+                "id": "11",
+                "name": "structura",
                 "prefix": "",
-                "basename": "CARN\u00daN"
+                "basename": "structura"
             },
             "artists": [
                 {
-                    "id": "16",
-                    "name": "CARN\u00daN",
+                    "id": "11",
+                    "name": "structura",
                     "prefix": "",
-                    "basename": "CARN\u00daN"
+                    "basename": "structura"
                 }
             ],
             "songartists": [
                 {
-                    "id": "16",
-                    "name": "CARN\u00daN",
+                    "id": "11",
+                    "name": "structura",
                     "prefix": "",
-                    "basename": "CARN\u00daN"
+                    "basename": "structura"
                 }
             ],
-            "time": 3873,
-            "year": 1996,
+            "time": 1339,
+            "year": 2007,
             "tracks": [],
-            "songcount": 9,
+            "songcount": 6,
             "diskcount": 1,
             "type": null,
-            "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=10&object_type=album&id=63&name=art.jpg",
+            "genre": [
+                {
+                    "id": "3",
+                    "name": "Noise"
+                }
+            ],
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
-            "averagerating": null,
+            "rating": 4,
+            "averagerating": 3.67,
             "mbid": null,
             "mbid_group": null,
             "catalog": "1",
             "addition_time": 1675665915,
-            "last_played": "2025-07-01T04:23:04+00:00",
-            "playcount": 6,
+            "last_played": "2025-07-01T04:10:02+00:00",
+            "playcount": 3,
             "skipcount": 0,
             "original_year": 0,
             "release_status": null,

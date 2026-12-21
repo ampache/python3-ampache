@@ -12,64 +12,73 @@
                     "url": "https://music.com.au/share.php?id=58&secret=GJ7EzBPT",
                     "description": "",
                     "username": "user",
-                    "created": "2026-12-21T07:39:45+00:00",
+                    "created": "2026-12-21T08:03:15+00:00",
                     "visitCount": 0,
                     "entry": [
                         {
-                            "id": "so-56",
-                            "parent": "al-2",
-                            "title": "Black&BlueSmoke",
+                            "id": "so-86",
+                            "parent": "al-8",
+                            "title": "Caloonashine",
                             "isDir": false,
                             "isVideo": false,
                             "type": "music",
-                            "albumId": "al-2",
-                            "album": "Colorsmoke EP",
-                            "artistId": "ar-2",
-                            "artist": "Synthetic",
-                            "coverArt": "al-2",
-                            "duration": 500,
-                            "bitRate": 64,
+                            "albumId": "al-8",
+                            "album": "Nofi Devices",
+                            "artistId": "ar-14",
+                            "artist": "Nofi/found.",
+                            "coverArt": "al-8",
+                            "duration": 330,
+                            "bitRate": 192,
                             "userRating": 5,
-                            "playCount": 2,
-                            "played": "2025-07-01T04:23:46Z",
-                            "created": "2021-02-23T04:24:48Z",
-                            "track": 1,
-                            "year": 2007,
-                            "genre": "Electronic",
+                            "playCount": 1,
+                            "played": "2025-07-01T03:58:45Z",
+                            "created": "2021-02-23T04:24:51Z",
+                            "track": 5,
+                            "genre": "Electronica,Dance",
                             "genres": [
                                 {
-                                    "name": "Electronic"
+                                    "name": "Electronica"
+                                },
+                                {
+                                    "name": "Dance"
                                 }
                             ],
-                            "size": 4010069,
+                            "size": 7929692,
                             "discNumber": 1,
                             "suffix": "mp3",
                             "contentType": "audio/mpeg",
-                            "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/01-Synthetic_-_BlackBlueSmokeDM20k22kh_64kb.mp3",
+                            "path": "/media/music/Nofi_found/Nofi Devices LP/05_Caloonashine.mp3",
                             "artists": [
                                 {
-                                    "id": "ar-2",
-                                    "name": "Synthetic"
+                                    "id": "ar-14",
+                                    "name": "Nofi/found."
                                 }
                             ],
                             "albumArtists": [
                                 {
-                                    "id": "ar-2",
-                                    "name": "Synthetic"
+                                    "id": "ar-14",
+                                    "name": "Nofi/found."
                                 }
                             ],
-                            "displayArtist": "Synthetic",
-                            "displayAlbumArtist": "Synthetic",
+                            "displayArtist": "Nofi/found.",
+                            "displayAlbumArtist": "Nofi/found.",
+                            "displayComposer": "Jeffrey Melton",
+                            "contributors": [
+                                {
+                                    "role": "composer",
+                                    "artist": {
+                                        "id": "",
+                                        "name": "Jeffrey Melton"
+                                    }
+                                }
+                            ],
                             "musicBrainzId": "",
                             "mediaType": "song",
-                            "samplingRate": 22050,
+                            "samplingRate": 44100,
                             "channelCount": 2,
-                            "moods": [
-                                "Energetic"
-                            ],
                             "replayGain": {
-                                "trackGain": -5.11,
-                                "trackPeak": 1
+                                "trackGain": -0.35,
+                                "trackPeak": 0.955
                             }
                         }
                     ]

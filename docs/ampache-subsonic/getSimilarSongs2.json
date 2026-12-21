@@ -1,10 +1,7 @@
 {
     "subsonic-response": {
-        "status": "failed",
+        "status": "ok",
         "version": "1.16.1",
-        "error": {
-            "code": 30,
-            "message": "Incompatible Subsonic REST protocol version. Server must upgrade."
-        }
+        "similarSongs2": {}
     }
 }

@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <error errorCode="4704">
-    <errorAction><![CDATA[catalog_folder]]></errorAction>
-    <errorType><![CDATA[folder]]></errorType>
-    <errorMessage><![CDATA[Not Found: /media/music/Nofi_found/Nofi Devices LP]]></errorMessage>
-  </error>
+  <success code="1">
+    <message><![CDATA[successfully started: clean for /media/music/Nofi_found/Nofi Devices LP]]></message>
+  </success>
 </root>

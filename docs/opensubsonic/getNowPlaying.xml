@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
   <nowPlaying>
-    <entry id="so-56" parent="al-2" title="Black&amp;BlueSmoke" isDir="false" isVideo="false" type="music" albumId="al-2" album="Colorsmoke EP" artistId="ar-2" artist="Synthetic" coverArt="al-2" duration="500" bitRate="64" userRating="5" playCount="2" played="2025-07-01T04:23:46Z" track="1" year="2007" genre="Electronic" size="4010069" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007(1)/01-Synthetic_-_BlackBlueSmokeDM20k22kh_64kb.mp3" displayArtist="Synthetic" displayAlbumArtist="Synthetic" musicBrainzId="" mediaType="song" samplingRate="22050" channelCount="2" username="user" minutesAgo="0" playerId="0" playerName="">
-      <genres name="Electronic"/>
-      <artists id="ar-2" name="Synthetic"/>
-      <albumArtists id="ar-2" name="Synthetic"/>
-      <moods>Energetic</moods>
-      <replayGain trackGain="-5.11" trackPeak="1"/>
+    <entry id="so-86" parent="al-8" title="Caloonashine" isDir="false" isVideo="false" type="music" albumId="al-8" album="Nofi Devices" artistId="ar-14" artist="Nofi/found." coverArt="al-8" duration="330" bitRate="192" userRating="5" playCount="2" played="2026-12-21T08:03:17Z" track="5" genre="Electronica,Dance" size="7929692" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/music/Nofi_found/Nofi Devices LP/05_Caloonashine.mp3" displayArtist="Nofi/found." displayAlbumArtist="Nofi/found." displayComposer="Jeffrey Melton" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2" username="user" minutesAgo="0" playerId="0" playerName="">
+      <genres name="Electronica"/>
+      <genres name="Dance"/>
+      <artists id="ar-14" name="Nofi/found."/>
+      <albumArtists id="ar-14" name="Nofi/found."/>
+      <contributors role="composer">
+        <artist id="" name="Jeffrey Melton"/>
+      </contributors>
+      <replayGain trackGain="-0.35" trackPeak="0.955"/>
     </entry>
   </nowPlaying>
 </subsonic-response>

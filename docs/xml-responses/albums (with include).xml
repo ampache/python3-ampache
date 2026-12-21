@@ -1,124 +1,130 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
   <total_count>1</total_count>
-  <md5>c8bde69a9f79ca24059e3807f9a3bcf8</md5>
-  <album id="10">
-    <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
+  <md5>bad9df8a7c3fa92d28999d03f4ccb29e</md5>
+  <album id="18">
+    <name><![CDATA[Inominavel (live.v.01)]]></name>
     <prefix><![CDATA[]]></prefix>
-    <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-    <artist id="16">
-      <name><![CDATA[CARNÚN]]></name>
+    <basename><![CDATA[Inominavel (live.v.01)]]></basename>
+    <artist id="11">
+      <name><![CDATA[structura]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[CARNÚN]]></basename>
+      <basename><![CDATA[structura]]></basename>
     </artist>
-    <songartist id="16">
-      <name><![CDATA[CARNÚN]]></name>
+    <songartist id="11">
+      <name><![CDATA[structura]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[CARNÚN]]></basename>
+      <basename><![CDATA[structura]]></basename>
     </songartist>
-    <time>3873</time>
-    <year>1996</year>
+    <time>1339</time>
+    <year>2007</year>
     <tracks>
-      <song id="106">
-        <name><![CDATA[Malkuth - Intro]]></name>
-        <title><![CDATA[Malkuth - Intro]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+      <song id="78">
+        <name><![CDATA[inominavel p01]]></name>
+        <title><![CDATA[inominavel p01]]></title>
+        <artist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
+        <album id="18">
+          <name><![CDATA[Inominavel (live.v.01)]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
+          <basename><![CDATA[Inominavel (live.v.01)]]></basename>
         </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+        <albumartist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
         <bpm/>
         <track>1</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/01Intro.ogg]]></filename>
+        <genre id="3">
+          <name><![CDATA[Noise]]></name>
+        </genre>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Structura/Inominavel (live.v.01)/01_structura_-_inominavel_p01.mp3]]></filename>
         <playlisttrack>1</playlisttrack>
-        <time>91</time>
-        <year>1996</year>
-        <format>ogg</format>
+        <time>84</time>
+        <year>2007</year>
+        <format>mp3</format>
         <stream_format>mp3</stream_format>
-        <bitrate>80962</bitrate>
+        <bitrate>192000</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=106&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20Malkuth%20-%20Intro.mp3]]></url>
-        <size>930226</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=78&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p01.mp3]]></url>
+        <size>2036632</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
-        <rating/>
+        <rating>5</rating>
         <averagerating/>
         <playcount>1</playcount>
-        <last_played><![CDATA[2021-02-24T05:43:54+00:00]]></last_played>
+        <last_played><![CDATA[2025-07-01T04:09:20+00:00]]></last_played>
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
+        <comment><![CDATA[http://enoughrecords.scene.org]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>1.98</replaygain_track_gain>
-        <replaygain_track_peak>0.861</replaygain_track_peak>
+        <replaygain_track_gain>0</replaygain_track_gain>
+        <replaygain_track_peak>0</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
         <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
+        <update_time>1626835895</update_time>
         <skipcount>0</skipcount>
       </song>
-      <song id="100">
-        <name><![CDATA[The Prophecies Of The Horned One]]></name>
-        <title><![CDATA[The Prophecies Of The Horned One]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+      <song id="77">
+        <name><![CDATA[inominavel p02]]></name>
+        <title><![CDATA[inominavel p02]]></title>
+        <artist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
+        <album id="18">
+          <name><![CDATA[Inominavel (live.v.01)]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
+          <basename><![CDATA[Inominavel (live.v.01)]]></basename>
         </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+        <albumartist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
         <bpm/>
         <track>2</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/02ThePropheciesOfTheHornedOne.ogg]]></filename>
+        <genre id="3">
+          <name><![CDATA[Noise]]></name>
+        </genre>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Structura/Inominavel (live.v.01)/02_structura_-_inominavel_p02.mp3]]></filename>
         <playlisttrack>2</playlisttrack>
-        <time>378</time>
-        <year>1996</year>
-        <format>ogg</format>
+        <time>237</time>
+        <year>2007</year>
+        <format>mp3</format>
         <stream_format>mp3</stream_format>
-        <bitrate>89965</bitrate>
+        <bitrate>192000</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=100&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Prophecies%20Of%20The%20Horned%20One.mp3]]></url>
-        <size>4265791</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=77&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p02.mp3]]></url>
+        <size>5723290</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating/>
@@ -128,59 +134,62 @@
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
+        <comment><![CDATA[http://enoughrecords.scene.org]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>-10.51</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
+        <replaygain_track_gain>0</replaygain_track_gain>
+        <replaygain_track_peak>0</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
         <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
+        <update_time>1626835895</update_time>
         <skipcount>0</skipcount>
       </song>
-      <song id="98">
-        <name><![CDATA[In The Seven Woods]]></name>
-        <title><![CDATA[In The Seven Woods]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+      <song id="74">
+        <name><![CDATA[inominavel p03]]></name>
+        <title><![CDATA[inominavel p03]]></title>
+        <artist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
+        <album id="18">
+          <name><![CDATA[Inominavel (live.v.01)]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
+          <basename><![CDATA[Inominavel (live.v.01)]]></basename>
         </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+        <albumartist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
         <bpm/>
         <track>3</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/03InTheSevenWoods.ogg]]></filename>
+        <genre id="3">
+          <name><![CDATA[Noise]]></name>
+        </genre>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Structura/Inominavel (live.v.01)/03_structura_-_inominavel_p03.mp3]]></filename>
         <playlisttrack>3</playlisttrack>
-        <time>420</time>
-        <year>1996</year>
-        <format>ogg</format>
+        <time>143</time>
+        <year>2007</year>
+        <format>mp3</format>
         <stream_format>mp3</stream_format>
-        <bitrate>84423</bitrate>
+        <bitrate>192000</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=98&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods.mp3]]></url>
-        <size>4444403</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=74&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p03.mp3]]></url>
+        <size>3449255</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating/>
@@ -190,121 +199,127 @@
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
+        <comment><![CDATA[http://enoughrecords.scene.org]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>-9.7</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
+        <replaygain_track_gain>0</replaygain_track_gain>
+        <replaygain_track_peak>0</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
         <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
+        <update_time>1626835895</update_time>
         <skipcount>0</skipcount>
       </song>
-      <song id="104">
-        <name><![CDATA[The Infernal Serpent]]></name>
-        <title><![CDATA[The Infernal Serpent]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+      <song id="76">
+        <name><![CDATA[inominavel p04]]></name>
+        <title><![CDATA[inominavel p04]]></title>
+        <artist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
+        <album id="18">
+          <name><![CDATA[Inominavel (live.v.01)]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
+          <basename><![CDATA[Inominavel (live.v.01)]]></basename>
         </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+        <albumartist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
         <bpm/>
         <track>4</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/04TheInfernalSerpent.ogg]]></filename>
+        <genre id="3">
+          <name><![CDATA[Noise]]></name>
+        </genre>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Structura/Inominavel (live.v.01)/04_structura_-_inominavel_p04.mp3]]></filename>
         <playlisttrack>4</playlisttrack>
-        <time>404</time>
-        <year>1996</year>
-        <format>ogg</format>
+        <time>317</time>
+        <year>2007</year>
+        <format>mp3</format>
         <stream_format>mp3</stream_format>
-        <bitrate>100053</bitrate>
+        <bitrate>192000</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=104&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Infernal%20Serpent.mp3]]></url>
-        <size>5066698</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=76&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p04.mp3]]></url>
+        <size>7629821</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
-        <rating>5</rating>
-        <averagerating>4.5</averagerating>
+        <rating>3</rating>
+        <averagerating>3</averagerating>
         <playcount>1</playcount>
-        <last_played><![CDATA[2025-07-01T03:19:18+00:00]]></last_played>
+        <last_played><![CDATA[2021-02-23T04:36:54+00:00]]></last_played>
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
+        <comment><![CDATA[http://enoughrecords.scene.org]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>-11.26</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
+        <replaygain_track_gain>0</replaygain_track_gain>
+        <replaygain_track_peak>0</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
         <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
+        <update_time>1626835895</update_time>
         <skipcount>0</skipcount>
       </song>
-      <song id="102">
-        <name><![CDATA[Moremque Sinistrum Sacrorum]]></name>
-        <title><![CDATA[Moremque Sinistrum Sacrorum]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+      <song id="73">
+        <name><![CDATA[inominavel p05]]></name>
+        <title><![CDATA[inominavel p05]]></title>
+        <artist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
+        <album id="18">
+          <name><![CDATA[Inominavel (live.v.01)]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
+          <basename><![CDATA[Inominavel (live.v.01)]]></basename>
         </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+        <albumartist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
         <bpm/>
         <track>5</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/05MoremqueSinistrumSacrorum.ogg]]></filename>
+        <genre id="3">
+          <name><![CDATA[Noise]]></name>
+        </genre>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Structura/Inominavel (live.v.01)/05_structura_-_inominavel_p05.mp3]]></filename>
         <playlisttrack>5</playlisttrack>
-        <time>164</time>
-        <year>1996</year>
-        <format>ogg</format>
+        <time>310</time>
+        <year>2007</year>
+        <format>mp3</format>
         <stream_format>mp3</stream_format>
-        <bitrate>106647</bitrate>
+        <bitrate>192000</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=102&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20Moremque%20Sinistrum%20Sacrorum.mp3]]></url>
-        <size>2202971</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=73&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p05.mp3]]></url>
+        <size>7463970</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating/>
@@ -314,284 +329,104 @@
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
+        <comment><![CDATA[http://enoughrecords.scene.org]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>-7.48</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
+        <replaygain_track_gain>0</replaygain_track_gain>
+        <replaygain_track_peak>0</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
         <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
+        <update_time>1626835895</update_time>
         <skipcount>0</skipcount>
       </song>
-      <song id="99">
-        <name><![CDATA[The Prophecies Of The Horned One (Instrumental Re-Recording)]]></name>
-        <title><![CDATA[The Prophecies Of The Horned One (Instrumental Re-Recording)]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+      <song id="75">
+        <name><![CDATA[T - live]]></name>
+        <title><![CDATA[T - live]]></title>
+        <artist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
+        <album id="18">
+          <name><![CDATA[Inominavel (live.v.01)]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
+          <basename><![CDATA[Inominavel (live.v.01)]]></basename>
         </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
+        <albumartist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </albumartist>
         <disk><![CDATA[1]]></disk>
         <disksubtitle><![CDATA[]]></disksubtitle>
         <bpm/>
         <track>6</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/06ThePropheciesOfTheHornedOne_InstrumentalReRecording.ogg]]></filename>
+        <genre id="3">
+          <name><![CDATA[Noise]]></name>
+        </genre>
+        <filename><![CDATA[/mnt/files-music/ampache-test/music/Structura/Inominavel (live.v.01)/06_structura_-_t_live.mp3]]></filename>
         <playlisttrack>6</playlisttrack>
-        <time>427</time>
-        <year>1996</year>
-        <format>ogg</format>
+        <time>248</time>
+        <year>2007</year>
+        <format>mp3</format>
         <stream_format>mp3</stream_format>
-        <bitrate>143788</bitrate>
+        <bitrate>192000</bitrate>
         <stream_bitrate>32000</stream_bitrate>
         <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
+        <mode><![CDATA[cbr]]></mode>
+        <mime><![CDATA[audio/mpeg]]></mime>
         <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=99&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Prophecies%20Of%20The%20Horned%20One%20-Instrumental%20Re-Recording-.mp3]]></url>
-        <size>7696008</size>
+        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=75&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20T%20-%20live.mp3]]></url>
+        <size>5986451</size>
         <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
         <rating>5</rating>
-        <averagerating/>
-        <playcount>2</playcount>
-        <last_played><![CDATA[2025-07-01T04:23:04+00:00]]></last_played>
-        <catalog>1</catalog>
-        <composer><![CDATA[]]></composer>
-        <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
-        <license><![CDATA[]]></license>
-        <publisher><![CDATA[archive.org]]></publisher>
-        <language/>
-        <lyrics><![CDATA[]]></lyrics>
-        <replaygain_album_gain/>
-        <replaygain_album_peak/>
-        <replaygain_track_gain>-12.66</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
-        <r128_album_gain/>
-        <r128_track_gain/>
-        <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
-        <skipcount>0</skipcount>
-      </song>
-      <song id="103">
-        <name><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></name>
-        <title><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
-        </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-        </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
-        </albumartist>
-        <disk><![CDATA[1]]></disk>
-        <disksubtitle><![CDATA[]]></disksubtitle>
-        <bpm/>
-        <track>7</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/07InTheSevenWoods_InstrumentalReRecording.ogg]]></filename>
-        <playlisttrack>7</playlisttrack>
-        <time>452</time>
-        <year>1996</year>
-        <format>ogg</format>
-        <stream_format>mp3</stream_format>
-        <bitrate>138338</bitrate>
-        <stream_bitrate>32000</stream_bitrate>
-        <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
-        <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=103&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods%20-Instrumental%20Re-Recording-.mp3]]></url>
-        <size>7826238</size>
-        <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
-        <has_art>1</has_art>
-        <flag>0</flag>
-        <rating/>
-        <averagerating/>
-        <playcount>0</playcount>
-        <last_played><![CDATA[]]></last_played>
-        <catalog>1</catalog>
-        <composer><![CDATA[]]></composer>
-        <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
-        <license><![CDATA[]]></license>
-        <publisher><![CDATA[archive.org]]></publisher>
-        <language/>
-        <lyrics><![CDATA[]]></lyrics>
-        <replaygain_album_gain/>
-        <replaygain_album_peak/>
-        <replaygain_track_gain>-12.21</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
-        <r128_album_gain/>
-        <r128_track_gain/>
-        <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
-        <skipcount>0</skipcount>
-      </song>
-      <song id="105">
-        <name><![CDATA[The Infernal Serpent (Instrumental Re-Recording)]]></name>
-        <title><![CDATA[The Infernal Serpent (Instrumental Re-Recording)]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
-        </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-        </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
-        </albumartist>
-        <disk><![CDATA[1]]></disk>
-        <disksubtitle><![CDATA[]]></disksubtitle>
-        <bpm/>
-        <track>8</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/08TheInfernalSerpent_InstrumentalReRecording.ogg]]></filename>
-        <playlisttrack>8</playlisttrack>
-        <time>557</time>
-        <year>1996</year>
-        <format>ogg</format>
-        <stream_format>mp3</stream_format>
-        <bitrate>139453</bitrate>
-        <stream_bitrate>32000</stream_bitrate>
-        <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
-        <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=105&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20The%20Infernal%20Serpent%20-Instrumental%20Re-Recording-.mp3]]></url>
-        <size>9722091</size>
-        <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
-        <has_art>1</has_art>
-        <flag>0</flag>
-        <rating/>
-        <averagerating/>
-        <playcount>0</playcount>
-        <last_played><![CDATA[]]></last_played>
-        <catalog>1</catalog>
-        <composer><![CDATA[]]></composer>
-        <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
-        <license><![CDATA[]]></license>
-        <publisher><![CDATA[archive.org]]></publisher>
-        <language/>
-        <lyrics><![CDATA[]]></lyrics>
-        <replaygain_album_gain/>
-        <replaygain_album_peak/>
-        <replaygain_track_gain>-12.24</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
-        <r128_album_gain/>
-        <r128_track_gain/>
-        <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
-        <skipcount>0</skipcount>
-      </song>
-      <song id="101">
-        <name><![CDATA[Rehearsal Tape (1996)]]></name>
-        <title><![CDATA[Rehearsal Tape (1996)]]></title>
-        <artist id="16">
-          <name><![CDATA[CARNÚN]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
-        </artist>
-        <album id="10">
-          <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
-        </album>
-        <albumartist id="16">
-          <name><![CDATA[CARNÚN]]></name>
-          <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[CARNÚN]]></basename>
-        </albumartist>
-        <disk><![CDATA[1]]></disk>
-        <disksubtitle><![CDATA[]]></disksubtitle>
-        <bpm/>
-        <track>9</track>
-        <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/09RehearsalTape1996.ogg]]></filename>
-        <playlisttrack>9</playlisttrack>
-        <time>980</time>
-        <year>1996</year>
-        <format>ogg</format>
-        <stream_format>mp3</stream_format>
-        <bitrate>66912</bitrate>
-        <stream_bitrate>32000</stream_bitrate>
-        <rate>44100</rate>
-        <mode><![CDATA[vbr]]></mode>
-        <mime><![CDATA[application/ogg]]></mime>
-        <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
-        <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=101&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20Rehearsal%20Tape%20-1996-.mp3]]></url>
-        <size>8219821</size>
-        <mbid><![CDATA[]]></mbid>
-        <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
-        <has_art>1</has_art>
-        <flag>0</flag>
-        <rating>5</rating>
-        <averagerating/>
+        <averagerating>3</averagerating>
         <playcount>1</playcount>
-        <last_played><![CDATA[2025-07-01T04:04:05+00:00]]></last_played>
+        <last_played><![CDATA[2025-07-01T04:10:02+00:00]]></last_played>
         <catalog>1</catalog>
         <composer><![CDATA[]]></composer>
         <channels>2</channels>
-        <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
+        <comment><![CDATA[http://enoughrecords.scene.org]]></comment>
         <license><![CDATA[]]></license>
         <publisher><![CDATA[archive.org]]></publisher>
         <language/>
         <lyrics><![CDATA[]]></lyrics>
         <replaygain_album_gain/>
         <replaygain_album_peak/>
-        <replaygain_track_gain>-9.56</replaygain_track_gain>
-        <replaygain_track_peak>1</replaygain_track_peak>
+        <replaygain_track_gain>0</replaygain_track_gain>
+        <replaygain_track_peak>0</replaygain_track_peak>
         <r128_album_gain/>
         <r128_track_gain/>
         <addition_time>1675665915</addition_time>
-        <update_time>1623923145</update_time>
+        <update_time>1626835896</update_time>
         <skipcount>0</skipcount>
       </song>
     </tracks>
-    <songcount>9</songcount>
+    <songcount>6</songcount>
     <diskcount>1</diskcount>
     <type/>
-    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
+    <genre id="3">
+      <name><![CDATA[Noise]]></name>
+    </genre>
+    <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
-    <rating/>
-    <averagerating/>
+    <rating>4</rating>
+    <averagerating>3.67</averagerating>
     <mbid><![CDATA[]]></mbid>
     <mbid_group><![CDATA[]]></mbid_group>
     <catalog>1</catalog>
     <addition_time>1675665915</addition_time>
-    <last_played>2025-07-01T04:23:04+00:00</last_played>
-    <playcount>6</playcount>
+    <last_played>2025-07-01T04:10:02+00:00</last_played>
+    <playcount>3</playcount>
     <skipcount>0</skipcount>
     <original_year>0</original_year>
     <release_status><![CDATA[]]></release_status>

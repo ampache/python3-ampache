@@ -1,14 +1,10 @@
 {
     "subsonic-response": {
-        "status": "failed",
+        "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
         "serverVersion": "8.6.0",
         "openSubsonic": true,
-        "error": {
-            "code": 30,
-            "message": "Incompatible Subsonic REST protocol version. Server must upgrade.",
-            "helpUrl": "https://ampache.org/api/subsonic"
-        }
+        "similarSongs": {}
     }
 }

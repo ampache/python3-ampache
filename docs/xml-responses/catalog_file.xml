@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <error errorCode="4704">
-    <errorAction><![CDATA[catalog_file]]></errorAction>
-    <errorType><![CDATA[file]]></errorType>
-    <errorMessage><![CDATA[Not Found: /media/music/Nofi_found/Nofi Devices LP/02_Spirus_Falls.mp3]]></errorMessage>
-  </error>
+  <success code="1">
+    <message><![CDATA[successfully started: clean for /media/music/Nofi_found/Nofi Devices LP/04_Beq_Ultra_Fat.mp3]]></message>
+  </success>
 </root>
