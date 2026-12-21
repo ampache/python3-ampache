@@ -1,24 +1,29 @@
 {
     "album": [
         {
-            "id": "9",
-            "name": "Creeping Lawler 2",
+            "id": "2",
+            "name": "Colorsmoke EP",
             "artist": {
-                "id": "15",
-                "name": "Warfare 3.0"
+                "id": "2",
+                "name": "Synthetic"
             },
-            "time": 592,
-            "year": 0,
+            "time": 4928,
+            "year": 2007,
             "tracks": [],
-            "songcount": 2,
+            "songcount": 14,
             "diskcount": 1,
             "type": null,
-            "genre": [],
-            "art": "https:\/\/music.com.au\/image.php?object_id=9&object_type=album&id=23&name=art.jpg",
-            "flag": 0,
-            "preciserating": 3,
-            "rating": 3,
-            "averagerating": null,
+            "genre": [
+                {
+                    "id": "1",
+                    "name": "Electronic"
+                }
+            ],
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
+            "flag": 1,
+            "preciserating": 5,
+            "rating": 5,
+            "averagerating": 3,
             "mbid": null
         }
     ]

@@ -1,39 +1,39 @@
 {
     "song": [
         {
-            "id": "114",
-            "title": "He is the Master of War",
-            "name": "He is the Master of War",
+            "id": "200",
+            "title": "ZZZ_DELETE_ME_TEST_SONG",
+            "name": "ZZZ_DELETE_ME_TEST_SONG",
             "artist": {
-                "id": "26",
-                "name": "Stress Builds Character"
+                "id": "2",
+                "name": "Synthetic"
             },
             "album": {
-                "id": "12",
-                "name": "Buried in Nausea"
+                "id": "2",
+                "name": "Colorsmoke EP"
             },
             "albumartist": {
                 "id": "",
-                "name": "Various Artists"
+                "name": "Synthetic"
             },
             "disk": 1,
-            "track": 2,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/02StressBuildsCharacter-HeIsTheMasterOfWar.m4a",
+            "track": 99,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/__ZZZ_DELETE_ME\/ZZZ_DELETE_ME_TEST_SONG.mp3",
             "genre": [],
             "playlisttrack": 1,
-            "time": 233,
-            "year": 2012,
-            "bitrate": 256245,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/mp4",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=114&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Stress%20Builds%20Character%20-%20He%20is%20the%20Master%20of%20War.mp3",
-            "size": 7535126,
+            "time": 180,
+            "year": 2007,
+            "bitrate": 64000,
+            "rate": 22050,
+            "mode": "cbr",
+            "mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=200&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Synthetic%20-%20ZZZ-DELETE-ME-TEST-SONG.mp3",
+            "size": 1000000,
             "mbid": null,
             "album_mbid": null,
-            "artist_mbid": null,
+            "artist_mbid": "1",
             "albumartist_mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=2&object_type=album&id=84&name=art.png",
             "flag": 0,
             "preciserating": null,
             "rating": null,
@@ -49,121 +49,8 @@
             "lyrics": null,
             "replaygain_album_gain": null,
             "replaygain_album_peak": null,
-            "replaygain_track_gain": -10.74,
-            "replaygain_track_peak": 1.035,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "113",
-            "title": "Representin",
-            "name": "Representin",
-            "artist": {
-                "id": "32",
-                "name": "Shorty Mac"
-            },
-            "album": {
-                "id": "12",
-                "name": "Buried in Nausea"
-            },
-            "albumartist": {
-                "id": "",
-                "name": "Various Artists"
-            },
-            "disk": 1,
-            "track": 4,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/04ShortyMac-Representin.mp3",
-            "genre": [],
-            "playlisttrack": 2,
-            "time": 234,
-            "year": 2012,
-            "bitrate": 123814,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=113&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Shorty%20Mac%20-%20Representin.mp3",
-            "size": 3628327,
-            "mbid": null,
-            "album_mbid": null,
-            "artist_mbid": null,
-            "albumartist_mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=12&object_type=album&id=66&name=art.jpg",
-            "flag": 0,
-            "preciserating": null,
-            "rating": null,
-            "averagerating": null,
-            "playcount": 0,
-            "catalog": 1,
-            "composer": null,
-            "channels": 2,
-            "comment": "http:\/\/archive.org\/details\/gt477BuriedInNausea",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": 1.91,
-            "replaygain_track_peak": 0.851,
-            "r128_album_gain": null,
-            "r128_track_gain": null
-        },
-        {
-            "id": "83",
-            "title": "Sensorisk Deprivation",
-            "name": "Sensorisk Deprivation",
-            "artist": {
-                "id": "13",
-                "name": "IOK-1"
-            },
-            "album": {
-                "id": "7",
-                "name": "Sensorisk Deprivation"
-            },
-            "albumartist": {
-                "id": "",
-                "name": "IOK-1"
-            },
-            "disk": 1,
-            "track": 1,
-            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/01_-_IOK-1_-_Sensorisk_Deprivation.flac",
-            "genre": [
-                {
-                    "id": "4",
-                    "name": "Dark Ambient"
-                }
-            ],
-            "playlisttrack": 3,
-            "time": 818,
-            "year": 2011,
-            "bitrate": 385823,
-            "rate": 44100,
-            "mode": "vbr",
-            "mime": "audio\/flac",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=83&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Sensorisk%20Deprivation.mp3",
-            "size": 39473388,
-            "mbid": null,
-            "album_mbid": null,
-            "artist_mbid": null,
-            "albumartist_mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
-            "flag": 0,
-            "preciserating": null,
-            "rating": null,
-            "averagerating": null,
-            "playcount": 13,
-            "catalog": 1,
-            "composer": null,
-            "channels": 2,
-            "comment": "DNA Production release\r\nCatalogue # DNA 119",
-            "license": null,
-            "publisher": "archive.org",
-            "language": null,
-            "lyrics": null,
-            "replaygain_album_gain": null,
-            "replaygain_album_peak": null,
-            "replaygain_track_gain": 1.11,
-            "replaygain_track_peak": 0.977,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
             "r128_album_gain": null,
             "r128_track_gain": null
         },
@@ -187,7 +74,7 @@
             "track": 1,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Various Artists\/Buried In Nausea\/01ManicNotion-IWannaWalkThroughTheFire.m4a",
             "genre": [],
-            "playlisttrack": 4,
+            "playlisttrack": 2,
             "time": 197,
             "year": 2012,
             "bitrate": 267320,
@@ -218,6 +105,124 @@
             "replaygain_album_peak": null,
             "replaygain_track_gain": -5.15,
             "replaygain_track_peak": 0.989,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "119",
+            "title": "Sorry",
+            "name": "Sorry",
+            "artist": {
+                "id": "36",
+                "name": "Comfort Fit"
+            },
+            "album": {
+                "id": "21",
+                "name": "Forget and Remember"
+            },
+            "albumartist": {
+                "id": "",
+                "name": "Comfort Fit"
+            },
+            "disk": 1,
+            "track": 3,
+            "filename": "\/mnt\/files-music\/ampache-test\/upload\/user\/Comfort Fit\/Forget And Remember\/3 - Sorry.mp3",
+            "genre": [
+                {
+                    "id": "8",
+                    "name": "Hip-Hop"
+                }
+            ],
+            "playlisttrack": 3,
+            "time": 200,
+            "year": 2005,
+            "bitrate": 239161,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/mpeg",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=119&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Comfort%20Fit%20-%20Sorry.mp3",
+            "size": 6018213,
+            "mbid": "261964a4-8062-426d-b88e-82c0097ca98c",
+            "album_mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
+            "artist_mbid": "e6e2b787-0b4c-4267-8161-310399b101a5",
+            "albumartist_mbid": "6e1d48f7-717c-416e-af35-5d2454a13af2",
+            "art": "https:\/\/music.com.au\/image.php?object_id=21&object_type=album&id=334&name=art.jpg",
+            "flag": 0,
+            "preciserating": null,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "catalog": 4,
+            "composer": null,
+            "channels": 2,
+            "comment": "URL: http:\/\/freemusicarchive.org\/music\/Comfort_Fit\/Forget_And_Remember\/03_Sorry\r\nComments: http:\/\/freemusicarchive.org\/\r\nCurator: Creative Commons\r\nCopyright: Attribution-Noncommercial-No Derivative Works 3.0 Germany: http:\/\/creativecommons.org\/licenses\/by-nc-nd\/3.0\/de\/",
+            "license": null,
+            "publisher": "Tokyo Dawn Records",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": null,
+            "replaygain_track_peak": null,
+            "r128_album_gain": null,
+            "r128_track_gain": null
+        },
+        {
+            "id": "81",
+            "title": "Galenskap",
+            "name": "Galenskap",
+            "artist": {
+                "id": "13",
+                "name": "IOK-1"
+            },
+            "album": {
+                "id": "7",
+                "name": "Sensorisk Deprivation"
+            },
+            "albumartist": {
+                "id": "",
+                "name": "IOK-1"
+            },
+            "disk": 1,
+            "track": 3,
+            "filename": "\/mnt\/files-music\/ampache-test\/music\/IOK-1\/Sensorisk Deprivation\/03_-_IOK-1_-_Galenskap.flac",
+            "genre": [
+                {
+                    "id": "4",
+                    "name": "Dark Ambient"
+                }
+            ],
+            "playlisttrack": 4,
+            "time": 998,
+            "year": 2011,
+            "bitrate": 389683,
+            "rate": 44100,
+            "mode": "vbr",
+            "mime": "audio\/flac",
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=81&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=IOK-1%20-%20Galenskap.mp3",
+            "size": 48633049,
+            "mbid": null,
+            "album_mbid": null,
+            "artist_mbid": null,
+            "albumartist_mbid": null,
+            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=3&name=art.jpg",
+            "flag": 0,
+            "preciserating": null,
+            "rating": null,
+            "averagerating": null,
+            "playcount": 0,
+            "catalog": 1,
+            "composer": null,
+            "channels": 2,
+            "comment": "DNA Production release\r\nCatalogue # DNA 119",
+            "license": null,
+            "publisher": "archive.org",
+            "language": null,
+            "lyrics": null,
+            "replaygain_album_gain": null,
+            "replaygain_album_peak": null,
+            "replaygain_track_gain": -5.33,
+            "replaygain_track_peak": 0.977,
             "r128_album_gain": null,
             "r128_track_gain": null
         }

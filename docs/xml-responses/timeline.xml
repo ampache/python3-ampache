@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <root>
-	<activity id="344">
-		<date>1797838709</date>
+	<activity id="345">
+		<date>1797840118</date>
 		<object_type><![CDATA[song]]></object_type>
-		<object_id>75</object_id>
+		<object_id>123</object_id>
+		<action><![CDATA[rating]]></action>
+		<user id="4">
+			<username><![CDATA[user]]></username>
+		</user>
+	</activity>
+	<activity id="344">
+		<date>1797840117</date>
+		<object_type><![CDATA[song]]></object_type>
+		<object_id>123</object_id>
 		<action><![CDATA[userflag]]></action>
 		<user id="4">
 			<username><![CDATA[user]]></username>
@@ -77,15 +86,6 @@
 		<object_type><![CDATA[song]]></object_type>
 		<object_id>99</object_id>
 		<action><![CDATA[rating]]></action>
-		<user id="4">
-			<username><![CDATA[user]]></username>
-		</user>
-	</activity>
-	<activity id="335">
-		<date>1751343795</date>
-		<object_type><![CDATA[song]]></object_type>
-		<object_id>99</object_id>
-		<action><![CDATA[userflag]]></action>
 		<user id="4">
 			<username><![CDATA[user]]></username>
 		</user>
