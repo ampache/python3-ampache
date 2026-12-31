@@ -1,13 +1,12 @@
 {
-    "collection": [
-        {
-            "id": "1",
-            "name": "collection_json",
-            "owner": "admin",
-            "type": "private",
-            "object_type": null,
-            "items": 0,
-            "has_art": false
-        }
-    ]
+    "id": "6",
+    "name": "collection_json",
+    "owner": "user",
+    "type": "private",
+    "object_type": null,
+    "items": 0,
+    "art": "https://music.com.au/images/blankalbum.png",
+    "has_art": false,
+    "creation_date": 1670202706,
+    "last_update": 1797840050
 }

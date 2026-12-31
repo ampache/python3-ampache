@@ -1,54 +1,63 @@
 {
     "total_count": 1,
-    "md5": "d63aca0b7e6237c7964320bd7fc95644",
+    "md5": "bad9df8a7c3fa92d28999d03f4ccb29e",
     "album": [
         {
-            "id": "7",
-            "name": "Colorsmoke EP",
+            "id": "18",
+            "name": "Inominavel (live.v.01)",
             "prefix": null,
-            "basename": "Colorsmoke EP",
+            "basename": "Inominavel (live.v.01)",
             "artist": {
-                "id": "16",
-                "name": "Synthetic",
+                "id": "11",
+                "name": "structura",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "structura"
             },
             "artists": [
                 {
-                    "id": "16",
-                    "name": "Synthetic",
+                    "id": "11",
+                    "name": "structura",
                     "prefix": "",
-                    "basename": "Synthetic"
+                    "basename": "structura"
                 }
             ],
             "songartists": [
                 {
-                    "id": "16",
-                    "name": "Synthetic",
+                    "id": "11",
+                    "name": "structura",
                     "prefix": "",
-                    "basename": "Synthetic"
+                    "basename": "structura"
                 }
             ],
-            "time": 1884,
+            "time": 1339,
             "year": 2007,
             "tracks": [],
-            "songcount": 5,
+            "songcount": 6,
             "diskcount": 1,
-            "type": "ep",
+            "type": null,
             "genre": [
                 {
-                    "id": "7",
-                    "name": "Electronic"
+                    "id": "3",
+                    "name": "Noise"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=7&name=art.png",
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "mbid": "bda5b701-4df8-4247-8554-3a062a14a8a1",
-            "mbid_group": "2e7a95d5-8229-4906-89d1-d5bda7ffa42f",
-            "catalog": "1"
+            "rating": 4,
+            "averagerating": 3.67,
+            "mbid": null,
+            "mbid_group": null,
+            "catalog": "1",
+            "addition_time": 1675665915,
+            "last_played": "2025-07-01T04:10:02+00:00",
+            "playcount": 3,
+            "skipcount": 0,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ]
 }

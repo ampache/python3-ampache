@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>3</total_count>
-  <md5>a753ba6d898e838fd79184e462fb7da5</md5>
+  <total_count>4</total_count>
+  <md5>cb61dcd710c8c36b59a19864389d6499</md5>
   <list id="1">
     <name><![CDATA[music]]></name>
     <prefix><![CDATA[]]></prefix>
@@ -11,6 +11,11 @@
     <name><![CDATA[podcast]]></name>
     <prefix><![CDATA[]]></prefix>
     <basename><![CDATA[podcast]]></basename>
+  </list>
+  <list id="4">
+    <name><![CDATA[upload]]></name>
+    <prefix><![CDATA[]]></prefix>
+    <basename><![CDATA[upload]]></basename>
   </list>
   <list id="2">
     <name><![CDATA[video]]></name>

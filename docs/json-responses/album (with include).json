@@ -1,17 +1,17 @@
 {
-    "id": "5",
+    "id": "8",
     "name": "Nofi Devices",
     "prefix": null,
     "basename": "Nofi Devices",
     "artist": {
-        "id": "5",
+        "id": "14",
         "name": "Nofi\/found.",
         "prefix": "",
         "basename": "Nofi\/found."
     },
     "artists": [
         {
-            "id": "5",
+            "id": "14",
             "name": "Nofi\/found.",
             "prefix": "",
             "basename": "Nofi\/found."
@@ -19,76 +19,76 @@
     ],
     "songartists": [
         {
-            "id": "5",
+            "id": "14",
             "name": "Nofi\/found.",
             "prefix": "",
             "basename": "Nofi\/found."
         }
     ],
     "time": 4423,
-    "year": 1999,
+    "year": 0,
     "tracks": [
         {
-            "id": "23",
+            "id": "90",
             "title": "Invo",
             "name": "Invo",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 72,
+            "bpm": null,
             "track": 1,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/01_Invo.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 1,
             "time": 47,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=23&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Invo.mp3",
-            "size": 1140687,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=90&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Invo.mp3",
+            "size": 1140815,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -98,7 +98,7 @@
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "1",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -108,79 +108,82 @@
             "replaygain_track_gain": -3.05,
             "replaygain_track_peak": 0.933,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162549,
+            "skipcount": 0
         },
         {
-            "id": "21",
+            "id": "95",
             "title": "Spirus Falls",
             "name": "Spirus Falls",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 59,
+            "bpm": null,
             "track": 2,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/02_Spirus_Falls.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 2,
             "time": 327,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=21&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Spirus%20Falls.mp3",
-            "size": 7875647,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=95&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Spirus%20Falls.mp3",
+            "size": 7875775,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 1,
+            "last_played": "2025-07-01T04:07:00+00:00",
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "2",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -190,79 +193,82 @@
             "replaygain_track_gain": -1.53,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162549,
+            "skipcount": 0
         },
         {
-            "id": "28",
+            "id": "93",
             "title": "Scribnus 3",
             "name": "Scribnus 3",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 119,
+            "bpm": null,
             "track": 3,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/03_Scribnus_3.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 3,
             "time": 641,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=28&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Scribnus%203.mp3",
-            "size": 15399874,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=93&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Scribnus%203.mp3",
+            "size": 15400002,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 4,
+            "last_played": "2021-08-02T23:55:23+00:00",
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "3",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -272,69 +278,72 @@
             "replaygain_track_gain": 1.53,
             "replaygain_track_peak": 0.989,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162549,
+            "skipcount": 1
         },
         {
-            "id": "26",
+            "id": "85",
             "title": "Beq Ultra Fat",
             "name": "Beq Ultra Fat",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 139,
+            "bpm": null,
             "track": 4,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/04_Beq_Ultra_Fat.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 4,
             "time": 413,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=26&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
-            "size": 9935768,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=85&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Beq%20Ultra%20Fat.mp3",
+            "size": 9935896,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -344,7 +353,7 @@
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "4",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -354,79 +363,82 @@
             "replaygain_track_gain": 0.94,
             "replaygain_track_peak": 0.989,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162549,
+            "skipcount": 0
         },
         {
-            "id": "30",
+            "id": "86",
             "title": "Caloonashine",
             "name": "Caloonashine",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 157,
+            "bpm": null,
             "track": 5,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/05_Caloonashine.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 5,
             "time": 330,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=30&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Caloonashine.mp3",
-            "size": 7929564,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=86&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Caloonashine.mp3",
+            "size": 7929692,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 1,
+            "last_played": "2025-07-01T03:58:45+00:00",
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "5",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -436,79 +448,82 @@
             "replaygain_track_gain": -0.35,
             "replaygain_track_peak": 0.955,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
-            "id": "20",
+            "id": "87",
             "title": "Wonders of Nando",
             "name": "Wonders of Nando",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 115,
+            "bpm": null,
             "track": 6,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/06_Wonders_of_Nando.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 6,
             "time": 319,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=20&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Wonders%20of%20Nando.mp3",
-            "size": 7673773,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=87&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Wonders%20of%20Nando.mp3",
+            "size": 7673901,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 2,
+            "last_played": "2025-07-01T03:39:40+00:00",
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "6",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -518,79 +533,82 @@
             "replaygain_track_gain": -1.44,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
-            "id": "24",
+            "id": "94",
             "title": "Strangers Query",
             "name": "Strangers Query",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 40,
+            "bpm": null,
             "track": 7,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/07_Strangers_Query.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 7,
             "time": 279,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=24&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Strangers%20Query.mp3",
-            "size": 6719572,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=94&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Strangers%20Query.mp3",
+            "size": 6719700,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
+            "rating": 5,
             "averagerating": null,
-            "playcount": 0,
-            "last_played": null,
+            "playcount": 1,
+            "last_played": "2025-07-01T04:04:58+00:00",
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "7",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -600,69 +618,72 @@
             "replaygain_track_gain": -3.8,
             "replaygain_track_peak": 0.966,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
-            "id": "27",
+            "id": "92",
             "title": "Stance",
             "name": "Stance",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 118,
+            "bpm": null,
             "track": 8,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/08_Stance.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 8,
             "time": 544,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=27&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Stance.mp3",
-            "size": 13078612,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=92&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Stance.mp3",
+            "size": 13078740,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -672,7 +693,7 @@
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "8",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -682,69 +703,72 @@
             "replaygain_track_gain": -2.38,
             "replaygain_track_peak": 0.989,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
-            "id": "29",
+            "id": "91",
             "title": "Home Capsules",
             "name": "Home Capsules",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 117,
+            "bpm": null,
             "track": 9,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/09_Home_Capsules.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 9,
             "time": 294,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=29&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Home%20Capsules.mp3",
-            "size": 7076300,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=91&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Home%20Capsules.mp3",
+            "size": 7076428,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -754,7 +778,7 @@
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "9",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -764,69 +788,72 @@
             "replaygain_track_gain": -2.97,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
-            "id": "22",
+            "id": "88",
             "title": "Netro",
             "name": "Netro",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 120,
+            "bpm": null,
             "track": 10,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/10_Netro.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 10,
             "time": 601,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=22&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Netro.mp3",
-            "size": 14445339,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=88&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Netro.mp3",
+            "size": 14445467,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -836,7 +863,7 @@
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "10",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -846,69 +873,72 @@
             "replaygain_track_gain": -1.28,
             "replaygain_track_peak": 1,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         },
         {
-            "id": "25",
+            "id": "89",
             "title": "Stolen",
             "name": "Stolen",
             "artist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "artists": [
                 {
-                    "id": "5",
+                    "id": "14",
                     "name": "Nofi\/found.",
                     "prefix": "",
                     "basename": "Nofi\/found."
                 }
             ],
             "album": {
-                "id": "5",
+                "id": "8",
                 "name": "Nofi Devices",
                 "prefix": null,
                 "basename": "Nofi Devices"
             },
             "albumartist": {
-                "id": "5",
+                "id": "14",
                 "name": "Nofi\/found.",
                 "prefix": "",
                 "basename": "Nofi\/found."
             },
             "disk": 1,
             "disksubtitle": null,
-            "bpm": 120,
+            "bpm": null,
             "track": 11,
             "filename": "\/mnt\/files-music\/ampache-test\/music\/Nofi_found\/Nofi Devices LP\/11_Stolen.mp3",
             "genre": [
                 {
-                    "id": "4",
+                    "id": "5",
                     "name": "Electronica"
                 },
                 {
-                    "id": "5",
+                    "id": "6",
                     "name": "Dance"
                 }
             ],
             "mood": [],
             "playlisttrack": 11,
             "time": 628,
-            "year": 1999,
+            "year": 0,
             "format": "mp3",
             "stream_format": "mp3",
             "bitrate": 192000,
-            "stream_bitrate": 128000,
+            "stream_bitrate": 32000,
             "rate": 44100,
             "mode": "cbr",
             "mime": "audio\/mpeg",
             "stream_mime": "audio\/mpeg",
-            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=25&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=Nofi-found.%20-%20Stolen.mp3",
-            "size": 15100197,
+            "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=89&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=Nofi-found.%20-%20Stolen.mp3",
+            "size": 15100325,
             "mbid": null,
-            "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
             "has_art": true,
             "flag": false,
             "rating": null,
@@ -918,7 +948,7 @@
             "catalog": "1",
             "composer": "Jeffrey Melton",
             "channels": 2,
-            "comment": "11",
+            "comment": "8A114B0B+332232+11+150+3703+28283+76364+107382+132131+156082+177051+217892+239975+285087",
             "license": null,
             "publisher": "archive.org",
             "language": null,
@@ -928,7 +958,10 @@
             "replaygain_track_gain": 2.66,
             "replaygain_track_peak": 0.989,
             "r128_album_gain": null,
-            "r128_track_gain": null
+            "r128_track_gain": null,
+            "addition_time": 1675665915,
+            "update_time": 1617162550,
+            "skipcount": 0
         }
     ],
     "songcount": 11,
@@ -936,20 +969,29 @@
     "type": null,
     "genre": [
         {
-            "id": "4",
+            "id": "5",
             "name": "Electronica"
         },
         {
-            "id": "5",
+            "id": "6",
             "name": "Dance"
         }
     ],
-    "art": "https:\/\/music.com.au\/image.php?object_id=5&object_type=album&id=5&name=art.jpg",
+    "art": "https:\/\/music.com.au\/image.php?object_id=8&object_type=album&id=70&name=art.jpg",
     "has_art": true,
     "flag": false,
-    "rating": null,
+    "rating": 2,
     "averagerating": null,
     "mbid": null,
     "mbid_group": null,
-    "catalog": "1"
+    "catalog": "1",
+    "addition_time": 1675665915,
+    "last_played": "2025-07-01T04:07:00+00:00",
+    "playcount": 9,
+    "skipcount": 1,
+    "original_year": 0,
+    "release_status": null,
+    "barcode": null,
+    "catalog_number": null,
+    "version": null
 }

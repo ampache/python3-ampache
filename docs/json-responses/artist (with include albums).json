@@ -1,75 +1,88 @@
 {
-    "id": "16",
-    "name": "Synthetic",
+    "id": "11",
+    "name": "structura",
     "prefix": null,
-    "basename": "Synthetic",
+    "basename": "structura",
     "albums": [
         {
-            "id": "7",
-            "name": "Colorsmoke EP",
+            "id": "18",
+            "name": "Inominavel (live.v.01)",
             "prefix": null,
-            "basename": "Colorsmoke EP",
+            "basename": "Inominavel (live.v.01)",
             "artist": {
-                "id": "16",
-                "name": "Synthetic",
+                "id": "11",
+                "name": "structura",
                 "prefix": "",
-                "basename": "Synthetic"
+                "basename": "structura"
             },
             "artists": [
                 {
-                    "id": "16",
-                    "name": "Synthetic",
+                    "id": "11",
+                    "name": "structura",
                     "prefix": "",
-                    "basename": "Synthetic"
+                    "basename": "structura"
                 }
             ],
             "songartists": [
                 {
-                    "id": "16",
-                    "name": "Synthetic",
+                    "id": "11",
+                    "name": "structura",
                     "prefix": "",
-                    "basename": "Synthetic"
+                    "basename": "structura"
                 }
             ],
-            "time": 1884,
+            "time": 1339,
             "year": 2007,
             "tracks": [],
-            "songcount": 5,
+            "songcount": 6,
             "diskcount": 1,
-            "type": "ep",
+            "type": null,
             "genre": [
                 {
-                    "id": "7",
-                    "name": "Electronic"
+                    "id": "3",
+                    "name": "Noise"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=7&object_type=album&id=7&name=art.png",
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
-            "averagerating": null,
-            "mbid": "bda5b701-4df8-4247-8554-3a062a14a8a1",
-            "mbid_group": "2e7a95d5-8229-4906-89d1-d5bda7ffa42f",
-            "catalog": "1"
+            "rating": 4,
+            "averagerating": 3.67,
+            "mbid": null,
+            "mbid_group": null,
+            "catalog": "1",
+            "addition_time": 1675665915,
+            "last_played": "2025-07-01T04:10:02+00:00",
+            "playcount": 3,
+            "skipcount": 0,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ],
     "albumcount": 1,
     "songs": [],
-    "songcount": 5,
+    "songcount": 6,
     "genre": [
         {
-            "id": "7",
-            "name": "Electronic"
+            "id": "3",
+            "name": "Noise"
         }
     ],
-    "art": "https:\/\/music.com.au\/images\/blankalbum.png",
-    "has_art": false,
+    "art": "https:\/\/music.com.au\/image.php?object_id=11&object_type=artist&id=148&name=art.jpg",
+    "has_art": true,
     "flag": false,
-    "rating": null,
-    "averagerating": null,
-    "mbid": "5a3154f6-1d42-434b-93f9-ec060d978646",
-    "summary": null,
-    "time": 1884,
+    "rating": 4,
+    "averagerating": 4,
+    "mbid": null,
+    "summary": ". Born in 2000 at Lisbon - Portugal, Structura is a sound exploration project using as main tools electronic composition, frequency modulation and effects, the cut-up (of texts), spoken word, DJing, samples, video and others.\nStructura works sounds normally associated with experimental electronica currents like Rhythmic-Noise, Power-Electronics, Break'n'Noise, IDM, Spoken-Word but freelly enough not to get to attached to them.\nThe sound compositions in Structura are linked to concepts, images, literature, cinema and other arts.\n\n ",
+    "time": 1339,
     "yearformed": 0,
-    "placeformed": null
+    "placeformed": null,
+    "addition_time": 1675665915,
+    "last_update": 1751279394,
+    "playcount": 9,
+    "skipcount": 0
 }

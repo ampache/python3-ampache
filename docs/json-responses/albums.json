@@ -1,21 +1,21 @@
 {
     "total_count": 1,
-    "md5": "adcb9b75260590ff6058773ddcb9ddd6",
+    "md5": "bad9df8a7c3fa92d28999d03f4ccb29e",
     "album": [
         {
-            "id": "4",
+            "id": "18",
             "name": "Inominavel (live.v.01)",
             "prefix": null,
             "basename": "Inominavel (live.v.01)",
             "artist": {
-                "id": "4",
+                "id": "11",
                 "name": "structura",
                 "prefix": "",
                 "basename": "structura"
             },
             "artists": [
                 {
-                    "id": "4",
+                    "id": "11",
                     "name": "structura",
                     "prefix": "",
                     "basename": "structura"
@@ -23,7 +23,7 @@
             ],
             "songartists": [
                 {
-                    "id": "4",
+                    "id": "11",
                     "name": "structura",
                     "prefix": "",
                     "basename": "structura"
@@ -41,14 +41,23 @@
                     "name": "Noise"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
-            "averagerating": null,
+            "rating": 4,
+            "averagerating": 3.67,
             "mbid": null,
             "mbid_group": null,
-            "catalog": "1"
+            "catalog": "1",
+            "addition_time": 1675665915,
+            "last_played": "2025-07-01T04:10:02+00:00",
+            "playcount": 3,
+            "skipcount": 0,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ]
 }

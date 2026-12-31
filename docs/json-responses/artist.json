@@ -1,26 +1,30 @@
 {
-    "id": "16",
-    "name": "Synthetic",
+    "id": "11",
+    "name": "structura",
     "prefix": null,
-    "basename": "Synthetic",
+    "basename": "structura",
     "albums": [],
     "albumcount": 1,
     "songs": [],
-    "songcount": 5,
+    "songcount": 6,
     "genre": [
         {
-            "id": "7",
-            "name": "Electronic"
+            "id": "3",
+            "name": "Noise"
         }
     ],
-    "art": "https:\/\/music.com.au\/images\/blankalbum.png",
-    "has_art": false,
+    "art": "https:\/\/music.com.au\/image.php?object_id=11&object_type=artist&id=148&name=art.jpg",
+    "has_art": true,
     "flag": false,
-    "rating": null,
-    "averagerating": null,
-    "mbid": "5a3154f6-1d42-434b-93f9-ec060d978646",
-    "summary": null,
-    "time": 1884,
+    "rating": 4,
+    "averagerating": 4,
+    "mbid": null,
+    "summary": ". Born in 2000 at Lisbon - Portugal, Structura is a sound exploration project using as main tools electronic composition, frequency modulation and effects, the cut-up (of texts), spoken word, DJing, samples, video and others.\nStructura works sounds normally associated with experimental electronica currents like Rhythmic-Noise, Power-Electronics, Break'n'Noise, IDM, Spoken-Word but freelly enough not to get to attached to them.\nThe sound compositions in Structura are linked to concepts, images, literature, cinema and other arts.\n\n ",
+    "time": 1339,
     "yearformed": 0,
-    "placeformed": null
+    "placeformed": null,
+    "addition_time": 1675665915,
+    "last_update": 1751279394,
+    "playcount": 9,
+    "skipcount": 0
 }

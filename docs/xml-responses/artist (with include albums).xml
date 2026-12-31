@@ -1,58 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <artist id="16">
-    <name><![CDATA[Synthetic]]></name>
+  <artist id="11">
+    <name><![CDATA[structura]]></name>
     <prefix><![CDATA[]]></prefix>
-    <basename><![CDATA[Synthetic]]></basename>
-    <genre id="7">
-      <name><![CDATA[Electronic]]></name>
+    <basename><![CDATA[structura]]></basename>
+    <genre id="3">
+      <name><![CDATA[Noise]]></name>
     </genre>
     <albums>
-      <album id="7">
-        <name><![CDATA[Colorsmoke EP]]></name>
+      <album id="18">
+        <name><![CDATA[Inominavel (live.v.01)]]></name>
         <prefix><![CDATA[]]></prefix>
-        <basename><![CDATA[Colorsmoke EP]]></basename>
-        <artist id="16">
-          <name><![CDATA[Synthetic]]></name>
+        <basename><![CDATA[Inominavel (live.v.01)]]></basename>
+        <artist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Synthetic]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </artist>
-        <songartist id="16">
-          <name><![CDATA[Synthetic]]></name>
+        <songartist id="11">
+          <name><![CDATA[structura]]></name>
           <prefix><![CDATA[]]></prefix>
-          <basename><![CDATA[Synthetic]]></basename>
+          <basename><![CDATA[structura]]></basename>
         </songartist>
-        <time>1884</time>
+        <time>1339</time>
         <year>2007</year>
         <tracks/>
-        <songcount>5</songcount>
+        <songcount>6</songcount>
         <diskcount>1</diskcount>
-        <type>ep</type>
-        <genre id="7">
-          <name><![CDATA[Electronic]]></name>
+        <type/>
+        <genre id="3">
+          <name><![CDATA[Noise]]></name>
         </genre>
-        <art><![CDATA[https://music.com.au/image.php?object_id=7&object_type=album&id=7&name=art.png]]></art>
+        <art><![CDATA[https://music.com.au/image.php?object_id=18&object_type=album&id=278&name=art.jpg]]></art>
         <has_art>1</has_art>
         <flag>0</flag>
-        <rating/>
-        <averagerating/>
-        <mbid><![CDATA[bda5b701-4df8-4247-8554-3a062a14a8a1]]></mbid>
-        <mbid_group><![CDATA[2e7a95d5-8229-4906-89d1-d5bda7ffa42f]]></mbid_group>
+        <rating>4</rating>
+        <averagerating>3.67</averagerating>
+        <mbid><![CDATA[]]></mbid>
+        <mbid_group><![CDATA[]]></mbid_group>
         <catalog>1</catalog>
+        <addition_time>1675665915</addition_time>
+        <last_played>2025-07-01T04:10:02+00:00</last_played>
+        <playcount>3</playcount>
+        <skipcount>0</skipcount>
+        <original_year>0</original_year>
+        <release_status><![CDATA[]]></release_status>
+        <barcode><![CDATA[]]></barcode>
+        <catalog_number><![CDATA[]]></catalog_number>
+        <version><![CDATA[]]></version>
       </album>
     </albums>
     <albumcount>1</albumcount>
     <songs/>
-    <songcount>5</songcount>
-    <art><![CDATA[https://music.com.au/images/blankalbum.png]]></art>
-    <has_art>0</has_art>
+    <songcount>6</songcount>
+    <art><![CDATA[https://music.com.au/image.php?object_id=11&object_type=artist&id=148&name=art.jpg]]></art>
+    <has_art>1</has_art>
     <flag>0</flag>
-    <rating/>
-    <averagerating/>
-    <mbid><![CDATA[5a3154f6-1d42-434b-93f9-ec060d978646]]></mbid>
-    <summary><![CDATA[]]></summary>
-    <time><![CDATA[1884]]></time>
+    <rating>4</rating>
+    <averagerating>4</averagerating>
+    <mbid><![CDATA[]]></mbid>
+    <summary><![CDATA[. Born in 2000 at Lisbon - Portugal, Structura is a sound exploration project using as main tools electronic composition, frequency modulation and effects, the cut-up (of texts), spoken word, DJing, samples, video and others.
+Structura works sounds normally associated with experimental electronica currents like Rhythmic-Noise, Power-Electronics, Break'n'Noise, IDM, Spoken-Word but freelly enough not to get to attached to them.
+The sound compositions in Structura are linked to concepts, images, literature, cinema and other arts.
+
+ ]]></summary>
+    <time><![CDATA[1339]]></time>
     <yearformed>0</yearformed>
     <placeformed><![CDATA[]]></placeformed>
+    <addition_time>1675665915</addition_time>
+    <last_update>1751279394</last_update>
+    <playcount>9</playcount>
+    <skipcount>0</skipcount>
   </artist>
 </root>

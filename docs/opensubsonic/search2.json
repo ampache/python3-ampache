@@ -3,10 +3,111 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "searchResult2": {
             "song": [
+                {
+                    "id": "so-104",
+                    "parent": "al-10",
+                    "title": "The Infernal Serpent",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 404,
+                    "bitRate": 100,
+                    "userRating": 5,
+                    "averageRating": 4.5,
+                    "playCount": 1,
+                    "played": "2025-07-01T03:19:18Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 4,
+                    "year": 1996,
+                    "size": 5066698,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/04TheInfernalSerpent.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -11.26,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
+                {
+                    "id": "so-99",
+                    "parent": "al-10",
+                    "title": "The Prophecies Of The Horned One (Instrumental Re-Recording)",
+                    "isDir": false,
+                    "isVideo": false,
+                    "type": "music",
+                    "albumId": "al-10",
+                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
+                    "artistId": "ar-16",
+                    "artist": "CARN\u00daN",
+                    "coverArt": "al-10",
+                    "duration": 427,
+                    "bitRate": 143,
+                    "userRating": 5,
+                    "playCount": 2,
+                    "played": "2025-07-01T04:23:04Z",
+                    "created": "2021-02-23T04:24:51Z",
+                    "track": 6,
+                    "year": 1996,
+                    "size": 7696008,
+                    "discNumber": 1,
+                    "suffix": "ogg",
+                    "contentType": "application/ogg",
+                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/06ThePropheciesOfTheHornedOne_InstrumentalReRecording.ogg",
+                    "artists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "albumArtists": [
+                        {
+                            "id": "ar-16",
+                            "name": "CARN\u00daN"
+                        }
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -12.66,
+                        "trackPeak": 1
+                    },
+                    "transcodedSuffix": "mp3",
+                    "transcodedContentType": "audio/mpeg"
+                },
                 {
                     "id": "so-100",
                     "parent": "al-10",
@@ -20,7 +121,7 @@
                     "artist": "CARN\u00daN",
                     "coverArt": "al-10",
                     "duration": 378,
-                    "bitRate": 87,
+                    "bitRate": 89,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 2,
@@ -42,85 +143,16 @@
                             "name": "CARN\u00daN"
                         }
                     ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-104",
-                    "parent": "al-10",
-                    "title": "The Infernal Serpent",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-10",
-                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
-                    "artistId": "ar-16",
-                    "artist": "CARN\u00daN",
-                    "coverArt": "al-10",
-                    "duration": 404,
-                    "bitRate": 97,
-                    "userRating": 5,
-                    "averageRating": 4.5,
-                    "playCount": 1,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 4,
-                    "year": 1996,
-                    "size": 5066698,
-                    "discNumber": 1,
-                    "suffix": "ogg",
-                    "contentType": "application/ogg",
-                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/04TheInfernalSerpent.ogg",
-                    "artists": [
-                        {
-                            "id": "ar-16",
-                            "name": "CARN\u00daN"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-16",
-                            "name": "CARN\u00daN"
-                        }
-                    ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-99",
-                    "parent": "al-10",
-                    "title": "The Prophecies Of The Horned One (Instrumental Re-Recording)",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-10",
-                    "album": "CARN\u00daN - MALKUTH (Demo 1996)",
-                    "artistId": "ar-16",
-                    "artist": "CARN\u00daN",
-                    "coverArt": "al-10",
-                    "duration": 427,
-                    "bitRate": 140,
-                    "userRating": 5,
-                    "playCount": 2,
-                    "created": "2021-02-23T04:24:51Z",
-                    "track": 6,
-                    "year": 1996,
-                    "size": 7696008,
-                    "discNumber": 1,
-                    "suffix": "ogg",
-                    "contentType": "application/ogg",
-                    "path": "/media/music/Carn\u00fan/Malkuth (Demo1996)/06ThePropheciesOfTheHornedOne_InstrumentalReRecording.ogg",
-                    "artists": [
-                        {
-                            "id": "ar-16",
-                            "name": "CARN\u00daN"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-16",
-                            "name": "CARN\u00daN"
-                        }
-                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -10.51,
+                        "trackPeak": 1
+                    },
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
@@ -137,7 +169,7 @@
                     "artist": "CARN\u00daN",
                     "coverArt": "al-10",
                     "duration": 557,
-                    "bitRate": 136,
+                    "bitRate": 139,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:51Z",
                     "track": 8,
@@ -159,6 +191,16 @@
                             "name": "CARN\u00daN"
                         }
                     ],
+                    "displayArtist": "CARN\u00daN",
+                    "displayAlbumArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -12.24,
+                        "trackPeak": 1
+                    },
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
@@ -175,11 +217,9 @@
                     "artist": "Tip-C",
                     "coverArt": "al-12",
                     "duration": 110,
-                    "bitRate": 31,
-                    "userRating": 5,
-                    "playCount": 1,
+                    "bitRate": 32,
+                    "playCount": 0,
                     "created": "2021-02-24T01:44:21Z",
-                    "starred": "2026-07-10T01:02:49Z",
                     "track": 5,
                     "year": 2012,
                     "size": 460498,
@@ -199,6 +239,13 @@
                             "name": "Various Artists"
                         }
                     ],
+                    "displayArtist": "Tip-C",
+                    "displayAlbumArtist": "Various Artists",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 1,
+                    "replayGain": {},
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
@@ -215,7 +262,7 @@
                     "artist": "Comfort Fit",
                     "coverArt": "al-21",
                     "duration": 226,
-                    "bitRate": 219,
+                    "bitRate": 224,
                     "playCount": 0,
                     "created": "2021-07-22T02:09:47Z",
                     "track": 16,
@@ -227,7 +274,7 @@
                         }
                     ],
                     "size": 6373874,
-                    "discNumber": 1,
+                    "discNumber": 2,
                     "suffix": "mp3",
                     "contentType": "audio/mpeg",
                     "path": "/media/upload/user/Comfort Fit/Forget And Remember/16 - The Hunt.mp3",
@@ -242,7 +289,14 @@
                             "id": "ar-36",
                             "name": "Comfort Fit"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Comfort Fit",
+                    "displayAlbumArtist": "Comfort Fit",
+                    "musicBrainzId": "8d22ccfd-38e9-42ca-9664-a236302ab8bf",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 2,
+                    "replayGain": {}
                 }
             ]
         }

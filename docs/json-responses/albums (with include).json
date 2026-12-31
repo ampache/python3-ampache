@@ -1,21 +1,21 @@
 {
     "total_count": 1,
-    "md5": "adcb9b75260590ff6058773ddcb9ddd6",
+    "md5": "bad9df8a7c3fa92d28999d03f4ccb29e",
     "album": [
         {
-            "id": "4",
+            "id": "18",
             "name": "Inominavel (live.v.01)",
             "prefix": null,
             "basename": "Inominavel (live.v.01)",
             "artist": {
-                "id": "4",
+                "id": "11",
                 "name": "structura",
                 "prefix": "",
                 "basename": "structura"
             },
             "artists": [
                 {
-                    "id": "4",
+                    "id": "11",
                     "name": "structura",
                     "prefix": "",
                     "basename": "structura"
@@ -23,7 +23,7 @@
             ],
             "songartists": [
                 {
-                    "id": "4",
+                    "id": "11",
                     "name": "structura",
                     "prefix": "",
                     "basename": "structura"
@@ -33,38 +33,38 @@
             "year": 2007,
             "tracks": [
                 {
-                    "id": "15",
+                    "id": "78",
                     "title": "inominavel p01",
                     "name": "inominavel p01",
                     "artist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "artists": [
                         {
-                            "id": "4",
+                            "id": "11",
                             "name": "structura",
                             "prefix": "",
                             "basename": "structura"
                         }
                     ],
                     "album": {
-                        "id": "4",
+                        "id": "18",
                         "name": "Inominavel (live.v.01)",
                         "prefix": null,
                         "basename": "Inominavel (live.v.01)"
                     },
                     "albumartist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "disk": 1,
                     "disksubtitle": null,
-                    "bpm": 62,
+                    "bpm": null,
                     "track": 1,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/01_structura_-_inominavel_p01.mp3",
                     "genre": [
@@ -80,21 +80,21 @@
                     "format": "mp3",
                     "stream_format": "mp3",
                     "bitrate": 192000,
-                    "stream_bitrate": 128000,
+                    "stream_bitrate": 32000,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/mpeg",
                     "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=15&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=structura%20-%20inominavel%20p01.mp3",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=78&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p01.mp3",
                     "size": 2036632,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
                     "has_art": true,
                     "flag": false,
-                    "rating": null,
+                    "rating": 5,
                     "averagerating": null,
-                    "playcount": 0,
-                    "last_played": null,
+                    "playcount": 1,
+                    "last_played": "2025-07-01T04:09:20+00:00",
                     "catalog": "1",
                     "composer": null,
                     "channels": 2,
@@ -105,44 +105,47 @@
                     "lyrics": null,
                     "replaygain_album_gain": null,
                     "replaygain_album_peak": null,
-                    "replaygain_track_gain": -3.18,
-                    "replaygain_track_peak": 1,
+                    "replaygain_track_gain": 0,
+                    "replaygain_track_peak": 0,
                     "r128_album_gain": null,
-                    "r128_track_gain": null
+                    "r128_track_gain": null,
+                    "addition_time": 1675665915,
+                    "update_time": 1626835895,
+                    "skipcount": 0
                 },
                 {
-                    "id": "14",
+                    "id": "77",
                     "title": "inominavel p02",
                     "name": "inominavel p02",
                     "artist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "artists": [
                         {
-                            "id": "4",
+                            "id": "11",
                             "name": "structura",
                             "prefix": "",
                             "basename": "structura"
                         }
                     ],
                     "album": {
-                        "id": "4",
+                        "id": "18",
                         "name": "Inominavel (live.v.01)",
                         "prefix": null,
                         "basename": "Inominavel (live.v.01)"
                     },
                     "albumartist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "disk": 1,
                     "disksubtitle": null,
-                    "bpm": 68,
+                    "bpm": null,
                     "track": 2,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/02_structura_-_inominavel_p02.mp3",
                     "genre": [
@@ -158,15 +161,15 @@
                     "format": "mp3",
                     "stream_format": "mp3",
                     "bitrate": 192000,
-                    "stream_bitrate": 128000,
+                    "stream_bitrate": 32000,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/mpeg",
                     "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=14&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=structura%20-%20inominavel%20p02.mp3",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=77&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p02.mp3",
                     "size": 5723290,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -183,44 +186,47 @@
                     "lyrics": null,
                     "replaygain_album_gain": null,
                     "replaygain_album_peak": null,
-                    "replaygain_track_gain": -5.86,
-                    "replaygain_track_peak": 1,
+                    "replaygain_track_gain": 0,
+                    "replaygain_track_peak": 0,
                     "r128_album_gain": null,
-                    "r128_track_gain": null
+                    "r128_track_gain": null,
+                    "addition_time": 1675665915,
+                    "update_time": 1626835895,
+                    "skipcount": 0
                 },
                 {
-                    "id": "19",
+                    "id": "74",
                     "title": "inominavel p03",
                     "name": "inominavel p03",
                     "artist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "artists": [
                         {
-                            "id": "4",
+                            "id": "11",
                             "name": "structura",
                             "prefix": "",
                             "basename": "structura"
                         }
                     ],
                     "album": {
-                        "id": "4",
+                        "id": "18",
                         "name": "Inominavel (live.v.01)",
                         "prefix": null,
                         "basename": "Inominavel (live.v.01)"
                     },
                     "albumartist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "disk": 1,
                     "disksubtitle": null,
-                    "bpm": 72,
+                    "bpm": null,
                     "track": 3,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/03_structura_-_inominavel_p03.mp3",
                     "genre": [
@@ -236,15 +242,15 @@
                     "format": "mp3",
                     "stream_format": "mp3",
                     "bitrate": 192000,
-                    "stream_bitrate": 128000,
+                    "stream_bitrate": 32000,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/mpeg",
                     "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=19&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=structura%20-%20inominavel%20p03.mp3",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=74&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p03.mp3",
                     "size": 3449255,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -261,44 +267,47 @@
                     "lyrics": null,
                     "replaygain_album_gain": null,
                     "replaygain_album_peak": null,
-                    "replaygain_track_gain": -7.57,
-                    "replaygain_track_peak": 1,
+                    "replaygain_track_gain": 0,
+                    "replaygain_track_peak": 0,
                     "r128_album_gain": null,
-                    "r128_track_gain": null
+                    "r128_track_gain": null,
+                    "addition_time": 1675665915,
+                    "update_time": 1626835895,
+                    "skipcount": 0
                 },
                 {
-                    "id": "17",
+                    "id": "76",
                     "title": "inominavel p04",
                     "name": "inominavel p04",
                     "artist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "artists": [
                         {
-                            "id": "4",
+                            "id": "11",
                             "name": "structura",
                             "prefix": "",
                             "basename": "structura"
                         }
                     ],
                     "album": {
-                        "id": "4",
+                        "id": "18",
                         "name": "Inominavel (live.v.01)",
                         "prefix": null,
                         "basename": "Inominavel (live.v.01)"
                     },
                     "albumartist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "disk": 1,
                     "disksubtitle": null,
-                    "bpm": 68,
+                    "bpm": null,
                     "track": 4,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/04_structura_-_inominavel_p04.mp3",
                     "genre": [
@@ -314,21 +323,21 @@
                     "format": "mp3",
                     "stream_format": "mp3",
                     "bitrate": 192000,
-                    "stream_bitrate": 128000,
+                    "stream_bitrate": 32000,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/mpeg",
                     "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=17&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=structura%20-%20inominavel%20p04.mp3",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=76&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p04.mp3",
                     "size": 7629821,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
                     "has_art": true,
                     "flag": false,
-                    "rating": null,
-                    "averagerating": null,
-                    "playcount": 0,
-                    "last_played": null,
+                    "rating": 3,
+                    "averagerating": 3,
+                    "playcount": 1,
+                    "last_played": "2021-02-23T04:36:54+00:00",
                     "catalog": "1",
                     "composer": null,
                     "channels": 2,
@@ -339,44 +348,47 @@
                     "lyrics": null,
                     "replaygain_album_gain": null,
                     "replaygain_album_peak": null,
-                    "replaygain_track_gain": -8.57,
-                    "replaygain_track_peak": 1,
+                    "replaygain_track_gain": 0,
+                    "replaygain_track_peak": 0,
                     "r128_album_gain": null,
-                    "r128_track_gain": null
+                    "r128_track_gain": null,
+                    "addition_time": 1675665915,
+                    "update_time": 1626835895,
+                    "skipcount": 0
                 },
                 {
-                    "id": "18",
+                    "id": "73",
                     "title": "inominavel p05",
                     "name": "inominavel p05",
                     "artist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "artists": [
                         {
-                            "id": "4",
+                            "id": "11",
                             "name": "structura",
                             "prefix": "",
                             "basename": "structura"
                         }
                     ],
                     "album": {
-                        "id": "4",
+                        "id": "18",
                         "name": "Inominavel (live.v.01)",
                         "prefix": null,
                         "basename": "Inominavel (live.v.01)"
                     },
                     "albumartist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "disk": 1,
                     "disksubtitle": null,
-                    "bpm": 69,
+                    "bpm": null,
                     "track": 5,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/05_structura_-_inominavel_p05.mp3",
                     "genre": [
@@ -392,15 +404,15 @@
                     "format": "mp3",
                     "stream_format": "mp3",
                     "bitrate": 192000,
-                    "stream_bitrate": 128000,
+                    "stream_bitrate": 32000,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/mpeg",
                     "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=18&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=structura%20-%20inominavel%20p05.mp3",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=73&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20inominavel%20p05.mp3",
                     "size": 7463970,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
                     "has_art": true,
                     "flag": false,
                     "rating": null,
@@ -417,44 +429,47 @@
                     "lyrics": null,
                     "replaygain_album_gain": null,
                     "replaygain_album_peak": null,
-                    "replaygain_track_gain": -8.55,
-                    "replaygain_track_peak": 1,
+                    "replaygain_track_gain": 0,
+                    "replaygain_track_peak": 0,
                     "r128_album_gain": null,
-                    "r128_track_gain": null
+                    "r128_track_gain": null,
+                    "addition_time": 1675665915,
+                    "update_time": 1626835895,
+                    "skipcount": 0
                 },
                 {
-                    "id": "16",
+                    "id": "75",
                     "title": "T - live",
                     "name": "T - live",
                     "artist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "artists": [
                         {
-                            "id": "4",
+                            "id": "11",
                             "name": "structura",
                             "prefix": "",
                             "basename": "structura"
                         }
                     ],
                     "album": {
-                        "id": "4",
+                        "id": "18",
                         "name": "Inominavel (live.v.01)",
                         "prefix": null,
                         "basename": "Inominavel (live.v.01)"
                     },
                     "albumartist": {
-                        "id": "4",
+                        "id": "11",
                         "name": "structura",
                         "prefix": "",
                         "basename": "structura"
                     },
                     "disk": 1,
                     "disksubtitle": null,
-                    "bpm": 100,
+                    "bpm": null,
                     "track": 6,
                     "filename": "\/mnt\/files-music\/ampache-test\/music\/Structura\/Inominavel (live.v.01)\/06_structura_-_t_live.mp3",
                     "genre": [
@@ -470,21 +485,21 @@
                     "format": "mp3",
                     "stream_format": "mp3",
                     "bitrate": 192000,
-                    "stream_bitrate": 128000,
+                    "stream_bitrate": 32000,
                     "rate": 44100,
                     "mode": "cbr",
                     "mime": "audio\/mpeg",
                     "stream_mime": "audio\/mpeg",
-                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=16&uid=1&transcode_to=mp3&bitrate=128000&player=api&name=structura%20-%20T%20-%20live.mp3",
+                    "url": "https:\/\/music.com.au\/play\/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=75&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=structura%20-%20T%20-%20live.mp3",
                     "size": 5986451,
                     "mbid": null,
-                    "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+                    "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
                     "has_art": true,
                     "flag": false,
-                    "rating": null,
-                    "averagerating": null,
-                    "playcount": 0,
-                    "last_played": null,
+                    "rating": 5,
+                    "averagerating": 3,
+                    "playcount": 1,
+                    "last_played": "2025-07-01T04:10:02+00:00",
                     "catalog": "1",
                     "composer": null,
                     "channels": 2,
@@ -495,10 +510,13 @@
                     "lyrics": null,
                     "replaygain_album_gain": null,
                     "replaygain_album_peak": null,
-                    "replaygain_track_gain": -8.45,
-                    "replaygain_track_peak": 1,
+                    "replaygain_track_gain": 0,
+                    "replaygain_track_peak": 0,
                     "r128_album_gain": null,
-                    "r128_track_gain": null
+                    "r128_track_gain": null,
+                    "addition_time": 1675665915,
+                    "update_time": 1626835896,
+                    "skipcount": 0
                 }
             ],
             "songcount": 6,
@@ -510,14 +528,23 @@
                     "name": "Noise"
                 }
             ],
-            "art": "https:\/\/music.com.au\/image.php?object_id=4&object_type=album&id=4&name=art.jpg",
+            "art": "https:\/\/music.com.au\/image.php?object_id=18&object_type=album&id=278&name=art.jpg",
             "has_art": true,
             "flag": false,
-            "rating": null,
-            "averagerating": null,
+            "rating": 4,
+            "averagerating": 3.67,
             "mbid": null,
             "mbid_group": null,
-            "catalog": "1"
+            "catalog": "1",
+            "addition_time": 1675665915,
+            "last_played": "2025-07-01T04:10:02+00:00",
+            "playcount": 3,
+            "skipcount": 0,
+            "original_year": 0,
+            "release_status": null,
+            "barcode": null,
+            "catalog_number": null,
+            "version": null
         }
     ]
 }

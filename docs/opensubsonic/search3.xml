@@ -1,13 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.0.0" openSubsonic="1">
+<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
   <searchResult3>
-    <song id="so-100" parent="al-10" title="The Prophecies Of The Horned One" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="378" bitRate="87" playCount="0" track="2" year="1996" size="4265791" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/02ThePropheciesOfTheHornedOne.ogg" transcodedSuffix="mp3" transcodedContentType="audio/mpeg"/>
-    <song id="so-104" parent="al-10" title="The Infernal Serpent" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="404" bitRate="97" userRating="5" averageRating="4.5" playCount="1" track="4" year="1996" size="5066698" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/04TheInfernalSerpent.ogg" transcodedSuffix="mp3" transcodedContentType="audio/mpeg"/>
-    <song id="so-99" parent="al-10" title="The Prophecies Of The Horned One (Instrumental Re-Recording)" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="427" bitRate="140" userRating="5" playCount="2" track="6" year="1996" size="7696008" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/06ThePropheciesOfTheHornedOne_InstrumentalReRecording.ogg" transcodedSuffix="mp3" transcodedContentType="audio/mpeg"/>
-    <song id="so-105" parent="al-10" title="The Infernal Serpent (Instrumental Re-Recording)" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="557" bitRate="136" playCount="0" track="8" year="1996" size="9722091" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/08TheInfernalSerpent_InstrumentalReRecording.ogg" transcodedSuffix="mp3" transcodedContentType="audio/mpeg"/>
-    <song id="so-111" parent="al-12" title="The art of free expression" isDir="false" isVideo="false" type="music" albumId="al-12" album="Buried in Nausea" artistId="ar-35" artist="Tip-C" coverArt="al-12" duration="110" bitRate="31" userRating="5" playCount="1" starred="2026-07-10T01:02:49Z" track="5" year="2012" size="460498" discNumber="1" suffix="wma" contentType="audio/x-ms-wma" path="/media/music/Various Artists/Buried In Nausea/05Tip-c-TheArtOfFreeExpression.wma" transcodedSuffix="mp3" transcodedContentType="audio/mpeg"/>
-    <song id="so-129" parent="al-21" title="The Hunt" isDir="false" isVideo="false" type="music" albumId="al-21" album="Forget and Remember" artistId="ar-36" artist="Comfort Fit" coverArt="al-21" duration="226" bitRate="219" playCount="0" track="16" year="2005" genre="Hip-Hop" size="6373874" discNumber="1" suffix="mp3" contentType="audio/mpeg" path="/media/upload/user/Comfort Fit/Forget And Remember/16 - The Hunt.mp3">
+    <song id="so-104" parent="al-10" title="The Infernal Serpent" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="404" bitRate="100" userRating="5" averageRating="4.5" playCount="1" played="2025-07-01T03:19:18Z" track="4" year="1996" size="5066698" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/04TheInfernalSerpent.ogg" displayArtist="CARNÚN" displayAlbumArtist="CARNÚN" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2" transcodedSuffix="mp3" transcodedContentType="audio/mpeg">
+      <artists id="ar-16" name="CARNÚN"/>
+      <albumArtists id="ar-16" name="CARNÚN"/>
+      <replayGain trackGain="-11.26" trackPeak="1"/>
+    </song>
+    <song id="so-99" parent="al-10" title="The Prophecies Of The Horned One (Instrumental Re-Recording)" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="427" bitRate="143" userRating="5" playCount="2" played="2025-07-01T04:23:04Z" track="6" year="1996" size="7696008" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/06ThePropheciesOfTheHornedOne_InstrumentalReRecording.ogg" displayArtist="CARNÚN" displayAlbumArtist="CARNÚN" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2" transcodedSuffix="mp3" transcodedContentType="audio/mpeg">
+      <artists id="ar-16" name="CARNÚN"/>
+      <albumArtists id="ar-16" name="CARNÚN"/>
+      <replayGain trackGain="-12.66" trackPeak="1"/>
+    </song>
+    <song id="so-100" parent="al-10" title="The Prophecies Of The Horned One" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="378" bitRate="89" playCount="0" track="2" year="1996" size="4265791" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/02ThePropheciesOfTheHornedOne.ogg" displayArtist="CARNÚN" displayAlbumArtist="CARNÚN" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2" transcodedSuffix="mp3" transcodedContentType="audio/mpeg">
+      <artists id="ar-16" name="CARNÚN"/>
+      <albumArtists id="ar-16" name="CARNÚN"/>
+      <replayGain trackGain="-10.51" trackPeak="1"/>
+    </song>
+    <song id="so-105" parent="al-10" title="The Infernal Serpent (Instrumental Re-Recording)" isDir="false" isVideo="false" type="music" albumId="al-10" album="CARNÚN - MALKUTH (Demo 1996)" artistId="ar-16" artist="CARNÚN" coverArt="al-10" duration="557" bitRate="139" playCount="0" track="8" year="1996" size="9722091" discNumber="1" suffix="ogg" contentType="application/ogg" path="/media/music/Carnún/Malkuth (Demo1996)/08TheInfernalSerpent_InstrumentalReRecording.ogg" displayArtist="CARNÚN" displayAlbumArtist="CARNÚN" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="2" transcodedSuffix="mp3" transcodedContentType="audio/mpeg">
+      <artists id="ar-16" name="CARNÚN"/>
+      <albumArtists id="ar-16" name="CARNÚN"/>
+      <replayGain trackGain="-12.24" trackPeak="1"/>
+    </song>
+    <song id="so-111" parent="al-12" title="The art of free expression" isDir="false" isVideo="false" type="music" albumId="al-12" album="Buried in Nausea" artistId="ar-35" artist="Tip-C" coverArt="al-12" duration="110" bitRate="32" playCount="0" track="5" year="2012" size="460498" discNumber="1" suffix="wma" contentType="audio/x-ms-wma" path="/media/music/Various Artists/Buried In Nausea/05Tip-c-TheArtOfFreeExpression.wma" displayArtist="Tip-C" displayAlbumArtist="Various Artists" musicBrainzId="" mediaType="song" samplingRate="44100" channelCount="1" transcodedSuffix="mp3" transcodedContentType="audio/mpeg">
+      <artists id="ar-35" name="Tip-C"/>
+      <albumArtists id="ar-19" name="Various Artists"/>
+      <replayGain/>
+    </song>
+    <song id="so-129" parent="al-21" title="The Hunt" isDir="false" isVideo="false" type="music" albumId="al-21" album="Forget and Remember" artistId="ar-36" artist="Comfort Fit" coverArt="al-21" duration="226" bitRate="224" playCount="0" track="16" year="2005" genre="Hip-Hop" size="6373874" discNumber="2" suffix="mp3" contentType="audio/mpeg" path="/media/upload/user/Comfort Fit/Forget And Remember/16 - The Hunt.mp3" displayArtist="Comfort Fit" displayAlbumArtist="Comfort Fit" musicBrainzId="8d22ccfd-38e9-42ca-9664-a236302ab8bf" mediaType="song" samplingRate="44100" channelCount="2">
       <genres name="Hip-Hop"/>
+      <artists id="ar-36" name="Comfort Fit"/>
+      <albumArtists id="ar-36" name="Comfort Fit"/>
+      <replayGain/>
     </song>
   </searchResult3>
 </subsonic-response>

@@ -1,48 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <total_count>49</total_count>
-  <md5>91cd6d67d6220aafcdad90de5270d58e</md5>
-  <song id="45">
-    <name><![CDATA[Galenskap]]></name>
-    <title><![CDATA[Galenskap]]></title>
-    <artist id="17">
-      <name><![CDATA[IOK-1]]></name>
+  <total_count>9</total_count>
+  <md5>53535d866ecbdcfda1e5e2b79ad6f6a0</md5>
+  <song id="98">
+    <name><![CDATA[In The Seven Woods]]></name>
+    <title><![CDATA[In The Seven Woods]]></title>
+    <artist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="8">
-      <name><![CDATA[Sensorisk Deprivation]]></name>
+    <album id="10">
+      <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Sensorisk Deprivation]]></basename>
+      <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="17">
-      <name><![CDATA[IOK-1]]></name>
+    <albumartist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <bpm>115</bpm>
+    <bpm/>
     <track>3</track>
-    <genre id="8">
-      <name><![CDATA[Dark Ambient]]></name>
-    </genre>
-    <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/03_-_IOK-1_-_Galenskap.flac]]></filename>
+    <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/03InTheSevenWoods.ogg]]></filename>
     <playlisttrack>1</playlisttrack>
-    <time>998</time>
-    <year>2011</year>
-    <format>flac</format>
-    <stream_format>flac</stream_format>
-    <bitrate>389683</bitrate>
-    <stream_bitrate>389683</stream_bitrate>
+    <time>420</time>
+    <year>1996</year>
+    <format>ogg</format>
+    <stream_format>mp3</stream_format>
+    <bitrate>84423</bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
-    <mime><![CDATA[audio/flac]]></mime>
-    <stream_mime><![CDATA[audio/flac]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=45&uid=1&player=api&name=IOK-1%20-%20Galenskap.flac]]></url>
-    <size>48633049</size>
+    <mime><![CDATA[application/ogg]]></mime>
+    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=98&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods.mp3]]></url>
+    <size>4444403</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=8&object_type=album&id=8&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -52,60 +49,59 @@
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>
-    <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
+    <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
     <license><![CDATA[]]></license>
-    <publisher><![CDATA[DNA Production]]></publisher>
+    <publisher><![CDATA[archive.org]]></publisher>
     <language/>
     <lyrics><![CDATA[]]></lyrics>
     <replaygain_album_gain/>
     <replaygain_album_peak/>
-    <replaygain_track_gain>-5.33</replaygain_track_gain>
-    <replaygain_track_peak>0.977</replaygain_track_peak>
+    <replaygain_track_gain>-9.7</replaygain_track_gain>
+    <replaygain_track_peak>1</replaygain_track_peak>
     <r128_album_gain/>
     <r128_track_gain/>
+    <addition_time>1675665915</addition_time>
+    <update_time>1623923145</update_time>
+    <skipcount>0</skipcount>
   </song>
-  <song id="47">
-    <name><![CDATA[Sensorisk Deprivation]]></name>
-    <title><![CDATA[Sensorisk Deprivation]]></title>
-    <artist id="17">
-      <name><![CDATA[IOK-1]]></name>
+  <song id="103">
+    <name><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></name>
+    <title><![CDATA[In The Seven Woods (Instrumental Re-Recording)]]></title>
+    <artist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="8">
-      <name><![CDATA[Sensorisk Deprivation]]></name>
+    <album id="10">
+      <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Sensorisk Deprivation]]></basename>
+      <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="17">
-      <name><![CDATA[IOK-1]]></name>
+    <albumartist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <bpm>92</bpm>
-    <track>1</track>
-    <genre id="8">
-      <name><![CDATA[Dark Ambient]]></name>
-    </genre>
-    <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/01_-_IOK-1_-_Sensorisk_Deprivation.flac]]></filename>
+    <bpm/>
+    <track>7</track>
+    <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/07InTheSevenWoods_InstrumentalReRecording.ogg]]></filename>
     <playlisttrack>2</playlisttrack>
-    <time>818</time>
-    <year>2011</year>
-    <format>flac</format>
-    <stream_format>flac</stream_format>
-    <bitrate>385823</bitrate>
-    <stream_bitrate>385823</stream_bitrate>
+    <time>452</time>
+    <year>1996</year>
+    <format>ogg</format>
+    <stream_format>mp3</stream_format>
+    <bitrate>138338</bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
-    <mime><![CDATA[audio/flac]]></mime>
-    <stream_mime><![CDATA[audio/flac]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=47&uid=1&player=api&name=IOK-1%20-%20Sensorisk%20Deprivation.flac]]></url>
-    <size>39473388</size>
+    <mime><![CDATA[application/ogg]]></mime>
+    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=103&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20In%20The%20Seven%20Woods%20-Instrumental%20Re-Recording-.mp3]]></url>
+    <size>7826238</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=8&object_type=album&id=8&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -115,123 +111,121 @@ Catalogue # DNA 119]]></comment>
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>
-    <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
+    <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
     <license><![CDATA[]]></license>
-    <publisher><![CDATA[DNA Production]]></publisher>
+    <publisher><![CDATA[archive.org]]></publisher>
     <language/>
     <lyrics><![CDATA[]]></lyrics>
     <replaygain_album_gain/>
     <replaygain_album_peak/>
-    <replaygain_track_gain>1.11</replaygain_track_gain>
-    <replaygain_track_peak>0.977</replaygain_track_peak>
+    <replaygain_track_gain>-12.21</replaygain_track_gain>
+    <replaygain_track_peak>1</replaygain_track_peak>
     <r128_album_gain/>
     <r128_track_gain/>
+    <addition_time>1675665915</addition_time>
+    <update_time>1623923145</update_time>
+    <skipcount>0</skipcount>
   </song>
-  <song id="46">
-    <name><![CDATA[Vansinne]]></name>
-    <title><![CDATA[Vansinne]]></title>
-    <artist id="17">
-      <name><![CDATA[IOK-1]]></name>
+  <song id="106">
+    <name><![CDATA[Malkuth - Intro]]></name>
+    <title><![CDATA[Malkuth - Intro]]></title>
+    <artist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="8">
-      <name><![CDATA[Sensorisk Deprivation]]></name>
+    <album id="10">
+      <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Sensorisk Deprivation]]></basename>
+      <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="17">
-      <name><![CDATA[IOK-1]]></name>
+    <albumartist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <bpm>109</bpm>
-    <track>4</track>
-    <genre id="8">
-      <name><![CDATA[Dark Ambient]]></name>
-    </genre>
-    <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/04_-_IOK-1_-_Vansinne.flac]]></filename>
+    <bpm/>
+    <track>1</track>
+    <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/01Intro.ogg]]></filename>
     <playlisttrack>3</playlisttrack>
-    <time>787</time>
-    <year>2011</year>
-    <format>flac</format>
-    <stream_format>flac</stream_format>
-    <bitrate>713176</bitrate>
-    <stream_bitrate>713176</stream_bitrate>
+    <time>91</time>
+    <year>1996</year>
+    <format>ogg</format>
+    <stream_format>mp3</stream_format>
+    <bitrate>80962</bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
-    <mime><![CDATA[audio/flac]]></mime>
-    <stream_mime><![CDATA[audio/flac]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=46&uid=1&player=api&name=IOK-1%20-%20Vansinne.flac]]></url>
-    <size>70182824</size>
+    <mime><![CDATA[application/ogg]]></mime>
+    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=106&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20Malkuth%20-%20Intro.mp3]]></url>
+    <size>930226</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=8&object_type=album&id=8&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
     <averagerating/>
-    <playcount>0</playcount>
-    <last_played><![CDATA[]]></last_played>
+    <playcount>1</playcount>
+    <last_played><![CDATA[2021-02-24T05:43:54+00:00]]></last_played>
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>
-    <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
+    <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
     <license><![CDATA[]]></license>
-    <publisher><![CDATA[DNA Production]]></publisher>
+    <publisher><![CDATA[archive.org]]></publisher>
     <language/>
     <lyrics><![CDATA[]]></lyrics>
     <replaygain_album_gain/>
     <replaygain_album_peak/>
-    <replaygain_track_gain>-5.35</replaygain_track_gain>
-    <replaygain_track_peak>0.7</replaygain_track_peak>
+    <replaygain_track_gain>1.98</replaygain_track_gain>
+    <replaygain_track_peak>0.861</replaygain_track_peak>
     <r128_album_gain/>
     <r128_track_gain/>
+    <addition_time>1675665915</addition_time>
+    <update_time>1623923145</update_time>
+    <skipcount>0</skipcount>
   </song>
-  <song id="48">
-    <name><![CDATA[Vanvett]]></name>
-    <title><![CDATA[Vanvett]]></title>
-    <artist id="17">
-      <name><![CDATA[IOK-1]]></name>
+  <song id="102">
+    <name><![CDATA[Moremque Sinistrum Sacrorum]]></name>
+    <title><![CDATA[Moremque Sinistrum Sacrorum]]></title>
+    <artist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </artist>
-    <album id="8">
-      <name><![CDATA[Sensorisk Deprivation]]></name>
+    <album id="10">
+      <name><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[Sensorisk Deprivation]]></basename>
+      <basename><![CDATA[CARNÚN - MALKUTH (Demo 1996)]]></basename>
     </album>
-    <albumartist id="17">
-      <name><![CDATA[IOK-1]]></name>
+    <albumartist id="16">
+      <name><![CDATA[CARNÚN]]></name>
       <prefix><![CDATA[]]></prefix>
-      <basename><![CDATA[IOK-1]]></basename>
+      <basename><![CDATA[CARNÚN]]></basename>
     </albumartist>
     <disk><![CDATA[1]]></disk>
     <disksubtitle><![CDATA[]]></disksubtitle>
-    <bpm>95</bpm>
-    <track>2</track>
-    <genre id="8">
-      <name><![CDATA[Dark Ambient]]></name>
-    </genre>
-    <filename><![CDATA[/mnt/files-music/ampache-test/music/IOK-1/Sensorisk Deprivation/02_-_IOK-1_-_Vanvett.flac]]></filename>
+    <bpm/>
+    <track>5</track>
+    <filename><![CDATA[/mnt/files-music/ampache-test/music/Carnún/Malkuth (Demo1996)/05MoremqueSinistrumSacrorum.ogg]]></filename>
     <playlisttrack>4</playlisttrack>
-    <time>825</time>
-    <year>2011</year>
-    <format>flac</format>
-    <stream_format>flac</stream_format>
-    <bitrate>371855</bitrate>
-    <stream_bitrate>371855</stream_bitrate>
+    <time>164</time>
+    <year>1996</year>
+    <format>ogg</format>
+    <stream_format>mp3</stream_format>
+    <bitrate>106647</bitrate>
+    <stream_bitrate>32000</stream_bitrate>
     <rate>44100</rate>
     <mode><![CDATA[vbr]]></mode>
-    <mime><![CDATA[audio/flac]]></mime>
-    <stream_mime><![CDATA[audio/flac]]></stream_mime>
-    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=48&uid=1&player=api&name=IOK-1%20-%20Vanvett.flac]]></url>
-    <size>38389422</size>
+    <mime><![CDATA[application/ogg]]></mime>
+    <stream_mime><![CDATA[audio/mpeg]]></stream_mime>
+    <url><![CDATA[https://music.com.au/play/index.php?ssid=cfj3f237d563f479f5223k23189dbb34&type=song&oid=102&uid=4&transcode_to=mp3&bitrate=32000&player=api&name=CARN-N%20-%20Moremque%20Sinistrum%20Sacrorum.mp3]]></url>
+    <size>2202971</size>
     <mbid><![CDATA[]]></mbid>
-    <art><![CDATA[https://music.com.au/image.php?object_id=8&object_type=album&id=8&name=art.jpg]]></art>
+    <art><![CDATA[https://music.com.au/image.php?object_id=10&object_type=album&id=63&name=art.jpg]]></art>
     <has_art>1</has_art>
     <flag>0</flag>
     <rating/>
@@ -241,17 +235,19 @@ Catalogue # DNA 119]]></comment>
     <catalog>1</catalog>
     <composer><![CDATA[]]></composer>
     <channels>2</channels>
-    <comment><![CDATA[DNA Production release
-Catalogue # DNA 119]]></comment>
+    <comment><![CDATA[Visit http://irish-metal.bandcamp.com;http://archive.org/details/Carnn_-_Malkuth_Demo1996]]></comment>
     <license><![CDATA[]]></license>
-    <publisher><![CDATA[DNA Production]]></publisher>
+    <publisher><![CDATA[archive.org]]></publisher>
     <language/>
     <lyrics><![CDATA[]]></lyrics>
     <replaygain_album_gain/>
     <replaygain_album_peak/>
-    <replaygain_track_gain>-2.57</replaygain_track_gain>
-    <replaygain_track_peak>0.977</replaygain_track_peak>
+    <replaygain_track_gain>-7.48</replaygain_track_gain>
+    <replaygain_track_peak>1</replaygain_track_peak>
     <r128_album_gain/>
     <r128_track_gain/>
+    <addition_time>1675665915</addition_time>
+    <update_time>1623923145</update_time>
+    <skipcount>0</skipcount>
   </song>
 </root>

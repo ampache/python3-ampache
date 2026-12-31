@@ -3,7 +3,7 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "songsByGenre": {
             "song": [
@@ -20,10 +20,11 @@
                     "artist": "Synthetic",
                     "coverArt": "al-2",
                     "duration": 400,
-                    "bitRate": 62,
+                    "bitRate": 64,
                     "userRating": 5,
                     "averageRating": 3,
-                    "playCount": 1,
+                    "playCount": 2,
+                    "played": "2026-12-02T07:10:59Z",
                     "created": "2021-02-23T04:24:48Z",
                     "track": 5,
                     "year": 2007,
@@ -49,7 +50,20 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 1,
+                    "moods": [
+                        "Calm"
+                    ],
+                    "replayGain": {
+                        "trackGain": -2.88,
+                        "trackPeak": 0.977
+                    }
                 },
                 {
                     "id": "so-55",
@@ -64,8 +78,9 @@
                     "artist": "Synthetic",
                     "coverArt": "al-2",
                     "duration": 400,
-                    "bitRate": 62,
+                    "bitRate": 64,
                     "playCount": 1,
+                    "played": "2021-02-23T04:39:24Z",
                     "created": "2021-02-23T04:24:48Z",
                     "track": 5,
                     "year": 2007,
@@ -91,7 +106,20 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "moods": [
+                        "Calm"
+                    ],
+                    "replayGain": {
+                        "trackGain": -4.06,
+                        "trackPeak": 1
+                    }
                 },
                 {
                     "id": "so-56",
@@ -106,9 +134,10 @@
                     "artist": "Synthetic",
                     "coverArt": "al-2",
                     "duration": 500,
-                    "bitRate": 62,
+                    "bitRate": 64,
                     "userRating": 5,
                     "playCount": 2,
+                    "played": "2025-07-01T04:23:46Z",
                     "created": "2021-02-23T04:24:48Z",
                     "track": 1,
                     "year": 2007,
@@ -134,7 +163,20 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "moods": [
+                        "Energetic"
+                    ],
+                    "replayGain": {
+                        "trackGain": -5.11,
+                        "trackPeak": 1
+                    }
                 },
                 {
                     "id": "so-57",
@@ -149,7 +191,7 @@
                     "artist": "Synthetic",
                     "coverArt": "al-2",
                     "duration": 390,
-                    "bitRate": 62,
+                    "bitRate": 64,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:48Z",
                     "track": 3,
@@ -176,7 +218,17 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": -5.13,
+                        "trackPeak": 1
+                    }
                 },
                 {
                     "id": "so-58",
@@ -191,7 +243,7 @@
                     "artist": "Synthetic",
                     "coverArt": "al-2",
                     "duration": 304,
-                    "bitRate": 62,
+                    "bitRate": 64,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:48Z",
                     "track": 4,
@@ -218,7 +270,17 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 0.96,
+                        "trackPeak": 0.912
+                    }
                 },
                 {
                     "id": "so-59",
@@ -233,7 +295,7 @@
                     "artist": "Synthetic",
                     "coverArt": "al-2",
                     "duration": 290,
-                    "bitRate": 62,
+                    "bitRate": 64,
                     "userRating": 5,
                     "playCount": 0,
                     "created": "2021-02-23T04:24:48Z",
@@ -261,7 +323,17 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {
+                        "trackGain": 2.75,
+                        "trackPeak": 0.716
+                    }
                 },
                 {
                     "id": "so-60",
@@ -304,6 +376,13 @@
                             "name": "Synthetic"
                         }
                     ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {},
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
@@ -348,6 +427,13 @@
                             "name": "Synthetic"
                         }
                     ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 44100,
+                    "channelCount": 1,
+                    "replayGain": {},
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
@@ -367,6 +453,7 @@
                     "bitRate": 20,
                     "userRating": 5,
                     "playCount": 1,
+                    "played": "2025-07-01T03:49:25Z",
                     "created": "2021-02-23T04:24:48Z",
                     "track": 3,
                     "year": 2007,
@@ -393,6 +480,13 @@
                             "name": "Synthetic"
                         }
                     ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {},
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 },
@@ -438,95 +532,13 @@
                             "name": "Synthetic"
                         }
                     ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-64",
-                    "parent": "al-2",
-                    "title": "Black&BlueSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 500,
-                    "bitRate": 20,
-                    "playCount": 0,
-                    "created": "2021-02-23T04:24:48Z",
-                    "track": 1,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 1298295,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/01-Synthetic_-_BlackBlueSmokeDM20k22kh.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "transcodedSuffix": "mp3",
-                    "transcodedContentType": "audio/mpeg"
-                },
-                {
-                    "id": "so-65",
-                    "parent": "al-2",
-                    "title": "YellowSmoke",
-                    "isDir": false,
-                    "isVideo": false,
-                    "type": "music",
-                    "albumId": "al-2",
-                    "album": "Colorsmoke EP",
-                    "artistId": "ar-2",
-                    "artist": "Synthetic",
-                    "coverArt": "al-2",
-                    "duration": 290,
-                    "bitRate": 20,
-                    "userRating": 5,
-                    "playCount": 2,
-                    "created": "2021-02-23T04:24:49Z",
-                    "track": 2,
-                    "year": 2007,
-                    "genre": "Electronic",
-                    "genres": [
-                        {
-                            "name": "Electronic"
-                        }
-                    ],
-                    "size": 754935,
-                    "discNumber": 1,
-                    "suffix": "wma",
-                    "contentType": "audio/x-ms-wma",
-                    "path": "/media/music/Synthetic/Synthetic_-_Colorsmoke_EP-20k217-2007/02-Synthetic_-_YellowSmoke20k22hS.wma",
-                    "artists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
-                    "albumArtists": [
-                        {
-                            "id": "ar-2",
-                            "name": "Synthetic"
-                        }
-                    ],
+                    "displayArtist": "Synthetic",
+                    "displayAlbumArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "mediaType": "song",
+                    "samplingRate": 22050,
+                    "channelCount": 2,
+                    "replayGain": {},
                     "transcodedSuffix": "mp3",
                     "transcodedContentType": "audio/mpeg"
                 }

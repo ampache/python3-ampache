@@ -3,7 +3,7 @@
         "status": "ok",
         "version": "1.16.1",
         "type": "ampache",
-        "serverVersion": "8.0.0",
+        "serverVersion": "8.6.0",
         "openSubsonic": true,
         "albumList2": {
             "album": [
@@ -16,6 +16,7 @@
                     "created": "2021-07-22T02:09:31+00:00",
                     "duration": 4248,
                     "playCount": 3,
+                    "played": "2025-07-01T04:07:43Z",
                     "artistId": "ar-36",
                     "artist": "Comfort Fit",
                     "year": 2005,
@@ -30,6 +31,26 @@
                             "id": "ar-36",
                             "name": "Comfort Fit"
                         }
+                    ],
+                    "displayArtist": "Comfort Fit",
+                    "musicBrainzId": "6e1d48f7-717c-416e-af35-5d2454a13af2",
+                    "releaseDate": {
+                        "year": 2005
+                    },
+                    "originalReleaseDate": {
+                        "year": 2005
+                    },
+                    "releaseTypes": [
+                        "album"
+                    ],
+                    "moods": [
+                        "Calm"
+                    ],
+                    "discTitles": [
+                        {
+                            "disc": 2,
+                            "title": "Bonus Disc"
+                        }
                     ]
                 },
                 {
@@ -40,7 +61,8 @@
                     "songCount": 9,
                     "created": "2021-02-24T01:44:21+00:00",
                     "duration": 1879,
-                    "playCount": 2,
+                    "playCount": 3,
+                    "played": "2025-07-01T04:01:04Z",
                     "artistId": "ar-19",
                     "artist": "Various Artists",
                     "year": 2012,
@@ -55,6 +77,14 @@
                             "id": "ar-19",
                             "name": "Various Artists"
                         }
+                    ],
+                    "displayArtist": "Various Artists",
+                    "musicBrainzId": "",
+                    "releaseDate": {
+                        "year": 2012
+                    },
+                    "releaseTypes": [
+                        "compilation"
                     ]
                 },
                 {
@@ -65,7 +95,8 @@
                     "songCount": 4,
                     "created": "2021-02-23T04:24:51+00:00",
                     "duration": 3428,
-                    "playCount": 15,
+                    "playCount": 13,
+                    "played": "2021-02-24T05:31:26Z",
                     "artistId": "ar-13",
                     "artist": "IOK-1",
                     "year": 2011,
@@ -80,7 +111,12 @@
                             "id": "ar-13",
                             "name": "IOK-1"
                         }
-                    ]
+                    ],
+                    "displayArtist": "IOK-1",
+                    "musicBrainzId": "",
+                    "releaseDate": {
+                        "year": 2011
+                    }
                 },
                 {
                     "id": "al-8",
@@ -90,7 +126,8 @@
                     "songCount": 11,
                     "created": "2021-02-23T04:24:51+00:00",
                     "duration": 4423,
-                    "playCount": 11,
+                    "playCount": 9,
+                    "played": "2025-07-01T04:07:00Z",
                     "artistId": "ar-14",
                     "artist": "Nofi/found.",
                     "genre": "Electronica,Dance",
@@ -108,7 +145,9 @@
                             "id": "ar-14",
                             "name": "Nofi/found."
                         }
-                    ]
+                    ],
+                    "displayArtist": "Nofi/found.",
+                    "musicBrainzId": ""
                 },
                 {
                     "id": "al-9",
@@ -118,7 +157,8 @@
                     "songCount": 2,
                     "created": "2021-02-23T04:24:51+00:00",
                     "duration": 592,
-                    "playCount": 5,
+                    "playCount": 4,
+                    "played": "2025-07-01T04:16:22Z",
                     "artistId": "ar-15",
                     "artist": "Warfare 3.0",
                     "userRating": 3,
@@ -127,7 +167,9 @@
                             "id": "ar-15",
                             "name": "Warfare 3.0"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Warfare 3.0",
+                    "musicBrainzId": ""
                 },
                 {
                     "id": "al-10",
@@ -138,6 +180,7 @@
                     "created": "2021-02-23T04:24:51+00:00",
                     "duration": 3873,
                     "playCount": 6,
+                    "played": "2025-07-01T04:23:04Z",
                     "artistId": "ar-16",
                     "artist": "CARN\u00daN",
                     "year": 1996,
@@ -146,7 +189,12 @@
                             "id": "ar-16",
                             "name": "CARN\u00daN"
                         }
-                    ]
+                    ],
+                    "displayArtist": "CARN\u00daN",
+                    "musicBrainzId": "",
+                    "releaseDate": {
+                        "year": 1996
+                    }
                 },
                 {
                     "id": "al-6",
@@ -156,7 +204,8 @@
                     "songCount": 2,
                     "created": "2021-02-23T04:24:50+00:00",
                     "duration": 600,
-                    "playCount": 3,
+                    "playCount": 2,
+                    "played": "2025-07-01T03:53:08Z",
                     "artistId": "ar-12",
                     "artist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
                     "userRating": 1,
@@ -165,7 +214,9 @@
                             "id": "ar-12",
                             "name": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c"
                         }
-                    ]
+                    ],
+                    "displayArtist": "\u041a-\u0410-\u041b-\u041b-\u041e-\u0412-\u042b-\u0419- \u0421-\u0422-\u0415-\u0420-\u0416-\u0415-\u041d-\u042c",
+                    "musicBrainzId": ""
                 },
                 {
                     "id": "al-18",
@@ -175,7 +226,8 @@
                     "songCount": 6,
                     "created": "2021-02-23T04:24:50+00:00",
                     "duration": 1339,
-                    "playCount": 4,
+                    "playCount": 3,
+                    "played": "2025-07-01T04:10:02Z",
                     "artistId": "ar-11",
                     "artist": "structura",
                     "year": 2007,
@@ -191,17 +243,23 @@
                             "id": "ar-11",
                             "name": "structura"
                         }
-                    ]
+                    ],
+                    "displayArtist": "structura",
+                    "musicBrainzId": "",
+                    "releaseDate": {
+                        "year": 2007
+                    }
                 },
                 {
                     "id": "al-2",
                     "name": "Colorsmoke EP",
                     "version": "",
                     "coverArt": "al-2",
-                    "songCount": 12,
+                    "songCount": 14,
                     "created": "2021-02-23T04:24:48+00:00",
-                    "duration": 4568,
-                    "playCount": 7,
+                    "duration": 4928,
+                    "playCount": 8,
+                    "played": "2026-12-02T07:10:59Z",
                     "artistId": "ar-2",
                     "artist": "Synthetic",
                     "year": 2007,
@@ -218,7 +276,12 @@
                             "id": "ar-2",
                             "name": "Synthetic"
                         }
-                    ]
+                    ],
+                    "displayArtist": "Synthetic",
+                    "musicBrainzId": "",
+                    "releaseDate": {
+                        "year": 2007
+                    }
                 }
             ]
         }

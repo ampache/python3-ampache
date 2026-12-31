@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-  <user id="5">
+  <user id="4">
     <username><![CDATA[user]]></username>
-    <auth><![CDATA[c33c1d4a47fe1cc6e6d3240c24af53d0]]></auth>
-    <email><![CDATA[user@ampache.dev]]></email>
-    <access>5</access>
-    <streamtoken>9096e52d2cc9c9730352c97bb7e157bbb44cd889</streamtoken>
+    <auth><![CDATA[demodemo]]></auth>
+    <email><![CDATA[generic@gmail.com]]></email>
+    <access>100</access>
+    <streamtoken/>
     <fullname_public>0</fullname_public>
     <validation><![CDATA[]]></validation>
     <disabled>0</disabled>
     <create_date>1670202701</create_date>
-    <last_seen>0</last_seen>
-    <link><![CDATA[https://music.com.au/stats.php?action=show_user&user_id=5]]></link>
+    <last_seen>1796195510</last_seen>
+    <link><![CDATA[https://music.com.au/stats.php?action=show_user&user_id=4]]></link>
     <website><![CDATA[]]></website>
     <state><![CDATA[]]></state>
     <city><![CDATA[]]></city>
     <art><![CDATA[https://music.com.au/images/blankalbum.png]]></art>
-    <has_art><![CDATA[]]></has_art>
-    <fullname><![CDATA[fullname]]></fullname>
+    <has_art>0</has_art>
+    <fullname><![CDATA[Some Guy]]></fullname>
   </user>
 </root>

@@ -1,22 +1,16 @@
 {
-    "total_count": 3,
-    "md5": "665f443d614a996167dabe2aa6b2ae70",
+    "total_count": 2,
+    "md5": "89fefb193877ee62e29d1da5975dcc47",
     "live_stream": [
-        {
-            "id": "3",
-            "name": "4ZZZ Community Radio",
-            "url": "https:\/\/stream.4zzz.org.au:9200\/4zzz",
-            "codec": "mp3",
-            "catalog": "1",
-            "site_url": "https:\/\/4zzzfm.org.au"
-        },
         {
             "id": "1",
             "name": "HBR1.com - Dream Factory",
             "url": "http:\/\/ubuntu.hbr1.com:19800\/ambient.aac",
             "codec": "mp4",
             "catalog": "1",
-            "site_url": "http:\/\/www.hbr1.com\/"
+            "site_url": "http:\/\/www.hbr1.com\/",
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false
         },
         {
             "id": "2",
@@ -24,7 +18,9 @@
             "url": "http:\/\/ubuntu.hbr1.com:19800\/trance.ogg",
             "codec": "ogg",
             "catalog": "1",
-            "site_url": "http:\/\/www.hbr1.com\/"
+            "site_url": "http:\/\/www.hbr1.com\/",
+            "art": "https:\/\/music.com.au\/images\/blankalbum.png",
+            "has_art": false
         }
     ]
 }

@@ -2,42 +2,30 @@
 <subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1">
   <indexes lastModified="1627949154000" ignoredArticles="The An A Die Das Ein Eine Les Le La">
     <index name="C">
-      <artist id="100000016" name="CARNÚN"/>
-      <artist id="100000027" name="Chi.Otic"/>
-      <artist id="100000034" name="Comedown Kid"/>
-      <artist id="100000036" name="Comfort Fit"/>
+      <artist id="fo-2" name="Carnún"/>
     </index>
     <index name="I">
-      <artist id="100000013" name="IOK-1"/>
-    </index>
-    <index name="M">
-      <artist id="100000023" name="Manic Notion"/>
-      <artist id="100000033" name="MxBxCx"/>
+      <artist id="fo-17" name="IOK-1"/>
     </index>
     <index name="N">
-      <artist id="100000014" name="Nofi/found."/>
-    </index>
-    <index name="R">
-      <artist id="100000020" name="R/B"/>
+      <artist id="fo-10" name="Nofi_found"/>
     </index>
     <index name="S">
-      <artist id="100000032" name="Shorty Mac"/>
-      <artist id="100000026" name="Stress Builds Character"/>
-      <artist id="100000011" name="structura"/>
-      <artist id="100000002" name="Synthetic" starred="2021-02-22T05:54:18Z"/>
+      <artist id="fo-8" name="Structura"/>
+      <artist id="fo-14" name="Synthetic"/>
     </index>
-    <index name="T">
-      <artist id="100000035" name="Tip-C"/>
-      <artist id="100000021" name="Tip-C (featuring Mike Beers)"/>
+    <index name="U">
+      <artist id="fo-20" name="user"/>
     </index>
     <index name="V">
-      <artist id="100000019" name="Various Artists"/>
+      <artist id="fo-12" name="Various Artists"/>
     </index>
     <index name="W">
-      <artist id="100000015" name="Warfare 3.0"/>
+      <artist id="fo-6" name="Warfare 3.0"/>
     </index>
     <index name="#">
-      <artist id="100000012" name="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь"/>
+      <artist id="fo-23" name="__ZZZ_DELETE_ME"/>
+      <artist id="fo-4" name="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь"/>
     </index>
   </indexes>
 </subsonic-response>

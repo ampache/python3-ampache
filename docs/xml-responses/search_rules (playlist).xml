@@ -24,10 +24,18 @@
     <label><![CDATA[Owner]]></label>
     <type><![CDATA[boolean_numeric]]></type>
     <widget>
-      <select id="1"><![CDATA[admin]]></select>
-      <select id="2"><![CDATA[demo]]></select>
-      <select id="3"><![CDATA[generic]]></select>
-      <select id="5"><![CDATA[user]]></select>
+      <select id="2"><![CDATA[admin]]></select>
+      <select id="3"><![CDATA[demo]]></select>
+      <select id="4"><![CDATA[user]]></select>
+      <select id="10"><![CDATA[generic]]></select>
+      <select id="110"><![CDATA[probe]]></select>
+      <select id="111"><![CDATA[vguest]]></select>
+      <select id="112"><![CDATA[vuser]]></select>
+      <select id="113"><![CDATA[vcm]]></select>
+      <select id="114"><![CDATA[vmanager]]></select>
+      <select id="115"><![CDATA[guest]]></select>
+      <select id="116"><![CDATA[content]]></select>
+      <select id="117"><![CDATA[catmanager]]></select>
     </widget>
     <title><![CDATA[Playlist]]></title>
   </rule>

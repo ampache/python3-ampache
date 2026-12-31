@@ -1,6 +1,6 @@
 {
-    "total_count": 3,
-    "md5": "b642ae65c91ea7ad31b952a35c14339c",
+    "total_count": 4,
+    "md5": "e14ef5d2a9ef6d03382a6983852f0294",
     "folder": {
         "id": "-1",
         "title": "Home",
@@ -15,7 +15,7 @@
                 "title": "music",
                 "parent": "-1",
                 "path": "\/mnt\/files-music\/ampache-test\/music",
-                "time": 18203,
+                "time": 20882,
                 "art": "https:\/\/music.com.au\/images\/blankfolder.png",
                 "has_art": false,
                 "play_url": "",
@@ -23,12 +23,12 @@
                 "averagerating": null
             },
             {
-                "id": "18",
+                "id": "24",
                 "object_type": "folder",
                 "title": "podcast",
                 "parent": "-1",
                 "path": "\/mnt\/files-music\/ampache-test\/podcast",
-                "time": 0,
+                "time": 13607,
                 "art": "https:\/\/music.com.au\/images\/blankfolder.png",
                 "has_art": false,
                 "play_url": "",
@@ -36,12 +36,25 @@
                 "averagerating": null
             },
             {
-                "id": "20",
+                "id": "19",
+                "object_type": "folder",
+                "title": "upload",
+                "parent": "-1",
+                "path": "\/mnt\/files-music\/ampache-test\/upload",
+                "time": 4248,
+                "art": "https:\/\/music.com.au\/images\/blankfolder.png",
+                "has_art": false,
+                "play_url": "",
+                "rating": null,
+                "averagerating": null
+            },
+            {
+                "id": "27",
                 "object_type": "folder",
                 "title": "video",
                 "parent": "-1",
                 "path": "\/mnt\/files-music\/ampache-test\/video",
-                "time": 193,
+                "time": 225,
                 "art": "https:\/\/music.com.au\/images\/blankfolder.png",
                 "has_art": false,
                 "play_url": "",

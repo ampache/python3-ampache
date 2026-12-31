@@ -747,6 +747,39 @@ This deletes a smartlist
 
 * filter_id = (integer) $smartlist_id
 
+### smartlist_create
+
+smartlist_create(name: str, rules: dict, playlist_type='private', operator='and', random=0, limit=0)
+
+MINIMUM_API_VERSION=8.6.0
+
+Save song search rules as a smartlist and return it. The rules are the same as advanced_search.
+
+A name you already use, or any invalid rule, is an error and nothing is saved.
+
+* name          = (string) smartlist name
+* rules         = (dict) rule_1, rule_1_operator, rule_1_input, rule_2... (and rule_N_group, group_N_operator)
+* playlist_type = (string) 'private', 'public' //optional
+* operator      = (string) 'and', 'or' //optional
+* random        = (integer) 0, 1 //optional
+* limit         = (integer) maximum number of songs, 0 for all //optional
+
+### smartlist_edit
+
+smartlist_edit(filter_id, name=False, playlist_type=False, operator=False, random=None, limit=None, rules=None)
+
+MINIMUM_API_VERSION=8.6.0
+
+Change a smartlist and return it. Sending any rule replaces every rule, so send the whole set.
+
+* filter_id     = (string) $smartlist_id, with or without the smart_ prefix
+* name          = (string) //optional
+* playlist_type = (string) 'private', 'public' //optional
+* operator      = (string) 'and', 'or' //optional
+* random        = (integer) 0, 1 //optional
+* limit         = (integer) maximum number of songs, 0 for all //optional
+* rules         = (dict) rule_1, rule_1_operator, rule_1_input... //optional
+
 ### user_playlists
 
 user_playlists(filter_str=False, exact=False, offset=0, limit=0, sort=False, cond=False, include=False, add=False, update=False)
@@ -1012,6 +1045,83 @@ The remaining positions close up, so anything you read before the call is stale.
 * object_type = (string) type of the object to remove //optional
 * track       = (integer) position of the member to remove //optional
 
+### play_queues
+
+play_queues(offset=0, limit=0)
+
+MINIMUM_API_VERSION=8.6.0
+
+The play queues the user has saved, newest first, without their contents
+
+* offset = (integer) //optional
+* limit  = (integer) //optional
+
+### play_queue
+
+play_queue(filter_str=False)
+
+MINIMUM_API_VERSION=8.6.0
+
+One saved queue in play order, with the item (current_track, 1-based) and the
+second (current_time) to resume from
+
+* filter_str = (string) name of the queue, the most recently saved queue when omitted //optional
+
+### play_queue_save
+
+play_queue_save(items, object_type='song', client=False, name=None, current=None, position=None)
+
+MINIMUM_API_VERSION=8.6.0
+
+Save the queue a client is playing so it can be restored later, by any client.
+Saving again with the same client replaces that queue and an empty items list clears it.
+
+NOTE a queue keeps its name unless name is sent
+NOTE a mixed queue is written as object_type:object_id pairs, e.g. ['song:12', 'video:3']
+
+* items       = (string|list) comma-separated object ids, or a list of ids
+* object_type = (string) type of ids written without one: song, podcast_episode, video, live_stream //optional, default song
+* client      = (string) name of the queue, normally the client //optional, default 'Ampache'
+* name        = (string) display name of the queue //optional
+* current     = (integer) 1-based position of the item being played //optional
+* position    = (integer) seconds played of the current item, 65535 at most //optional
+
+### play_queue_edit
+
+play_queue_edit(filter_str, name=None, current=None, position=None)
+
+MINIMUM_API_VERSION=8.6.0
+
+Rename a saved queue, or change the item and the second it resumes from.
+An empty name removes the name
+
+* filter_str = (string) name of the queue
+* name       = (string) display name of the queue //optional
+* current    = (integer) 1-based position of the item to resume //optional
+* position   = (integer) seconds played of the current item, 65535 at most //optional
+
+### play_queue_remove
+
+play_queue_remove(filter_str, track: int)
+
+MINIMUM_API_VERSION=8.6.0
+
+Remove the item at a position. The items after it move up by one, and removing the
+last item deletes the queue
+
+* filter_str = (string) name of the queue
+* track      = (integer) 1-based position of the item to remove
+
+### play_queue_delete
+
+play_queue_delete(filter_str)
+
+MINIMUM_API_VERSION=8.6.0
+
+Delete a saved queue. The objects in it are untouched
+
+* filter_str = (string) name of the queue
+
 ### shares
 
 shares(filter_str: str = False,  exact: int = False, offset=0, limit=0)
@@ -1227,13 +1337,26 @@ Delete an existing podcast_episode.
 
 * filter_id = (integer) UID of podcast_episode to delete
 
+### podcast_episode_update
+
+podcast_episode_update(filter_id: int)
+
+MINIMUM_API_VERSION=8.6.0
+
+Download the file of a pending or skipped podcast_episode, ignoring the configured download limit.
+
+An episode that already has its file is returned unchanged.
+
+* filter_id = (integer) UID of podcast_episode
+
 ### update_podcast
 
-update_podcast(filter_id: int)
+update_podcast(filter_id: int, download=None)
 
 Sync and download new podcast episodes
 
 * filter_id = (integer) UID of Podcast
+* download  = (integer) 0, 1 //optional, API8 only. 0 refreshes the feed only, 1 also downloads every pending episode. Omitted keeps the configured download limit
 
 ### search_songs
 

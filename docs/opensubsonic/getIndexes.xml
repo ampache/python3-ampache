@@ -1,43 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.0.0" openSubsonic="1">
+<subsonic-response xmlns="http://subsonic.org/restapi" status="ok" version="1.16.1" type="ampache" serverVersion="8.6.0" openSubsonic="1">
   <indexes lastModified="1627949154000" ignoredArticles="The An A Die Das Ein Eine Les Le La">
     <index name="C">
-      <artist id="ar-16" name="CARNÚN"/>
-      <artist id="ar-27" name="Chi.Otic"/>
-      <artist id="ar-34" name="Comedown Kid"/>
-      <artist id="ar-36" name="Comfort Fit"/>
+      <artist id="fo-2" name="Carnún"/>
     </index>
     <index name="I">
-      <artist id="ar-13" name="IOK-1"/>
-    </index>
-    <index name="M">
-      <artist id="ar-23" name="Manic Notion"/>
-      <artist id="ar-33" name="MxBxCx"/>
+      <artist id="fo-17" name="IOK-1"/>
     </index>
     <index name="N">
-      <artist id="ar-14" name="Nofi/found."/>
-    </index>
-    <index name="R">
-      <artist id="ar-20" name="R/B"/>
+      <artist id="fo-10" name="Nofi_found"/>
     </index>
     <index name="S">
-      <artist id="ar-32" name="Shorty Mac"/>
-      <artist id="ar-26" name="Stress Builds Character"/>
-      <artist id="ar-11" name="structura"/>
-      <artist id="ar-2" name="Synthetic" starred="2021-02-22T05:54:18Z"/>
+      <artist id="fo-8" name="Structura"/>
+      <artist id="fo-14" name="Synthetic"/>
     </index>
-    <index name="T">
-      <artist id="ar-35" name="Tip-C"/>
-      <artist id="ar-21" name="Tip-C (featuring Mike Beers)"/>
+    <index name="U">
+      <artist id="fo-20" name="user"/>
     </index>
     <index name="V">
-      <artist id="ar-19" name="Various Artists"/>
+      <artist id="fo-12" name="Various Artists"/>
     </index>
     <index name="W">
-      <artist id="ar-15" name="Warfare 3.0"/>
+      <artist id="fo-6" name="Warfare 3.0"/>
     </index>
     <index name="#">
-      <artist id="ar-12" name="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь"/>
+      <artist id="fo-23" name="__ZZZ_DELETE_ME"/>
+      <artist id="fo-4" name="К-А-Л-Л-О-В-Ы-Й- С-Т-Е-Р-Ж-Е-Н-Ь"/>
     </index>
   </indexes>
 </subsonic-response>

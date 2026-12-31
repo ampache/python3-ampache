@@ -764,6 +764,7 @@ class API(object):
             INPUTS
             * ampache_url = (string) Full Ampache URL e.g. 'https://music.com.au'
             * ampache_api = (string) encrypted apikey //optional
+            * version     = (string) the API version to ping with //optional
         """
         ampache_url = ampache_url + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'ping'
@@ -809,7 +810,7 @@ class API(object):
             return ampache_api
 
     def quickconnect_initiate(self, ampache_url: str, device_id=False, device_name=False,
-                               client=False, version=False):
+                               client=False, app_version=False):
         """ quickconnect_initiate
             MINIMUM_API_VERSION=800000
 
@@ -823,7 +824,7 @@ class API(object):
             * device_id   = (string) an id the caller makes up and keeps //optional
             * device_name = (string) shown to the approving user alongside the code //optional
             * client      = (string) the app name, shown to the approving user //optional
-            * version     = (string) the app version, shown to the approving user //optional
+            * app_version = (string) the app version, shown to the approving user //optional
         """
         ampache_url = ampache_url + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'quickconnect_initiate'
@@ -831,15 +832,15 @@ class API(object):
                 'device_id': device_id,
                 'device_name': device_name,
                 'client': client,
-                'version': version}
+                'app_version': app_version}
         if not device_id:
             data.pop('device_id')
         if not device_name:
             data.pop('device_name')
         if not client:
             data.pop('client')
-        if not version:
-            data.pop('version')
+        if not app_version:
+            data.pop('app_version')
         return self.get_request(ampache_url, data, api_method)
 
     def quickconnect_status(self, ampache_url: str, secret: str):
@@ -2414,6 +2415,74 @@ class API(object):
                 'filter': filter_id}
         return self.get_request(ampache_url, data, api_method)
 
+    def smartlist_create(self, name: str, rules: dict, playlist_type='private', operator='and', random=0, limit=0):
+        """ smartlist_create
+            MINIMUM_API_VERSION=8.6.0
+
+            Save song search rules as a smartlist and return it. The rules are the same as advanced_search.
+
+            A name you already use, or any invalid rule, is an error and nothing is saved.
+
+            INPUTS
+            * name          = (string) smartlist name
+            * rules         = (dict) rule_1, rule_1_operator, rule_1_input, rule_2... (and rule_N_group, group_N_operator)
+            * playlist_type = (string) 'private', 'public' //optional
+            * operator      = (string) 'and', 'or' //optional
+            * random        = (integer) 0, 1 //optional
+            * limit         = (integer) maximum number of songs, 0 for all //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'smartlist_create'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'name': name,
+                'type': playlist_type,
+                'operator': operator,
+                'random': random,
+                'limit': limit}
+        data.update(rules)
+        return self.get_request(ampache_url, data, api_method)
+
+    def smartlist_edit(self, filter_id, name=False, playlist_type=False, operator=False, random=None, limit=None, rules=None):
+        """ smartlist_edit
+            MINIMUM_API_VERSION=8.6.0
+
+            Change a smartlist and return it. Sending any rule replaces every rule, so send the whole set.
+
+            INPUTS
+            * filter_id     = (string) $smartlist_id, with or without the smart_ prefix
+            * name          = (string) //optional
+            * playlist_type = (string) 'private', 'public' //optional
+            * operator      = (string) 'and', 'or' //optional
+            * random        = (integer) 0, 1 //optional
+            * limit         = (integer) maximum number of songs, 0 for all //optional
+            * rules         = (dict) rule_1, rule_1_operator, rule_1_input... //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'smartlist_edit'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_id,
+                'name': name,
+                'type': playlist_type,
+                'operator': operator,
+                'random': random,
+                'limit': limit}
+        if not name:
+            data.pop('name')
+        if not playlist_type:
+            data.pop('type')
+        if not operator:
+            data.pop('operator')
+        # 0 is a real value for both, so only an unset one is dropped
+        if random is None:
+            data.pop('random')
+        if limit is None:
+            data.pop('limit')
+        if rules:
+            data.update(rules)
+        return self.get_request(ampache_url, data, api_method)
+
     def playlist_folders(self, offset=0, limit=0):
         """ playlist_folders
             MINIMUM_API_VERSION=8.0.0
@@ -2443,6 +2512,8 @@ class API(object):
 
             NOTE a folder that isn't yours reports 'not found' rather than 'access denied', so a
             tree can't be probed from outside
+
+            NOTE the response is the item itself, a flat object, not a list of one
 
             INPUTS
             * filter_str = (string) UID of the folder, or a name path (e.g. '/Rock/Live')
@@ -2483,6 +2554,8 @@ class API(object):
 
             Create a folder in your tree.
 
+            NOTE the response is the item itself, a flat object, not a list of one
+
             INPUTS
             * folder_name = (string) folder name; may not contain a '/' and must be unique among its siblings
             * parent      = (string) parent folder as a UID or a name path (Default: the root) //optional
@@ -2517,6 +2590,8 @@ class API(object):
 
             NOTE a rename onto a name a sibling already holds, or a move into the folder's own
             subtree, is refused
+
+            NOTE the response is the item itself, a flat object, not a list of one
 
             INPUTS
             * filter_str  = (string) UID of the folder, or a name path (e.g. '/Rock/Live')
@@ -2652,6 +2727,8 @@ class API(object):
 
             A collection you can't see reports 'not found' rather than 'access denied'
 
+            NOTE the response is the item itself, a flat object, not a list of one
+
             INPUTS
             * filter_id = (integer) UID of Collection
         """
@@ -2698,6 +2775,8 @@ class API(object):
             Leave object_type out for a mixed collection, or set it to pin the collection to a
             single type so collection_add refuses anything else.
 
+            NOTE the response is the item itself, a flat object, not a list of one
+
             INPUTS
             * collection_name = (string) Collection name
             * collection_type = (string) 'public'|'private' (Default: 'private') //optional
@@ -2731,6 +2810,8 @@ class API(object):
             are paired in order and each pair puts one member at one position. Because a
             collection is heterogeneous each entry in items carries its type as
             'object_type:object_id' (e.g. 'album:21,song:60,album:44' with tracks '1,2,3')
+
+            NOTE the response is the item itself, a flat object, not a list of one
 
             INPUTS
             * filter_id       = (integer) UID of Collection
@@ -2845,6 +2926,149 @@ class API(object):
             data.pop('object_type')
         if not track:
             data.pop('track')
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queues(self, offset=0, limit=0):
+        """ play_queues
+            MINIMUM_API_VERSION=8.6.0
+
+            The play queues the user has saved, newest first, without their contents
+
+            INPUTS
+            * offset = (integer) //optional
+            * limit  = (integer) //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queues'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'offset': offset,
+                'limit': limit}
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue(self, filter_str=False):
+        """ play_queue
+            MINIMUM_API_VERSION=8.6.0
+
+            One saved queue in play order, with the item (current_track, 1-based) and the
+            second (current_time) to resume from
+
+            INPUTS
+            * filter_str = (string) id of the queue, or the name of the client that saved it, the most recently saved queue when omitted //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str}
+        if not filter_str:
+            data.pop('filter')
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_save(self, items, object_type='song', client=False, name=None, current=None, position=None):
+        """ play_queue_save
+            MINIMUM_API_VERSION=8.6.0
+
+            Save the queue a client is playing so it can be restored later, by any client.
+            Saving again with the same client replaces that queue and an empty items list clears it.
+
+            NOTE a queue keeps its name unless name is sent
+            NOTE a mixed queue is written as object_type:object_id pairs, e.g. ['song:12', 'video:3']
+
+            INPUTS
+            * items       = (string|list) comma-separated object ids, or a list of ids
+            * object_type = (string) type of ids written without one: song, podcast_episode, video, live_stream //optional, default song
+            * client      = (string) name of the queue, normally the client //optional, default 'Ampache'
+            * name        = (string) display name of the queue //optional
+            * current     = (integer) 1-based position of the item being played //optional
+            * position    = (integer) seconds played of the current item, 65535 at most //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_save'
+        if isinstance(items, (list, tuple)):
+            items = ','.join(str(item) for item in items)
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'id': items,
+                'type': object_type,
+                'client': client,
+                'name': name,
+                'current': current,
+                'position': position}
+        if not client:
+            data.pop('client')
+        # an empty name removes the name and 0 is a real position, so only an unset value is dropped
+        if name is None:
+            data.pop('name')
+        if current is None:
+            data.pop('current')
+        if position is None:
+            data.pop('position')
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_edit(self, filter_str, name=None, current=None, position=None):
+        """ play_queue_edit
+            MINIMUM_API_VERSION=8.6.0
+
+            Rename a saved queue, or change the item and the second it resumes from.
+            An empty name removes the name
+
+            INPUTS
+            * filter_str = (string) id of the queue, or the name of the client that saved it
+            * name       = (string) display name of the queue //optional
+            * current    = (integer) 1-based position of the item to resume //optional
+            * position   = (integer) seconds played of the current item, 65535 at most //optional
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_edit'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str,
+                'name': name,
+                'current': current,
+                'position': position}
+        # an empty name removes the name and 0 is a real position, so only an unset value is dropped
+        if name is None:
+            data.pop('name')
+        if current is None:
+            data.pop('current')
+        if position is None:
+            data.pop('position')
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_remove(self, filter_str, track: int):
+        """ play_queue_remove
+            MINIMUM_API_VERSION=8.6.0
+
+            Remove the item at a position. The items after it move up by one, and removing the
+            last item deletes the queue
+
+            INPUTS
+            * filter_str = (string) id of the queue, or the name of the client that saved it
+            * track      = (integer) 1-based position of the item to remove
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_remove'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str,
+                'track': track}
+        return self.get_request(ampache_url, data, api_method)
+
+    def play_queue_delete(self, filter_str):
+        """ play_queue_delete
+            MINIMUM_API_VERSION=8.6.0
+
+            Delete a saved queue. The objects in it are untouched
+
+            INPUTS
+            * filter_str = (string) id of the queue, or the name of the client that saved it
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'play_queue_delete'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_str}
         return self.get_request(ampache_url, data, api_method)
 
     def shares(self, filter_str=False,
@@ -3270,6 +3494,48 @@ class API(object):
             return self.post_request(ampache_url, data, api_method,
                                      files={'upl': (filename, media_file, content_type)})
 
+    def upload_art(self, object_type, object_id, file_path, raw_body=False, content_type=False):
+        """ upload_art
+            MINIMUM_API_VERSION=8.0.0
+
+            Replace the art of an object with an image you send.
+
+            The image is sent as a multipart form field named 'upl' or, with raw_body, as the raw
+            request body.
+
+            ACCESS REQUIRED: content manager, or the owner of the object
+
+            INPUTS
+            * object_type  = (string) 'song', 'artist', 'album', 'album_disk', 'label', 'live_stream',
+                             'playlist', 'podcast', 'smartlist', 'video'
+            * object_id    = (string) $object_id (a smartlist id may carry the 'smart_' prefix)
+            * file_path    = (string) full path to the local image being sent
+            * raw_body     = (boolean) 0,1, send the image as the raw request body //optional
+            * content_type = (string) media type of the image (Default: guessed from the name) //optional
+        """
+        if not os.path.isfile(file_path):
+            return False
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'upload_art'
+        filename = os.path.basename(file_path)
+        # a form encoded content type makes PHP parse the file as request variables, so always
+        # send a real media type with the file
+        if not content_type:
+            content_type = mimetypes.guess_type(filename)[0]
+        if not content_type:
+            content_type = 'application/octet-stream'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'type': object_type,
+                'filter': object_id}
+        if raw_body:
+            with open(file_path, 'rb') as image_file:
+                return self.post_request(ampache_url, data, api_method,
+                                         body=image_file.read(), content_type=content_type)
+        with open(file_path, 'rb') as image_file:
+            return self.post_request(ampache_url, data, api_method,
+                                     files={'upl': (filename, image_file, content_type)})
+
     def podcasts(self, filter_str=False, include=False, exact=False, add=False, update=False,
                  offset=0, limit=0, sort=False, cond=False):
         """ podcasts
@@ -3472,7 +3738,7 @@ class API(object):
                 'filter': filter_id}
         return self.get_request(ampache_url, data, api_method)
 
-    def update_podcast(self, filter_id: int):
+    def update_podcast(self, filter_id: int, download=None):
         """ update_podcast
             MINIMUM_API_VERSION=420000
 
@@ -3480,9 +3746,33 @@ class API(object):
 
             INPUTS
             * filter_id   = (integer) UID of Podcast
+            * download    = (integer) 0,1 (API8+) 0 refreshes the feed only, 1 also downloads every pending episode, None keeps the configured limit
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'update_podcast'
+        data = {'action': api_method,
+                'auth': self.AMPACHE_SESSION,
+                'filter': filter_id,
+                'download': download}
+        # 0 is a real value, so only an unset download is dropped
+        if download is None or download is False:
+            data.pop('download')
+        else:
+            data['download'] = str(int(download))
+        return self.get_request(ampache_url, data, api_method)
+
+    def podcast_episode_update(self, filter_id: int):
+        """ podcast_episode_update
+            MINIMUM_API_VERSION=860000
+
+            Download the file of a pending or skipped podcast_episode, ignoring the configured download limit.
+            An episode that already has its file is returned unchanged
+
+            INPUTS
+            * filter_id   = (integer) UID of podcast_episode
+        """
+        ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
+        api_method = 'podcast_episode_update'
         data = {'action': api_method,
                 'auth': self.AMPACHE_SESSION,
                 'filter': filter_id}
@@ -3864,20 +4154,32 @@ class API(object):
             data.pop('cond')
         return self.get_request(ampache_url, data, api_method)
 
-    def following(self, username: str):
+    def following(self, username: str, offset=0, limit=0, sort=False, cond=False):
         """ following
             MINIMUM_API_VERSION=380001
 
             This get the user list followed by an user
 
             INPUTS
-            * username    =
+            * username    = (string) a user name, which may be all digits
+            * offset      = (integer) //optional
+            * limit       = (integer) //optional
+            * cond        = (string) Filter the browse using ';' separated comma string pairs (e.g. 'filter1,value1;filter2,value2') //optional
+            * sort        = (string) sort name / comma separated key pair. Default 'follow_date,DESC' //optional
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'following'
         data = {'action': api_method,
                 'auth': self.AMPACHE_SESSION,
-                'username': username}
+                'username': username,
+                'offset': offset,
+                'limit': limit,
+                'sort': sort,
+                'cond': cond}
+        if not sort:
+            data.pop('sort')
+        if not cond:
+            data.pop('cond')
         return self.get_request(ampache_url, data, api_method)
 
     def toggle_follow(self, username: str):
@@ -5087,7 +5389,7 @@ class API(object):
             data.pop('all')
         return self.get_request(ampache_url, data, api_method)
 
-    def bookmarks(self, client=False, include=False):
+    def bookmarks(self, client=False, include=False, offset=0, limit=0):
         """ bookmarks
             MINIMUM_API_VERSION=5.0.0
 
@@ -5096,13 +5398,17 @@ class API(object):
             INPUTS
             * client  = (string) filter by bookmark_id //optional
             * include = (integer) 0,1, if true include the object in the bookmark //optional
+            * offset  = (integer) //optional (API8)
+            * limit   = (integer) //optional (API8)
         """
         ampache_url = self.AMPACHE_URL + '/server/' + self.AMPACHE_API + '.server.php'
         api_method = 'bookmarks'
         data = {'action': api_method,
                 'auth': self.AMPACHE_SESSION,
                 'client': client,
-                'include': include}
+                'include': include,
+                'offset': str(offset),
+                'limit': str(limit)}
         if not client:
             data.pop('client')
         if not include:
@@ -5520,7 +5826,7 @@ class API(object):
                     params["ampache_url"] = self.AMPACHE_URL
                 if not "ampache_api" in params:
                     params["ampache_api"] = self.AMPACHE_SESSION
-                return self.ping(params["ampache_url"], params["ampache_api"])
+                return self.ping(params["ampache_url"], params["ampache_api"], params.get("version", self.AMPACHE_VERSION))
             case 'quickconnect_initiate':
                 if not "ampache_url" in params:
                     params["ampache_url"] = self.AMPACHE_URL
@@ -5530,8 +5836,8 @@ class API(object):
                     params["device_name"] = False
                 if not "client" in params:
                     params["client"] = False
-                if not "version" in params:
-                    params["version"] = False
+                if not "app_version" in params:
+                    params["app_version"] = False
                 return self.quickconnect_initiate(params["ampache_url"], params["device_id"],
                                                   params["device_name"], params["client"], params["version"])
             case 'quickconnect_status':
@@ -5744,7 +6050,11 @@ class API(object):
             case 'bookmarks':
                 if not "client" in params or not "include" in params:
                     return False
-                return self.bookmarks(params["client"], params["include"])
+                if not "offset" in params:
+                    params["offset"] = 0
+                if not "limit" in params:
+                    params["limit"] = 0
+                return self.bookmarks(params["client"], params["include"], params["offset"], params["limit"])
             case 'browse':
                 if not "filter_str" in params:
                     params["filter_str"] = False
@@ -5945,7 +6255,8 @@ class API(object):
             case 'following':
                 if not "username" in params:
                     return False
-                return self.following(params["username"])
+                return self.following(params["username"], offset=params.get("offset", 0), limit=params.get("limit", 0),
+                                      sort=params.get("sort", False), cond=params.get("cond", False))
             case 'friends_timeline':
                 if not "limit" in params:
                     params["limit"] = 0
@@ -6212,6 +6523,32 @@ class API(object):
                 return self.localplay_songs()
             case 'now_playing':
                 return self.now_playing(offset=params.get("offset", 0), limit=params.get("limit", 0))
+            case 'play_queues':
+                for key, value in {"offset": 0, "limit": 0}.items():
+                    if key not in params:
+                        params[key] = value
+                return self.play_queues(params["offset"], params["limit"])
+            case 'play_queue':
+                return self.play_queue(params.get("filter_str", False))
+            case 'play_queue_save':
+                if not "items" in params:
+                    return False
+                return self.play_queue_save(params["items"], params.get("object_type", 'song'),
+                                            params.get("client", False), params.get("name"),
+                                            params.get("current"), params.get("position"))
+            case 'play_queue_edit':
+                if not "filter_str" in params:
+                    return False
+                return self.play_queue_edit(params["filter_str"], params.get("name"),
+                                            params.get("current"), params.get("position"))
+            case 'play_queue_remove':
+                if not "filter_str" in params or not "track" in params:
+                    return False
+                return self.play_queue_remove(params["filter_str"], params["track"])
+            case 'play_queue_delete':
+                if not "filter_str" in params:
+                    return False
+                return self.play_queue_delete(params["filter_str"])
             case 'player':
                 if not "object_type" in params:
                     params["object_type"] = 'song'
@@ -6476,7 +6813,8 @@ class API(object):
             case 'preference_edit':
                 if not "apply_all" in params:
                     params["apply_all"] = 0
-                return self.preference_edit(params["filter_str"], params["value"], params["apply_all"])
+                return self.preference_edit(params["filter_str"], params["value"], params["apply_all"],
+                                            params.get("default", 0))
             case 'random':
                 if not "destination" in params:
                     return False
@@ -6566,6 +6904,18 @@ class API(object):
                                    add=params.get("add", False), update=params.get("update", False),
                                    offset=params["offset"], limit=params["limit"],
                                    sort=params["sort"], cond=params["cond"])
+            case 'smartlist_create':
+                if not "name" in params or not "rules" in params:
+                    return False
+                return self.smartlist_create(params["name"], params["rules"], params.get("playlist_type", 'private'),
+                                             params.get("operator", 'and'), params.get("random", 0),
+                                             params.get("limit", 0))
+            case 'smartlist_edit':
+                if not "filter_id" in params:
+                    return False
+                return self.smartlist_edit(params["filter_id"], params.get("name", False),
+                                           params.get("playlist_type", False), params.get("operator", False),
+                                           params.get("random"), params.get("limit"), params.get("rules"))
             case 'smartlists':
                 if not "filter_str" in params:
                     params["filter_str"] = False
@@ -6746,10 +7096,14 @@ class API(object):
                 if not "object_type" in params or not "object_id" in params:
                     return False
                 return self.update_from_tags(params["object_type"], params["object_id"], )
+            case 'podcast_episode_update':
+                if not "filter_id" in params:
+                    return False
+                return self.podcast_episode_update(params["filter_id"])
             case 'update_podcast':
                 if not "filter_id" in params:
                     return False
-                return self.update_podcast(params["filter_id"])
+                return self.update_podcast(params["filter_id"], params.get("download"))
             case 'upload':
                 if not "file_path" in params:
                     return False

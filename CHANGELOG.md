@@ -1,3 +1,23 @@
+# python3-ampache 8.6.0
+
+The final, stable release of the API8 client. API8 only gains optional parameters and fields from here.
+
+Synced with the Ampache 8.6.0 server API (860000).
+
+### Changed
+
+- `bookmarks()` (API8) takes `offset` and `limit`
+- A single `collection` or `playlist_folder` response is the item itself, not a one-element list under that key
+
+### Added
+
+- `podcast_episode_update()` (API8) downloads one podcast episode
+- `update_podcast()` (API8) takes `download` to refresh the feed only or download every pending episode
+- `smartlist_create()` and `smartlist_edit()` (API8) save and change a smartlist from song search rules
+- `play_queue_save()`, `play_queue()`, `play_queues()`, `play_queue_edit()`, `play_queue_remove()` and `play_queue_delete()` (API8) store, restore and edit a saved play queue
+
+---
+
 # python3-ampache 8.5.0
 
 ### Changed
